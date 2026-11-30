@@ -1,7 +1,205 @@
 {
-  "updated_at": "2026-11-29T21:46:14.084213+00:00",
-  "count": 20823,
+  "updated_at": "2026-11-30T03:05:18.713083+00:00",
+  "count": 20846,
   "items": [
+    {
+      "id": "6b67a362bd7c",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "차이나텔레콤, 화웨이 칩 8192개로 2850억 매개변수 모델 학습",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217921",
+      "published": "2026-11-30T02:33:04+00:00",
+      "summary": "중국 국영 통신사 차이나텔레콤이 화웨이의 AI 칩 8192개만으로 2850억개 매개변수를 갖춘 대규모 AI 모델을 학습했다고 밝혔다. 특히 동등한 연산 능력을 기준으로 엔비디아 칩 대비 학습 효율을 93%까지 끌어올렸다고 밝혀, 중국산 AI 반도체의 기술 경쟁력이 주목받고 있다.사우스차이나모닝포스트(SCMP)는 29일 차이나텔레콤 산하 싱천 AGI 연구소가 오픈웨이트 모델 '싱(Xing) 4.1 프리뷰(Preview)'의 사전학습에 화웨이의 '어센드(Ascend) 910C' 칩 8192개로 구성한"
+    },
+    {
+      "id": "8b8ffe2e194c",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "드위치, '2026 ACDC'서 AI 개인정보 보호 솔루션 소개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217926",
+      "published": "2026-11-30T02:22:42+00:00",
+      "summary": "AI 기반 개인정보 처리 전문 드위치(대표 이태석)는 12월1~2일 그랜드 인터컨티넨탈 서울 파르나스에서 열리는 '2026 ACDC(AI Cyber Defense Contest)'에 참가한다고 밝혔다.이번 행사에서는 영상과 이미지의 개인정보를 자동으로 비식별화하는 '피아노(PIANO) v2.0'과 정형 데이터 가명처리 및 합성 데이터 생성 솔루션 '포르테(FORTE) v1.0'을 소개한다.드위치는 최근 한국인터넷진흥원(KISA)의 '2026년 AI 보안 유망기업 육성 지원사업' 최종평가에서 1위를"
+    },
+    {
+      "id": "76e68dcdab97",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "와포, AI 브라우저 '스노피' 출시...웹 업무 자동화·코딩 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217924",
+      "published": "2026-11-30T02:20:26+00:00",
+      "summary": "AI 전문 와포(대표 노두호)가 웹 검색부터 쇼핑, 예약, 문서 작성, 코딩까지 자연어 명령으로 처리하는 AI 브라우저를 선보였다.와포는 AI 에이전트를 탑재한 '스노피 브라우저(SnowPea Browser)'를 출시했다고 30일 밝혔다.스노피는 사용자가 자연어로 명령하면 여러 웹사이트를 직접 탐색하고 필요한 정보를 수집·비교·분석해 결과물을 작성한다. 기존 챗GPT와 클로드 계정으로 로그인해 사용할 수 있으며, 로컬 대형언어모델(LLM)도 지원한다. 모바일 메신저를 통해 외부에서 자신의 PC에 "
+    },
+    {
+      "id": "73bd0f2f7b7e",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The Best Cyber Monday MacBook Deals Take Up to $300 Off",
+      "link": "https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/",
+      "published": "2026-11-30T02:13:05+00:00",
+      "summary": "Many of the best laptops in Apple’s MacBook lineup are on sale for Cyber Monday, including great discounts on the MacBook Air and MacBook Neo."
+    },
+    {
+      "id": "310ab96c5623",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "달파-KAIST 김재철AI대학원 연구 계약…\"소셜 월드모델 고도화\"",
+      "link": "https://zdnet.co.kr/view/?no=20261130102953",
+      "published": "2026-11-30T01:29:53+00:00",
+      "summary": "[지디넷코리아]달파가 KAIST 김재철AI대학원 김현우 교수 연구실 COCO Lab과 연구 계약을 맺고 '소셜 월드모델' 공동연구에 나선다.30일 회사에 따르면, 소셜 월드모델은 사람의 의도와 선호, 관계와 상호작용을 바탕으로 행동과 변화를 이해·예측하는 AI 모델이다. 달파는 KAIST 연구진의 인간·집단 행동 메커니즘 연구에 산업 현장 데이터와 AI 연구 역량을 결합해 인간 행동 예측 및 시뮬레이션 기술을 고도화할 계획이다. 기업이 전략 실행 전 소비자와 시장 반응을 미리 확인하도록 돕는 사회"
+    },
+    {
+      "id": "7d070c294bd2",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "KOSA, 바이오헬스에 AI 접목…맞춤형 인재도 키운다",
+      "link": "https://zdnet.co.kr/view/?no=20261130102242",
+      "published": "2026-11-30T01:22:42+00:00",
+      "summary": "[지디넷코리아]한국인공지능·소프트웨어산업협회(KOSA)가 바이오헬스 산업 인공지능(AI) 전환과 산업 맞춤형 AI 인재양성을 지원한다.KOSA는 지난 27일 서울 송파구 협회에서 한국보건산업진흥원(KHIDI)과 바이오헬스 산업의 AI 전환(AX) 촉진 및 산업 AI 인재양성을 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.이번 협약은 KOSA AI 공급기업 네트워크와 인재양성 역량, KHIDI 바이오헬스 기업 네트워크와 산업·정책 전문성을 결합해 기업의 AI 활용 역량과 글로벌 경쟁력을 높이는"
+    },
+    {
+      "id": "6c4dd889887e",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "파리바게뜨, 공정위 상생협력 모범사례 선정",
+      "link": "https://zdnet.co.kr/view/?no=20261130101843",
+      "published": "2026-11-30T01:21:19+00:00",
+      "summary": "[지디넷코리아]파리바게뜨가 가맹점 경영 지원과 자율분쟁조정 제도 운영 등의 성과를 인정받아 상생협력 모범사례로 선정됐다.파리바게뜨를 운영하는 파리크라상은 지난 27일 대한상공회의소에서 열린 ‘2026년 상생협력 모범사례 및 연동제 우수사례 발표회’에서 상생협력 모범사례로 선정됐다고 30일 밝혔다.공정거래위원회와 한국공정거래조정원은 매년 공정거래협약 이행 성과가 우수한 기업을 선정하고 상생협력 사례를 공유하고 있다.파리바게뜨는 공정거래협약 이행평가에서 10년 연속 최우수 등급을 받았다. 상생협력 모"
+    },
+    {
+      "id": "a6fb37a302a8",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "HDC, 호텔-리조트 통합 운영…조영환 대표가 총괄",
+      "link": "https://zdnet.co.kr/view/?no=20261130100537",
+      "published": "2026-11-30T01:20:21+00:00",
+      "summary": "[지디넷코리아]HDC그룹이 호텔과 리조트 사업의 조직·운영 체계를 통합한다. 도심 호텔과 골프·레저·웰니스 시설 간 협업을 강화하고 신규 개발과 위탁운영 등으로 사업 범위를 넓힌다는 전략이다.HDC그룹은 호텔IPARK와 IPARK리조트의 법인을 각각 유지하면서 조직과 운영 체계를 일원화하고 조영환 대표가 호텔·리조트 사업을 총괄한다고 30일 밝혔다.조 대표는 현대산업개발과 호텔IPARK를 거치며 신규 호텔·리조트 개발을 담당했다. 강원도 정선의 웰니스 리조트 파크로쉬를 콘셉트 기획 단계부터 개발까"
+    },
+    {
+      "id": "f1cb0da235cf",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "DB 2027년 정기 임원인사 명단",
+      "link": "https://zdnet.co.kr/view/?no=20261130101709",
+      "published": "2026-11-30T01:20:20+00:00",
+      "summary": "[지디넷코리아][DB]◇ 신규 선임상무 강 종 호 (그룹 홍보실장)[DB하이텍]◇ 승 진부사장 최 용 건 (공정개발센터장)◇ 신규 선임상무 정 주 환 (기술개발실 개발3팀장)[DB글로벌칩]◇ 신규 선임상무 김 대 봉 (Nebula AI 사업담당)[DB월드]◇ 신규 선임상무 김 종 호 (리츠추진팀장 겸 마케팅전략팀장)"
+    },
+    {
+      "id": "1d39d919ddb4",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "K-콘텐츠, 다음 작품을 만드는 힘",
+      "link": "https://zdnet.co.kr/view/?no=20261130095237",
+      "published": "2026-11-30T01:20:01+00:00",
+      "summary": "[지디넷코리아]‘문화엔진’은 문화정책과 콘텐츠산업, 문화유산과 도시공간, 예술 현장의 변화 속에서 가치와 본질을 읽는 지디넷코리아의 오피니언 시리즈입니다. 콘텐츠 디렉터 이창근, 미디어공학자 정지윤, AI 에듀케이터 이애진, 도시경관 계획가 박상희, 판소리 국악인 최한이 등 다양한 분야의 필진이 지디넷코리아 편집국 AI부 문화산업팀 기자들과 협업합니다. 정책과 사업이 현장에서 어떻게 작동하는지 살피고, 성과와 한계를 짚으며 다음 과제를 모색합니다. 예술과 기술의 가능성을 탐색하고 현장의 목소리에 "
+    },
+    {
+      "id": "c9eba2ec4da7",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "엔젤로보틱스, 로봇 물리지능 플랫폼 '포스' 출시",
+      "link": "https://zdnet.co.kr/view/?no=20261130100040",
+      "published": "2026-11-30T01:14:26+00:00",
+      "summary": "[지디넷코리아]엔젤로보틱스는 여러 개의 액추에이터 모듈을 하나로 묶어 로봇 전신 움직임을 제어하는 물리지능 플랫폼 포스(phorce)를 출시했다고 30일 밝혔다. 신제품은 통신·전원·동기화·안전 기능을 통합한 로봇 하드웨어 엔진이다. 액추에이터 수에 따라 포스-406(6개)과 포스-412(12개) 두 가지 모델로 나왔다. 웨어러블 로봇, 휴머노이드, 협동로봇 등 형태와 관계없이 적용된다. 개발자가 로봇 기구만 설계하고 상위 인공지능(AI)을 연결하면 바로 로봇을 구현한다. 포스는 인체의 운동 제어"
+    },
+    {
+      "id": "62d7382a826d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "셀트리온, 中 쑤저우에 오픈이노베이션센터 설립",
+      "link": "https://zdnet.co.kr/view/?no=20261130101220",
+      "published": "2026-11-30T01:12:20+00:00",
+      "summary": "[지디넷코리아]셀트리온이 혁신 기술 발굴하는 아시아 거점 역할을 할 오픈이노베이션센터를 중국에 설립했다.셀트리온은 중국 장쑤성 쑤저우공업원구(이하 SIP)에 위치한 바이오 클러스터 바이오베이(BioBAY)에서 ‘셀트리온(중국)오픈이노베이션센터 현판식 및 셀트리온-SIP 업무협약 체결식’을 진행했다고 30일 밝혔다.셀트리온(중국)오픈이노베이션센터(이하 ‘중국 센터’)는 중국 내 유망 바이오텍과 혁신 모달리티 기술을 조기에 발굴하는 전초기지 역할을 수행한다.현지에서 발굴한 글로벌 혁신 기술은 셀트리온"
+    },
+    {
+      "id": "bda4495db73b",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "잡코리아, 'AI 이력서 에이전트' 출시...\"30년 채용 데이터 활용\"",
+      "link": "https://zdnet.co.kr/view/?no=20261130092237",
+      "published": "2026-11-30T01:09:33+00:00",
+      "summary": "[지디넷코리아]잡코리아는 구직자 접점의 인공지능(AI) 서비스 확대 일환으로 자체 채용 데이터를 활용해 구직자의 이력서 작성 부담을 줄이고 서류 전형 경쟁력을 높이는 'AI 이력서 에이전트'를 선보인다고 30일 밝혔다.새 서비스는 AI가 서류의 보완점을 알려주는 데 그치지 않고 실제 문서를 고치는 작업까지 맡는 것이 특징이다. 잡코리아 개인회원은 별도 비용 없이 ▲PC ▲모바일 웹 ▲애플리케이션에서 해당 기능을 쓸 수 있다. 로그인한 뒤 이력서 관리 페이지 위쪽의 배너를 선택하면 된다.이용자는 플"
+    },
+    {
+      "id": "070a2100196b",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More",
+      "link": "https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/",
+      "published": "2026-11-30T00:58:10+00:00",
+      "summary": "Save on AirPods, iPads, MacBooks, and tons of accessories for Cyber Monday."
+    },
+    {
+      "id": "54f90cc10ccc",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "[AI리더의 서가] AI 엔지니어를 위한 트랜스포머",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=217873",
+      "published": "2026-11-30T00:00:00+00:00",
+      "summary": "AI 엔지니어를 위한 트랜스포머니콜 쾨니히슈타인 | 한빛미디어2026년 11월 30일추천이유저자는 토큰화와 어텐션 같은 핵심 원리에서 출발하여 시계열, 비전, 이미지 생성, 오디오 등 다양한 도메인에 트랜스포머를 적용하는 방법을 실제 코드와 함께 보여줍니다. 멀티 에이전트 아키텍처 설계부터 최적화와 배포까지 실무 중심으로 다루어 언어 모델을 넘어 AI 시스템 전체를 설계하는 능력을 갖출 수 있게 합니다.상세보기 챗봇을 붙이는 단계를 지나면 개발자의 질문이 달라진다. 트랜스포머 하나로 시계열 예측도"
+    },
+    {
+      "id": "d41858297e73",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Banned from Google?",
+      "link": "https://bannedfromgoogle.com/",
+      "published": "2026-11-29T23:02:27+00:00",
+      "summary": "Article URL: https://bannedfromgoogle.com/ Comments URL: https://news.ycombinator.com/item?id=50693315 Points: 312 # Comments: 138"
+    },
+    {
+      "id": "9b637f152b92",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Last Call for Black Friday iPad Deals (2026): Save Up to $100",
+      "link": "https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/",
+      "published": "2026-11-29T21:44:34+00:00",
+      "summary": "Many of Apple's best iPads are discounted for Black Friday, including $100 off on the latest iPad Mini."
+    },
+    {
+      "id": "07f9056c8e50",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Jensen Huang scheduled to testify before Congress this week",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+      "published": "2026-11-29T21:43:48+00:00",
+      "summary": "Nvidia's on-again, off-again CEO is scheduled to testify before both houses of Congress this week. Nvidia General Counsel Tim Teter will also face questioning from members of select House committees in a closed-door session on Wednesday. On Tuesday, members of three different Hou"
+    },
     {
       "id": "810c829ac21e",
       "source": "TechCrunch",
@@ -69,6 +267,17 @@
       "summary": "Article URL: https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/ Comments URL: https://news.ycombinator.com/item?id=50690685 Points: 454 # Comments: 214"
     },
     {
+      "id": "e290220e414f",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Four federal cases trace $974M in Nvidia chips and servers to China",
+      "link": "https://ailately.com/articles/chip-smuggling-route-to-china",
+      "published": "2026-11-29T18:28:11+00:00",
+      "summary": "Article URL: https://ailately.com/articles/chip-smuggling-route-to-china Comments URL: https://news.ycombinator.com/item?id=50690625 Points: 241 # Comments: 102"
+    },
+    {
       "id": "1d9537b6909e",
       "source": "The Verge",
       "kind": "article",
@@ -80,6 +289,17 @@
       "summary": "Laptop prices have been a hot-button topic all year long thanks to RAMageddon. We’ve seen existing models get more expensive and new models arrive at higher prices than last gen — sometimes with lower specs, too. 2026 in general has been a bad time to buy a computer. Thankfully, "
     },
     {
+      "id": "d2fefc579388",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Nearly 2B credentials exposed in a publicly accessible database",
+      "link": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "published": "2026-11-29T17:26:09+00:00",
+      "summary": "Article URL: https://www.expressvpn.com/research/2billion-credentials-exposed Comments URL: https://news.ycombinator.com/item?id=50690043 Points: 203 # Comments: 99"
+    },
+    {
       "id": "c7e3ac321fb0",
       "source": "The Verge",
       "kind": "article",
@@ -89,6 +309,17 @@
       "link": "https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer",
       "published": "2026-11-29T17:17:00+00:00",
       "summary": "Buying a new gaming laptop is tricky right now. Nvidia hasn’t launched new GPUs since 2025, so 2026 models are pretty much all CPU chip bumps, but with higher prices because of RAMageddon. And adding insult to injury, we don’t even know how long we’ll have to wait to play Grand T"
+    },
+    {
+      "id": "ebe0a8cdb1ec",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
+      "link": "https://arxiv.org/abs/2611.27425",
+      "published": "2026-11-29T17:12:02+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2611.27425 Comments URL: https://news.ycombinator.com/item?id=50689903 Points: 200 # Comments: 68"
     },
     {
       "id": "e8617c553672",
@@ -155,6 +386,17 @@
       "link": "https://www.theverge.com/column/1042107/ao3-outage-fanfic",
       "published": "2026-11-29T13:00:00+00:00",
       "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on internet culture, follow Stevie Bonifield. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here. How it started Everything seems to be "
+    },
+    {
+      "id": "7349556aeec9",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Borland's DOS compilers, rebuilt from their own binaries",
+      "link": "https://github.com/abedegno/borland-reborn",
+      "published": "2026-11-29T12:51:39+00:00",
+      "summary": "Article URL: https://github.com/abedegno/borland-reborn Comments URL: https://news.ycombinator.com/item?id=50687448 Points: 204 # Comments: 79"
     },
     {
       "id": "91b1a3cf3d11",
@@ -705,6 +947,17 @@
       "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
       "published": "2026-11-28T19:15:00+00:00",
       "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including the recently released Nook and Home models. You have a few options to choose from, but our f"
+    },
+    {
+      "id": "9e0e73c0254d",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "\"This message has been on the screen for almost two hours now.\"",
+      "link": "https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/",
+      "published": "2026-11-28T18:57:47+00:00",
+      "summary": "Article URL: https://unsung.aresluna.org/this-message-has-been-on-the-screen-for-almost-two-hours-now/ Comments URL: https://news.ycombinator.com/item?id=50680841 Points: 232 # Comments: 144"
     },
     {
       "id": "8392cb9ba0df",
