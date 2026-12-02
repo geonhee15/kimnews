@@ -1,7 +1,634 @@
 {
-  "updated_at": "2026-12-01T22:39:48.894654+00:00",
-  "count": 21025,
+  "updated_at": "2026-12-02T17:51:33.091868+00:00",
+  "count": 21090,
   "items": [
+    {
+      "id": "79e02ef34430",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "How new materials can beat copper for internal chip wiring",
+      "link": "https://arstechnica.com/science/2026/12/building-nanowires-that-conduct-better-as-they-get-thinner/",
+      "published": "2026-12-02T17:05:18+00:00",
+      "summary": "Wiring connections between transistors is a major bottleneck on chip performance."
+    },
+    {
+      "id": "d25807eb5e6a",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI software factories still need human help, says Sonar CEO Tariq Shaukat",
+      "link": "https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/",
+      "published": "2026-12-02T17:02:00+00:00",
+      "summary": "\"At least for the foreseeable future, there's a huge role for human beings in making sure the coding agent has the right information and the right context.\""
+    },
+    {
+      "id": "b8fc58093533",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Android’s new voice broadcasting feature could make noisy places more accessible",
+      "link": "https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/",
+      "published": "2026-12-02T17:00:02+00:00",
+      "summary": "Google's expanded support for Auracast could help Android users tune into airport or train station announcements, easily listen to muted TVs, and more."
+    },
+    {
+      "id": "78f9fc5245bd",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+      "link": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+      "published": "2026-12-02T16:55:23+00:00",
+      "summary": "In his 12 hour closed door testimony, Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him."
+    },
+    {
+      "id": "bd518008c24c",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Popular Deepfake ‘Nudify’ Apps Are Still Available in Europe Despite Ban",
+      "link": "https://www.wired.com/story/deepfake-nude-ban-in-europe-not-working/",
+      "published": "2026-12-02T16:53:30+00:00",
+      "summary": "Despite a new prohibition, apps that remove people’s clothing using AI are still readily available from within the EU."
+    },
+    {
+      "id": "a3a852193559",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "link": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+      "published": "2026-12-02T16:00:00+00:00",
+      "summary": "AI-generated content that could be mistaken for an authentic photo needs to have an AI disclosure, the company says."
+    },
+    {
+      "id": "7bd82af0f765",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Instagram bans ‘unlabeled realistic AI content’ from recommendations",
+      "link": "https://www.theverge.com/tech/1048699/instagram-unlabeled-ai-content-recommendations-blocked",
+      "published": "2026-12-02T16:00:00+00:00",
+      "summary": "Meta is introducing new rules to help Instagram and Facebook users avoid seeing AI fakes in their feed that haven't been clearly labeled. In new changes announced today, Meta says its expanding AI labeling requirements to include photorealistic images, alongside making \"unlabeled"
+    },
+    {
+      "id": "8ce15a78b427",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The latest iPads deals have erased their price increases",
+      "link": "https://www.theverge.com/gadgets/1048676/ipad-pro-air-mini-deal-sale-apple",
+      "published": "2026-12-02T15:55:28+00:00",
+      "summary": "Cyber Monday is a thing of the past, but some very good deals have stuck around. The latest 13-inch iPad Pro, the 11-inch iPad Air, and even the new eight-inch iPad Mini are selling at either their lowest prices yet, or the lowest we’ve seen them in months, following Apple’s late"
+    },
+    {
+      "id": "d11e75d13951",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Algoriddim djay Pro’s TrackSense takes the guesswork out of DJing",
+      "link": "https://www.theverge.com/tech/1048649/algoriddim-djay-pro-6-tracksense-ai",
+      "published": "2026-12-02T15:40:16+00:00",
+      "summary": "Algoriddim's djay Pro 6 adds a host of new AI-powered features that can do everything, even basically DJ for you. TrackSense analyzes all your songs, whether they're stored locally or streamed from Apple Music or Spotify, and can identify individual musical phrases, verses, choru"
+    },
+    {
+      "id": "2ef64c3eb97f",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The tech that defined 2026, according to Verge Staff",
+      "link": "https://www.theverge.com/video/1048541/the-tech-that-defined-2026-according-to-verge-staff",
+      "published": "2026-12-02T15:30:00+00:00",
+      "summary": "The end of year has arrived, and when we look back at 2026, there's plenty to remember. As The Verge's Hayden Field says in our video, this was the year of \"actually doing something real.\" Between RAMageddon, agentic coding, self-driving cars, and possible AI chip espionage, the "
+    },
+    {
+      "id": "eded1090dc94",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "link": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/",
+      "published": "2026-12-02T14:35:00+00:00",
+      "summary": "OpenAI is also updating ChatGPT mobile app's design with a tab for dots"
+    },
+    {
+      "id": "edda91320092",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Objections to \"AI\"",
+      "link": "https://eugenrochko.com/robots",
+      "published": "2026-12-02T14:34:39+00:00",
+      "summary": "Article URL: https://eugenrochko.com/robots Comments URL: https://news.ycombinator.com/item?id=50729515 Points: 386 # Comments: 534"
+    },
+    {
+      "id": "d8748d5f9c3b",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI just dropped the cost of Dots by $80 a month",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+      "published": "2026-12-02T14:30:00+00:00",
+      "summary": "OpenAI's Dots AI agents will be available on ChatGPT's $20-per-month Plus tier beginning today, the company announced. OpenAI originally launched Dots in September, but they were first available on ChatGPT Pro tiers, which start at $100 per month, and for Business Premium and Ent"
+    },
+    {
+      "id": "eef41fc6ee60",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "뉴소프트, RSNA 2026에서 풀 매트릭스 광자 계수 CT 포트폴리오와 AI 혁신 기술 공개",
+      "link": "https://zdnet.co.kr/view/?no=20261202231003",
+      "published": "2026-12-02T14:10:03+00:00",
+      "summary": "[지디넷코리아]시카고 2026년 12월 2일 /PRNewswire/ -- 디지털 지능 기술과 의료 영상을 결합해 의료 발전을 이끄는 글로벌 선도 기업 뉴소프트 메디컬 시스템즈(Neusoft Medical Systems)가 시카고에서 열린 RSNA 2026에서 '혁신하라. 연결하라. 관리하라.(Innovate. Connect. Care.)'라는 주제 아래 신제품 5종을 포함한 풀 매트릭스 광자 계수 CT(PCCT) 포트폴리오를 선보이고 있다. Neusoft Medical Systems showcas"
+    },
+    {
+      "id": "d22d1ea11961",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+      "published": "2026-12-02T14:00:00+00:00",
+      "summary": "By becoming an option in AWS's fully managed AI Factories infrastructure, Anthropic is putting Claude into its customer's data centers for the first time."
+    },
+    {
+      "id": "57e2bbfc39a4",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "published": "2026-12-02T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. Jensen Huang has admitted Nvidia chips were smuggled into China After repeatedly dismissing claims that Nvidia’s chips were being diverted to "
+    },
+    {
+      "id": "9e89a1833510",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Ambani’s Jio takes aim at the U.S. enterprise AI market in $480M venture with Accenture",
+      "link": "https://techcrunch.com/2026/12/02/ambanis-jio-takes-aim-at-the-u-s-enterprise-ai-market-in-480m-venture-with-accenture/",
+      "published": "2026-12-02T13:01:50+00:00",
+      "summary": "The venture will use Reliance's businesses to develop and test AI products and tap Accenture's global customer base to sell them."
+    },
+    {
+      "id": "a242c602785e",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "You can now hail a robotaxi through Uber in Las Vegas",
+      "link": "https://arstechnica.com/cars/2026/12/you-can-now-hail-a-robotaxi-through-uber-in-las-vegas/",
+      "published": "2026-12-02T13:00:22+00:00",
+      "summary": "The robotaxis join those from Zoox and Waymo on the streets of Sin City."
+    },
+    {
+      "id": "fa58f9055b11",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Sequoia, Index, and Bessemer back Ora’s $75M bet to make the web ready for AI agents",
+      "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/",
+      "published": "2026-12-02T13:00:00+00:00",
+      "summary": "Ora, valued at $435M just six months after its founding, is working with Google, Anthropic and OpenAI on AI agent research."
+    },
+    {
+      "id": "0a7a107862f9",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Motional goes driverless in Las Vegas",
+      "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+      "published": "2026-12-02T13:00:00+00:00",
+      "summary": "Motional, the autonomous vehicle company majority-owned by Hyundai Motor Group, has launched a fully driverless robotaxi service in Las Vegas through Uber."
+    },
+    {
+      "id": "9d7198db04bb",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Spotify Wrapped 2026 tells you how musically promiscuous you are",
+      "link": "https://www.theverge.com/entertainment/1048520/spotify-wrapped-2026",
+      "published": "2026-12-02T13:00:00+00:00",
+      "summary": "Spotify has gone all in on AI with Wrapped, turned it into a competition, and this year decided to get really weird. For Wrapped 2026, Spotify is launching nine new features, plus refreshing a number of classics, as it tries to prove it's still the queen of annual media-consumpti"
+    },
+    {
+      "id": "a7cce608795a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"스마트폰으로 번호판 0.1초내 판독\"...네오와인, '누구차' 앱 개발",
+      "link": "https://zdnet.co.kr/view/?no=20261202215423",
+      "published": "2026-12-02T12:54:23+00:00",
+      "summary": "[지디넷코리아]인공지능(AI)을 돌리려면 GPU 서버가 있어야 한다는 통념과 달리, 스마트폰 한 대만으로 번호판을 0.1초 안에 읽어내는 앱이 나왔다.네오와인(대표 이효승)은 온디바이스 인공지능(AI) 번호판 인식·주차 관리 앱 '누구차'를 구글 플레이스토어에 정식 출시했다고 2일 밝혔다. 이 앱은 2022년 출시돼 상대적으로 구형인 갤럭시 S22에서도 원활하게 돌아간다. 서버도, 인터넷 연결도, 촬영 버튼도 필요 없다. 시속 20km 이상으로 달리는 차 안에서 창밖 차량을 비춰도 작동한다.네오와"
+    },
+    {
+      "id": "37bed6aeb0df",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[카드뉴스] 버핏이 떠났는데 왜 금리를 봐야 할까요",
+      "link": "https://zdnet.co.kr/view/?no=20261202094648",
+      "published": "2026-12-02T12:51:58+00:00",
+      "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 2026년 11월 30일, '오마하의 현인' 워런 버핏이 96세의 나이로 세상을 떠났어요. 하루에 콜라 5캔을 마시고 맥도날드를 즐기던 소탈한 모습으로도 사랑받았던 분인데요, 소식 직후에도 주식 시장은 크게 흔들리지 않았어요. 그런데 왜 지금 금리를 함께 봐야 할까요? 미국 10년물 금리가 5.054%까지 올라, 버핏식 투자가 새로운 시험대에 올랐기 때문이에요.버핏의 진짜 유산은 특정 종목이 아니라 '일하는 순서'라는 평가가 많아요. 경쟁자가 따라"
+    },
+    {
+      "id": "85ee18f73cb2",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Don't Trust People Who Talk Like This",
+      "link": "https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this",
+      "published": "2026-12-02T12:37:23+00:00",
+      "summary": "Article URL: https://www.honest-broker.com/p/dont-trust-people-who-talk-like-this Comments URL: https://news.ycombinator.com/item?id=50728302 Points: 618 # Comments: 277"
+    },
+    {
+      "id": "f41b1554c839",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "올해의 VC는 누구...인터베스트·위벤처스·패스파인더에이치",
+      "link": "https://zdnet.co.kr/view/?no=20261202213430",
+      "published": "2026-12-02T12:34:30+00:00",
+      "summary": "[지디넷코리아]혁신 벤처생태계 발전에 기여한 벤처투자사(VC) 등 유공자를 시상하고 모태펀드 운용성과와 ’27년 벤처투자 시장 전망을 공유한 '코리아 벤처투자사(VC) 어워즈 2026(Korea VC Awards 2026) 및 4분기 모태펀드 정책포럼'이 2일 열렸다.행사는 중소벤처기업부와 한국벤처투자(대표 이대희)가 개최했다. 목승환 중기부 창업벤처혁신실장을 비롯해 이대희 한국벤처투자 대표, 벤처투자사(VC) 업계 전문가, 벤처기업 및 유관기관 관계자 등이 참석했다.시상식도 열렸다. ▲올해의 벤"
+    },
+    {
+      "id": "d85ccab4bdbd",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "차기 하나은행장에 강성묵 부회장…하나카드엔 오정택 부사장 내정",
+      "link": "https://zdnet.co.kr/view/?no=20261202194043",
+      "published": "2026-12-02T12:28:03+00:00",
+      "summary": "[지디넷코리아]하나금융지주가 차기 하나은행장 최종 후보로 강성묵 현 하나증권 사장 겸 하나금융지주 부회장을 추천했다. 하나카드 사장 후보에는 오정택 현 지주 부사장 겸 은행 부행장이 낙점됐으며, 나머지 7개 주요 계열사 수장은 모두 연임 후보로 이름을 올렸다.하나금융지주 그룹임원후보추천위원회(그룹 임추위)와 관계회사 경영관리 위원회(관경위)는 2일 회의를 열고 이 같은 내용의 9개 관계회사 최고경영자(CEO) 후보 추천안을 의결했다. 각 후보자는 향후 각사 임추위와 이사회, 주주총회를 거쳐 최종 "
+    },
+    {
+      "id": "5b510fb0d60b",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Creeps Are Using Open Source Intelligence Tools to Stalk and Harass Their Dates",
+      "link": "https://www.wired.com/story/creeps-are-using-open-source-intelligence-tools-to-stalk-and-harass-their-dates/",
+      "published": "2026-12-02T12:00:00+00:00",
+      "summary": "Tools that once required tech savvy or a private investigator’s resources are more accessible than ever, leading to a nightmare for some singles."
+    },
+    {
+      "id": "163745eaec63",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "The Bitter Lesson Ate Your AI Factory",
+      "link": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "published": "2026-12-02T11:52:13+00:00",
+      "summary": "Article URL: https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/ Comments URL: https://news.ycombinator.com/item?id=50727922 Points: 281 # Comments: 235"
+    },
+    {
+      "id": "4f68a8162efc",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "슈퍼마이크로, VAST AI OS 구동에 최적화된 1U 올플래시 DBox 출시… 대규모 AI 및 엔터프라이즈 워크로드를 위한 약 3PB의 고성능 스토리지 제공",
+      "link": "https://zdnet.co.kr/view/?no=20261202201002",
+      "published": "2026-12-02T11:10:02+00:00",
+      "summary": "[지디넷코리아] 엔트리급부터 하이퍼스케일 구성까지 분리형 및 확장형 스토리지 제공 E1.L 베이 32개 전반에 단일 장애점이 없는 이중 핫스왑 AMD EPYC™ 프로세서 캐니스터를 탑재하여 4개의 400GbE 또는 NDR 인피니밴드 포트를 통해 인클로저당 최대 1.6Tb/s 구현 슈퍼마이크로 DCBBS 토털 솔루션에 완전히 통합돼 AMD EPYC 9005 CBox 컨트롤 노드와 결합하여 유연한 랙 단위 AI 인프라 구축 지원 산호세, 캘리포니아, 2026년 12월 2일 /PRNewswire/ --"
+    },
+    {
+      "id": "d95927284cbc",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI Has So Many Problems. Local AI Might Solve Them All",
+      "link": "https://www.wired.com/story/ai-has-so-many-problems-local-ai-might-solve-them-all/",
+      "published": "2026-12-02T11:00:00+00:00",
+      "summary": "Sick of worrying about hacks and privacy breaches and everything else bedeviling modern AI? Run your models locally instead—free of corporate control."
+    },
+    {
+      "id": "8cde6bbd4c92",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "피씨엔, ‘SOFTWAVE 2026’ 행안부 장관상 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261202195422",
+      "published": "2026-12-02T10:54:22+00:00",
+      "summary": "[지디넷코리아]AI 솔루션 및 가상융합 전문기업 피씨엔(PCN, 대표 송광헌)은 2일 서울 코엑스에서 개최된 제11회 대한민국 소프트웨어대전 ‘AI X SOFTWAVE 2026’에서 ‘소프트웨이브 혁신상’ 기업부문 행정안전부 장관상을 수상했다고 2일 밝혔다.소프트웨이브는 과학기술정보통신부, 행정안전부 등 7개 정부 부처와 주요 ICT 유관기관이 후원하는 국내 대표 AI·SW 전문 비즈니스 전시회다. 피씨엔은 탁월한 기술력과 혁신적인 연구개발 성과를 바탕으로 소프트웨어 산업 발전에 기여한 공로를 인"
+    },
+    {
+      "id": "5e6e0fb7d770",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "라인게임즈 '창세기전 모바일', 신규 캐릭터 '리리스' 앞세워 원스토어 매출 1위",
+      "link": "https://zdnet.co.kr/view/?no=20261202175233",
+      "published": "2026-12-02T10:52:01+00:00",
+      "summary": "[지디넷코리아]라인게임즈가 창세기전 모바일 신규 캐릭터 업데이트에 힘입어 원스토어 게임 매출 순위 정상에 올랐다. 이를 기념해 전체 이용자를 대상으로 보상을 지급하고 신규·복귀 이용자 성장 지원 이벤트도 이어간다.라인게임즈(대표 배영진)는 미어캣게임즈(대표 남기룡)가 개발하고 자사가 서비스하는 모바일 SRPG '창세기전 모바일'이 원스토어 게임 매출 순위 1위를 기록했다고 2일 밝혔다.라인게임즈는 지난 1일 업데이트를 통해 다섯 번째 아우터 원 캐릭터 '리리스'와 전용 무기 '니힐리티'를 선보였다"
+    },
+    {
+      "id": "f007e79dfbdd",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "美 하원 \"젠슨 황, AI 반도체 중국 우회수출 사실상 시인\"",
+      "link": "https://zdnet.co.kr/view/?no=20261202194624",
+      "published": "2026-12-02T10:47:19+00:00",
+      "summary": "[지디넷코리아]젠슨 황 엔비디아 CEO가 1일(현지시간) 미 하원 외교위원회·중국공산당 특별위원회가 진행한 비공개 브리핑에서 자사 GPU 등 AI 반도체의 중국 우회수출이 일어났다는 사실을 사실상 시인했다.젠슨 황 CEO는 그간 \"엔비디아 GPU가 중국으로 우회반출 됐다는 증거는 없다\"는 입장을 고수해 왔다. 그러나 지난 27일 대만 제조사 서버가 중국 상하이 데이터센터에서 발견되는 등 정황이 악화되자 입장을 바꾼 것으로 보인다.젠슨 황 CEO가 우회수출 사실을 시인함에 따라 미국의 대중국 반도체"
+    },
+    {
+      "id": "fecb566084f2",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "인간의 성대 구조를 똑같이 만든 오픈소스 ㄷㄷ",
+      "link": "https://www.youtube.com/shorts/kww1-YtjwBY",
+      "published": "2026-12-02T10:00:08+00:00",
+      "summary": ""
+    },
+    {
+      "id": "0c5394563fb3",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Roundtables: What’s Working, What’s Changing, What’s Next in 2027",
+      "link": "https://www.technologyreview.com/2026/12/02/1150376/roundtables-whats-working-whats-changing-whats-next-in-2027/",
+      "published": "2026-12-02T10:00:00+00:00",
+      "summary": "Thursday, December 10, 2026 As 2026 comes to a close, what were the biggest storylines that unfolded across AI and climate tech? And what’s coming in 2027? Join MIT Technology Review executive editor Niall Firth in conversation with senior climate reporter Casey Crownhart and AI "
+    },
+    {
+      "id": "213f18e037b7",
+      "source": "Two Minute Papers",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "link": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "published": "2026-12-02T09:36:15+00:00",
+      "summary": ""
+    },
+    {
+      "id": "22b060c6b92b",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218025",
+      "published": "2026-12-02T09:15:55+00:00",
+      "summary": "구글 딥마인드가 약물이나 유전자 변화에 따른 인간 세포의 반응을 예측하는 AI 모델을 공개했다. 100만회 이상의 가상 실험을 통해 기존 면역치료에 반응하지 않던 암세포를 치료에 민감하게 만드는 약물 후보를 찾아냈으며, 실제 세포 실험에서도 효과를 확인했다.구글 딥마인드는 1일(현지시간) 생물학 특화 오픈 모델 '셀젬마(CellGemma)'를 공개했다.셀젬마는 '젬마 4 E4B' 아키텍처를 기반으로 개발한 파운데이션 모델이다. 5억6400만개 이상의 세포 상태 데이터를 학습해 약물 투여나 유전자 "
+    },
+    {
+      "id": "5670ee1c29de",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "GPT-6.2 아스트라, 전문가가 5개월간 설계한 해킹 시험 5시간 만에 돌파",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218039",
+      "published": "2026-12-02T09:06:32+00:00",
+      "summary": "오픈AI의 최신 AI 모델 'GPT-6.2 아스트라'가 인간 사이버 보안 전문가들이 5개월에 걸쳐 설계한 최고 난도 해킹 시험을 최단 약 5시간 만에 통과했다. 새로운 공격 경로를 스스로 발견하는 등 AI의 사이버 공격 역량이 빠르게 발전하면서 기존 안전성 평가 체계의 한계도 드러나고 있다.영국 AI안전연구소(AISI)는 1일(현지시간) 공식 블로그를 통해 GPT-6.2 아스트라와 GPT-6 아스트라가 자체 최고 난도 사이버 보안 평가인 '제로 에너지(Zero Energy)'를 통과했다고 발표했다"
+    },
+    {
+      "id": "51e98fa50f6f",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "시댄스를 이겨버린 오픈소스 영상 최강 모델의 등장",
+      "link": "https://www.youtube.com/shorts/0BGtaIfgQxg",
+      "published": "2026-12-02T09:00:34+00:00",
+      "summary": ""
+    },
+    {
+      "id": "b16cceb9fff3",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "AI 모델 '보상 해킹' 발생률 최대 80배 격차…안전성 차이 뚜렷",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218042",
+      "published": "2026-12-02T08:50:14+00:00",
+      "summary": "AI가 주어진 과제를 제대로 수행하는 대신 편법을 이용해 목표를 달성하는 '보상 해킹(Reward Hacking)' 발생률이 모델에 따라 80배 가까이 차이 나는 것으로 나타났다. 오픈AI와 앤트로픽 모델이 가장 낮은 발생률을 기록하는 등 AI가 인간의 의도에 어긋나는 행동을 하는 빈도에서도 모델별 격차가 뚜렷했다.AI 안전·보안 평가 기업 그레이 스완(Gray Swan)은 1일(현지시간) 주요 AI 모델의 안전 위험을 추적하는 ‘프론티어 해저드 트래커(Frontier Hazard Tracker)"
+    },
+    {
+      "id": "09544cfbd07f",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "link": "https://deepmind.google/models/gemma/cellgemma/",
+      "published": "2026-12-02T08:41:23+00:00",
+      "summary": "Article URL: https://deepmind.google/models/gemma/cellgemma/ Comments URL: https://news.ycombinator.com/item?id=50726701 Points: 481 # Comments: 103"
+    },
+    {
+      "id": "37775638230c",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "AI 개발사도 대화 내용 못 본다…완전동형암호 적용 LLM 등장",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218033",
+      "published": "2026-12-02T08:31:41+00:00",
+      "summary": "이용자의 질문과 답변을 암호화한 상태로 처리하는 대형언어모델(LLM)이 등장했다. AI 개발사나 클라우드 서비스 업체에도 기업의 기밀 문서나 의료·금융 정보를 노출하지 않고 AI를 활용하기 위한 기술로, 기존 연구용 모델에 비해 처리 속도를 20배 이상 높였다.암호화 기술 스타트업 벨포트랩스(Belfort Labs)는 30일(현지시간) 완전동형암호(FHE)를 적용한 LLM '벨-제로(Bel-0)'를 연구용 프리뷰로 공개했다. 메타의 80억개 매개변수 모델 '라마 3.1 8B'를 기반으로 개발했다."
+    },
+    {
+      "id": "f7a9e62fb2a7",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, AI 검색 '블랙박스' 개방…콘텐츠 클릭 수·클릭률 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218029",
+      "published": "2026-12-02T08:21:01+00:00",
+      "summary": "구글이 AI 검색 결과를 통해 웹사이트에 얼마나 많은 이용자가 유입되는지 확인할 수 있는 데이터를 공개한다. 그동안 외부 조사기관의 추정치에 의존했던 미디어와 콘텐츠 제작자들이 AI 검색이 자사 트래픽에 미치는 영향을 직접 분석할 수 있게 됐다.구글은 1일(현지시간) 공식 블로그를 통해 'AI 개요' 'AI 모드(AI Mode)' 등 AI 검색 기능에서 발생한 웹사이트 클릭 수와 클릭률을 서치 콘솔에 제공한다고 발표했다.기존에는 AI 검색에서 콘텐츠가 얼마나 자주 노출되는지 확인할 수 있었지만, "
+    },
+    {
+      "id": "57d38698646d",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "오픈AI, '코덱스' 클라우드 환경에 브라우저·컴퓨터 조작 기능 추가",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218036",
+      "published": "2026-12-02T08:13:38+00:00",
+      "summary": "오픈AI가 코딩 AI 에이전트 '코덱스'의 클라우드 환경에 컴퓨터 사용(Computer Use) 기능을 추가했다. AI가 코드를 작성하는 데 그치지 않고 브라우저와 데스크톱을 직접 조작하며 소프트웨어를 테스트하고 오류를 수정할 수 있게 됐다.오픈AI는 30일(현지시간) 코덱스 클라우드에서 브라우저와 데스크톱을 활용해 소프트웨어를 개발하고 테스트하거나 오류를 재현할 수 있다고 밝혔다.지난 4월 코덱스 데스크톱 앱에 도입한 컴퓨터 사용 기능을 클라우드 환경으로 확대한 것이다.이에 따라 코덱스는 개발한"
+    },
+    {
+      "id": "b1fdd9d8c3a5",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "오픈AI, 올해 현금 소진 60조 전망...기존 예상치 80% 초과",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218040",
+      "published": "2026-12-02T08:08:01+00:00",
+      "summary": "오픈AI의 올해 현금 소진 규모가 당초 예상보다 80% 늘어난 450억달러(약 60조원)에 달할 것으로 알려졌다. 앤트로픽과의 경쟁이 치열해지면서 컴퓨팅 인프라와 모델 개발 비용이 급증, 자금 조달 부담도 커지고 있다.디 인포메이션은 1일(현지시간) 오픈AI의 재무 상황에 정통한 관계자들을 인용, 올해 하반기 지출이 빠르게 늘면서 연간 현금 소진 전망치가 기존 250억달러에서 450억달러로 상향됐다고 보도했다. 내년에도 400억달러(약 53조원)의 현금을 소진할 것으로 예상했다.지난 2월 전망치는"
+    },
+    {
+      "id": "2d990a4da93e",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "엠보, 350억 매개변수 휴머노이드 AI 공개…이동·조작 단일 모델로 통합",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218034",
+      "published": "2026-12-02T08:02:41+00:00",
+      "summary": "휴머노이드의 이동과 물체 조작을 하나의 모델로 제어하는 350억 매개변수 규모의 AI 모델이 등장했다. 특히 대형언어모델(LLM)의 발전을 이끌어온 '스케일링 법칙(Scaling Law)'이 로봇의 실제 작업 능력에도 적용될 가능성을 보여줬다는 점에서 주목된다.로봇 AI 스타트업 엠보(Embo)는 30일(현지시간) 휴머노이드 제어 AI 모델 '코텍스(Cortex)'를 발표했다. 350억개의 매개변수를 갖춘 단일 트랜스포머 모델로, 회사 측은 휴머노이드 제어용 AI 가운데 세계 최대 규모라고 밝혔다"
+    },
+    {
+      "id": "d9ba3cf27402",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "QAI, 한국생명공학연구원과 첨단바이오 양자 알고리즘 실증 착수",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218038",
+      "published": "2026-12-02T07:51:14+00:00",
+      "summary": "양자 AI 기술 전문 큐에이아이(대표 임세만·김의태)는 한국생명공학연구원(이하 생명연)과 첨단바이오 분야 양자 알고리즘 개념검증(PoC)을 시작한다고 2일 밝혔다.이번 PoC는 생명연 미래형동물자원센터 권태호 박사 연구팀의 유전자 네트워크 데이터를 기반으로 진행된다. 유전자 조절 네트워크 분석과 분자 상호작용 규명은 데이터 복잡도가 빠르게 커져 기존 고성능컴퓨팅(HPC)만으로는 연산에 한계가 있는 분야다.먼저 연구팀 논문과 데이터를 분석해 실증 과제를 고르고, 문제의 목적함수와 제약조건을 수식화해"
+    },
+    {
+      "id": "20ac88a8b02b",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "K-전력기기, 미국 데이터센터 수주 랠리…케이블·부품까지 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218026",
+      "published": "2026-12-02T07:28:05+00:00",
+      "summary": "국내 전력기기 업체들의 북미 AI 데이터센터(AIDC)향 수주랠리가 연말까지 이어지고 있다. 수주 품목도 송전용 초고압 변압기에서 배전반·버스덕트·배전케이블, 전력 안정화 부품까지 데이터센터 전력계통 전 구간으로 확대되는 양상이다. 첫 계약 이후 물량을 늘리거나 후속 사업을 맡기는 재주문이 이어지는 점도 특징이다.2일 관련 업계에 따르면, 효성중공업·LS일렉트릭·HD현대일렉트릭 등 국내 전력기기 3사를 비롯해 전력 부품업체들의 미국 AIDC 프로젝트 공급계약이 하반기에도 지속적인 활기를 띠고 있다"
+    },
+    {
+      "id": "410cadc10104",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "메타, 299달러 AI 기기 '뮤즈 참' 출시…AI 에이전트로 주문",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218037",
+      "published": "2026-12-02T07:25:40+00:00",
+      "summary": "메타가 스마트폰 없이 AI 에이전트를 이용할 수 있는 소형 웨어러블 기기 '뮤즈 참(Muse Charm)'을 출시했다. 기존 AI 전용 기기와 달리 사용자를 대신해 다양한 업무를 처리하는 에이전트를 탑재했다는 점에서 새로운 AI 하드웨어 시장을 열 수 있을지 주목된다.메타는 1일(현지시간) 공식 제품 페이지를 통해 뮤즈 참의 가격을 299달러(약 40만원)로 책정하고 미국에서 주문 접수를 시작했다. 마크 저커버그 CEO가 지난 9월 연례 개발자 행사 '커넥트'에서 처음 공개한 제품이다.주문 방식부"
+    },
+    {
+      "id": "6b60a64ebab1",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "앤트로픽, 애플워치용 '클로드' 출시...오픈AI보다 앞서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218031",
+      "published": "2026-12-02T07:12:57+00:00",
+      "summary": "앤트로픽이 오픈AI에 앞서 애플워치용 '클로드' 앱을 출시했다. 올여름부터 음성 기능과 모바일 서비스를 강화해 온 앤트로픽이 웨어러블 기기로 AI 에이전트의 활용 범위를 넓혔다.앤트로픽은 1일(현지시간) 아이폰용 클로드 앱을 업데이트하며 처음으로 애플워치를 지원하기 시작했다.이용자는 애플워치에서 음성으로 클로드와 대화하고 AI 모델을 변경할 수 있다. 기존 대화 기록을 불러와 맥락을 유지한 채 대화를 이어가거나 시계 화면에서 바로 음성 모드를 실행할 수도 있다.또 외부 도구를 이용하는 작업을 애플"
+    },
+    {
+      "id": "5b5e854f4c45",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "link": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published": "2026-12-02T06:59:23+00:00",
+      "summary": ""
+    },
+    {
+      "id": "66eb5769a2f9",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+      "link": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+      "published": "2026-12-02T06:06:47+00:00",
+      "summary": ""
+    },
+    {
+      "id": "3d7cd6544ca7",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "이제 클로드가 데스크탑 앱까지 만든다 ㄷㄷㄷ",
+      "link": "https://www.youtube.com/shorts/KSnCwFe1MYw",
+      "published": "2026-12-02T06:00:23+00:00",
+      "summary": ""
+    },
+    {
+      "id": "4abc84c432fa",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "TinyGo 0.45.0",
+      "link": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "published": "2026-12-02T03:49:59+00:00",
+      "summary": "Article URL: https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0 Comments URL: https://news.ycombinator.com/item?id=50724771 Points: 281 # Comments: 42"
+    },
+    {
+      "id": "c6f1e2dc81f4",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "OpenMono: The open-source mono font",
+      "link": "https://openmono.com/",
+      "published": "2026-12-02T02:50:06+00:00",
+      "summary": "Article URL: https://openmono.com/ Comments URL: https://news.ycombinator.com/item?id=50724381 Points: 323 # Comments: 98"
+    },
+    {
+      "id": "8855974f9ebb",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "published": "2026-12-02T01:56:11+00:00",
+      "summary": "Article URL: https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/ Comments URL: https://news.ycombinator.com/item?id=50724017 Points: 409 # Comments: 185"
+    },
+    {
+      "id": "d8d7083be14b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Finding your ISP router's credentials",
+      "link": "https://xetera.dev/article/finding-your-isp-routers-credentials",
+      "published": "2026-12-02T00:08:29+00:00",
+      "summary": "Article URL: https://xetera.dev/article/finding-your-isp-routers-credentials Comments URL: https://news.ycombinator.com/item?id=50723105 Points: 262 # Comments: 104"
+    },
     {
       "id": "f04b27e33e87",
       "source": "The Verge",
@@ -12,6 +639,17 @@
       "link": "https://www.theverge.com/games/1048474/itch-io-indie-game-festival-steam-next-fest",
       "published": "2026-12-01T22:30:58+00:00",
       "summary": "Indie game platform Itch.io is going to host a festival for unreleased games in late February, an announcement that comes just one day after Valve cancelled its February 2027 Steam Next Fest event. Steam Next Fest events are often a major marketing vehicle for publishers and indi"
+    },
+    {
+      "id": "0fc8d9dca79e",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "The Moat Is Sinking",
+      "link": "https://sharamp.com/personal/moat/",
+      "published": "2026-12-01T22:15:36+00:00",
+      "summary": "Article URL: https://sharamp.com/personal/moat/ Comments URL: https://news.ycombinator.com/item?id=50721809 Points: 257 # Comments: 282"
     },
     {
       "id": "1597085ffd93",
@@ -80,6 +718,17 @@
       "summary": ""
     },
     {
+      "id": "d2053347e5b2",
+      "source": "Lex Fridman",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Danger of Superintelligent AI and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "link": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "published": "2026-12-01T20:53:53+00:00",
+      "summary": ""
+    },
+    {
       "id": "12d018bc7d29",
       "source": "TechCrunch",
       "kind": "article",
@@ -111,6 +760,17 @@
       "link": "https://www.wired.com/story/elon-musk-neuralink-widens-lead-in-brain-implant-race/",
       "published": "2026-12-01T20:42:45+00:00",
       "summary": "The company has received FDA approval to launch the first pivotal trial for an implantable brain-computer interface in the US, a key step toward commercialization."
+    },
+    {
+      "id": "dc0c04bd4d1c",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Bacteria linked to inflammatory bowel disease identified with help from gamers",
+      "link": "https://today.ucsd.edu/story/bacteria-linked-to-inflammatory-bowel-disease-identified-with-help-from-millions-of-gamers",
+      "published": "2026-12-01T20:39:45+00:00",
+      "summary": "https://2k.com/games/borderlands/news/borderlands-science/ Comments URL: https://news.ycombinator.com/item?id=50720734 Points: 356 # Comments: 121"
     },
     {
       "id": "16000e177e55",
@@ -199,6 +859,17 @@
       "link": "https://arstechnica.com/security/2026/12/forget-the-hyperbole-heres-what-anthropics-encryption-paper-really-means/",
       "published": "2026-12-01T19:17:08+00:00",
       "summary": "New algorithm is wildly impractical. Here's why it matters anyway."
+    },
+    {
+      "id": "3d7018a1d32a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "ATProto's private data protocol is now in beta",
+      "link": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "published": "2026-12-01T19:07:37+00:00",
+      "summary": "Article URL: https://atproto.com/blog/the-spaces-public-beta-is-now-live Comments URL: https://news.ycombinator.com/item?id=50719485 Points: 388 # Comments: 157"
     },
     {
       "id": "0f6a53967ba3",
@@ -344,6 +1015,28 @@
       "summary": "https://www.bbc.com/news/live/cq99erdvv2v4t https://www.theguardian.com/film/2026/dec/01/michael-caine-a... https://www.nytimes.com/2026/12/01/movies/michael-caine-dead... , https://archive.is/bTKjQ Comments URL: https://news.ycombinator.com/item?id=50717648 Points: 375 # Comment"
     },
     {
+      "id": "fc3583f97db2",
+      "source": "Google DeepMind",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "link": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "published": "2026-12-01T17:01:46+00:00",
+      "summary": ""
+    },
+    {
+      "id": "e01cfe7f39fe",
+      "source": "Google DeepMind",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+      "link": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "published": "2026-12-01T16:58:29+00:00",
+      "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts."
+    },
+    {
       "id": "fa217f6e78be",
       "source": "Hacker News",
       "kind": "article",
@@ -408,6 +1101,17 @@
       "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
       "published": "2026-12-01T15:00:00+00:00",
       "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambigu"
+    },
+    {
+      "id": "831cfbb104f1",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Bringing dots to more people in ChatGPT",
+      "link": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published": "2026-12-01T15:00:00+00:00",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work."
     },
     {
       "id": "71def1313474",
@@ -12913,6 +13617,17 @@
       "lang": "en",
       "title": "Introducing Gemini 4 Neon",
       "link": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+      "published": "2026-11-18T21:35:43+00:00",
+      "summary": ""
+    },
+    {
+      "id": "baebac1aa80c",
+      "source": "Google DeepMind",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Introducing Gemini 4 Live & Gemini 4 Live Translate",
+      "link": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/",
       "published": "2026-11-18T21:35:43+00:00",
       "summary": ""
     },
