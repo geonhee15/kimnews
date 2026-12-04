@@ -1,7 +1,546 @@
 {
-  "updated_at": "2026-12-03T19:14:41.279835+00:00",
-  "count": 21170,
+  "updated_at": "2026-12-04T09:56:56.038249+00:00",
+  "count": 21226,
   "items": [
+    {
+      "id": "53fa87b670a4",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "수능 전형 폐지한다는 카이스트...뭘 하려고???",
+      "link": "https://www.youtube.com/shorts/ihQkmb62jns",
+      "published": "2026-12-04T09:00:37+00:00",
+      "summary": ""
+    },
+    {
+      "id": "b8c5cfebd352",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "BTS부터 코르티스까지…하이브, 응원봉 1200개로 미디어아트 전시",
+      "link": "https://zdnet.co.kr/view/?no=20261204175854",
+      "published": "2026-12-04T08:58:54+00:00",
+      "summary": "[지디넷코리아]하이브가 소속 아티스트의 공식 응원봉을 활용한 미디어아트 전시를 선보인다. 공연장에서 아티스트와 팬을 연결하는 응원봉을 전시 콘텐츠로 활용해 새로운 팬 경험을 제공한다는 취지다.하이브는 오는 15일부터 27일까지 13일간 서울 용산 사옥 1층에서 '하이브 뮤직그룹 공식 응원봉 팝업'을 개최한다고 4일 밝혔다.이번 팝업에서는 지코·방탄소년단(BTS)·세븐틴·투모로우바이투게더·엔하이픈·에반·르세라핌·뉴진스·앤팀·보이넥스트도어·투어스·아일릿·캣츠아이·코르티스 등 14개 팀의 공식 응원봉을"
+    },
+    {
+      "id": "023ac1dc6c22",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "published": "2026-12-04T08:50:43+00:00",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up."
+    },
+    {
+      "id": "dd9214580f2f",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "클로드, 오픈AI 모델의 연구 활용해 90년 된 수학 난제에 반례 제시",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218102",
+      "published": "2026-12-04T08:49:43+00:00",
+      "summary": "앤트로픽이 '클로드'를 활용해 약 90년간 해결되지 않은 수학 난제에 반례를 제시했다. 한 AI가 생산한 새로운 지식이 다른 AI의 후속 연구에 활용되며 과학적 발견을 가속할 가능성을 보여준 사례다.앤트로픽은 2일(현지시간) 깃허브를 통해 'ℓ² 공간의 불변 부분공간 문제에 대한 반례'라는 논문을 공개했다.1930년대부터 연구된 불변 부분공간 문제는 함수해석학의 대표적인 난제 중 하나다. 쉽게 말해 무한 차원의 수학적 공간에 일정한 연산을 적용할 때, 그 연산을 반복해도 범위를 벗어나지 않는 부분"
+    },
+    {
+      "id": "0dd919e963df",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"중독 유발 설계 막아야\"…디지털안전법 제정 논의 본격화",
+      "link": "https://zdnet.co.kr/view/?no=20261204170126",
+      "published": "2026-12-04T08:45:13+00:00",
+      "summary": "[지디넷코리아]온라인 플랫폼에서 발생하는 이용자 피해를 줄이기 위해 서비스 설계 단계부터 사업자에게 안전 확보 책임을 부과해야 한다는 주장이 나왔다. 불법·유해정보를 신고받아 삭제하거나 차단하는 기존의 사후 대응 방식만으로는 이용자 보호에 한계가 있다는 이유에서다.이주희 더불어민주당 국회의원, 한국청소년정책연구원은 4일 서울 영등포구 국회의원회관에서 ‘플랫폼의 책임과 이용자의 권리 디지털안전법안 공개 토론회’를 개최했다. 이번 토론회에서는 지난 9월 세 차례 공개토론회와 비공개 연속세미나 15차례"
+    },
+    {
+      "id": "c14d05ffaee0",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+      "published": "2026-12-04T08:25:37+00:00",
+      "summary": "네이버·쿠팡·무신사 등 국내 대형 플랫폼 기업들이 AI 에이전트 '피클'의 접근을 제한하는 사례가 잇따르고 있다. 오는 15일 대국민 AI 서비스 '모두의 AI' 출시를 앞둔 정부도 피클 접속 허용 여부를 놓고 고심 중인 것으로 알려졌다.피클은 이용자 대신 웹사이트나 앱에 접속해 식당 예약, 고객센터 문의 등을 처리하는 개인용 AI 에이전트로, 지난 10월 국내 베타 서비스 개시 후 한 달새 40만 명이 이용하는 등 빠른 성장세를 보이고 있다.가장 강도 높은 입장을 내놓은 쿠팡이다. 4일부터 개정"
+    },
+    {
+      "id": "92c09c5899f9",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "미니맥스, 중국산 AI 칩에 최적화한 'M4' 공개...2조7400억 매개변수",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218100",
+      "published": "2026-12-04T08:21:05+00:00",
+      "summary": "미니맥스가 중국산 AI 반도체에 최적화한 2조7400억개 매개변수 규모의 초대형 모델을 선보였다. 미국의 반도체 수출 규제로 첨단 AI 칩 확보가 어려운 상황에서도 모델 아키텍처와 추론 기술 개선을 통해 엔비디아 GPU를 사용하는 경쟁 모델을 뛰어넘는 처리 효율을 구현했다고 밝혔다.미니맥스는 3일(현지시간) 공식 블로그를 통해 차세대 멀티모달 모델 'M4'를 공개했다.M4는 전체 매개변수 2조7400억개, 토큰당 활성 매개변수 660억개의 전문가 혼합(MoE) 모델로, 최대 100만 토큰의 컨텍스"
+    },
+    {
+      "id": "26c20d6cac48",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "네이버 ‘애드부스트 쇼핑’, 전환 매출 125%↑",
+      "link": "https://zdnet.co.kr/view/?no=20261204171506",
+      "published": "2026-12-04T08:15:06+00:00",
+      "summary": "[지디넷코리아]네이버의 AI 기반 쇼핑 특화 광고 솔루션 '애드부스트 쇼핑'이 집행 초기 광고 전환 매출을 약 125% 높이는 등 쇼핑 사업자의 매출 성장과 비용 효율 개선에 실질적인 효과를 냈다.4일 회사에 따르면, 네이버는 이 같은 분석 결과를 담은 '네이버 애드부스트 쇼핑 효과성 리포트 2026'을 발간했다. 이번 리포트는 연세대학교 이승우 교수·건국대학교 이명구 교수 연구진이 네이버와 공동으로 수행한 연구다. 지난해 2월부터 올해 7월까지 애드부스트 쇼핑을 집행한 스마트스토어 광고주 약 2"
+    },
+    {
+      "id": "354221a9b3f6",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "기술의 GAC, 세계를 잇다: 2026 글로벌 인공지능 제조전자 박람회서 세계적 수준의 GAC 스마트 제조 품질 선보여",
+      "link": "https://zdnet.co.kr/view/?no=20261204171002",
+      "published": "2026-12-04T08:10:02+00:00",
+      "summary": "[지디넷코리아]마카오 2026년 12월 4일 /PRNewswire/ -- 12월 3일 마카오 코타이 엑스포(Cotai Expo)에서 2026 글로벌 인공지능 제조전자 박람회(AIE 2026)가 개막했다. GAC 인터내셔널(GAC International)은 '장인정신과 기술이 만나는 곳(WHERE CRAFT MEETS TECHNOLOGY)'을 주제로 첨단 기술이 적용된 AION i60과 GAC All-New M8 PHEV L, AISTALAND GX7 이렇게 세 모델을 기술 및 에너지 생태계 전시"
+    },
+    {
+      "id": "64784c194ea4",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "MS, 1시간 음성을 6초 만에 텍스트로...'MAI 트랜스크라이브 2.5' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218121",
+      "published": "2026-12-04T08:08:13+00:00",
+      "summary": "마이크로소프트(MS)가 1시간 분량의 음성을 6초 이내에 텍스트로 변환하는 자체 AI 모델을 공개했다. 처리 속도는 경쟁 모델의 최대 8.7배에 달하며, 다국어 음성 인식 정확도 평가에서도 구글과 오픈AI 등의 모델을 앞섰다.MS는 3일(현지시간) 차세대 음성 인식 모델 'MAI 트랜스크라이브 2.5(MAI Transcribe 2.5)'를 출시했다고 밝혔다.기존 모델이 지원하던 60개 언어에서 단어 오류율(WER)을 23% 줄였으며, 지원 언어도 65개로 확대했다.여러 사람이 대화하는 복잡한 환경"
+    },
+    {
+      "id": "0443371139ae",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "메타, 스마트워치 개발 재개…AI 에이전트 '뮤즈' 탑재",
+      "link": "https://zdnet.co.kr/view/?no=20261204090751",
+      "published": "2026-12-04T08:02:15+00:00",
+      "summary": "[지디넷코리아]메타가 스마트워치 개발 계획을 재개했다. 인공지능(AI) 에이전트 '뮤즈'를 중심으로 하드웨어 전략을 재편하면서 애플 아이폰과 유사한 형태의 기기 개발 가능성도 열어둬 주목된다.맥루머스 등 외신은 3일(현지시간) 앤드류 보스워스 메타 최고기술책임자(CTO)가 블룸버그의 팟캐스트 '파워온'에 출연해 스마트워치를 비롯해 스마트폰처럼 크고 직사각형 형태의 터치스크린을 갖춘 기기 개발을 검토할 수 있다고 밝혔다고 보도했다.보스워스 CTO는 사용자들이 더 큰 디스플레이를 원하는 이유 중 하나"
+    },
+    {
+      "id": "042eb28f451b",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+      "link": "https://zdnet.co.kr/view/?no=20261204143035",
+      "published": "2026-12-04T08:00:01+00:00",
+      "summary": "[지디넷코리아]인텔이 대면적 인공지능(AI) 반도체를 위한 최첨단 패키징 'EMIB-T'의 첫 고객사 설계를 마치고, 내년 본격적인 양산에 나선다. 삼성전자·SK하이닉스·마이크론 등 메모리 3사와의 고대역폭메모리(HBM) 검증도 이미 완료한 상황이다.인텔은 4일 '첨단 패키징 라운드테이블’을 열고 EMIB-T(임베디드 멀티 다이 인터커넥트 브릿지-실리콘관통전극)의 핵심 기술력 및 개발 전략을 공개했다.인텔 파운드리 사업부에서 첨단 패키징 사업 개발 부문을 총괄하는 마크 P. 가드너 부사장은 \"EM"
+    },
+    {
+      "id": "70ebbdffe290",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, AI 협업 게임 제작 도구 '필로우포트' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218120",
+      "published": "2026-12-04T07:58:57+00:00",
+      "summary": "구글이 AI를 활용해 2D·3D 게임을 제작하고 다른 이용자와 함께 발전시킬 수 있는 도구를 선보였다. 코딩 지식 없이 게임을 제작하는 것은 물론, 게임 화면에 직접 그림을 그려 수정 사항을 전달할 수 있는 것이 특징이다.구글은 3일(현지시간) 공식 블로그를 통해 실험용 AI 게임 제작 도구 '필로우포트(Pillowfort)'를 공개했다. '제미나이 4' 모델 제품군을 기반으로 개발했으며, 웹 브라우저에서 이용할 수 있다.이용자는 텍스트로 게임 아이디어를 설명하거나 직접 그린 스케치와 이미지를 업"
+    },
+    {
+      "id": "a6206859c832",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218110",
+      "published": "2026-12-04T07:52:16+00:00",
+      "summary": "구글이 환자 기록 분석과 임상 지침 검색 등 의료진의 진료 업무를 지원하는 에이전트 기능을 강화한 의료 업무 지원 AI 모델을 공개했다. 특히 소형 모델은 인터넷 연결 없이 스마트폰에서도 구동할 수 있도록 설계했다.구글은 3일(현지시간) 공식 블로그를 통해 오픈 모델 '메드젬마 2(MedGemma 2)'를 공개했다.'젬마 4(Gemma 4)'를 기반으로 의료 지식을 추가 학습한 멀티모달 모델이다. 의료 텍스트와 영상 처리뿐 아니라 실제 진료 업무를 지원하기 위한 외부 도구 활용 능력을 강화한 것이"
+    },
+    {
+      "id": "9b99b9faf9e5",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "더플레이토 ‘티로’, 기부금 모아 어르신 난방비·생필품 지원",
+      "link": "https://zdnet.co.kr/view/?no=20261204165211",
+      "published": "2026-12-04T07:52:11+00:00",
+      "summary": "[지디넷코리아]더플레이토가 운영하는 AI 서비스 '티로'가 연말을 맞아 홀로 겨울을 보내는 어르신들을 위한 기부금을 전달했다.4일 회사에 따르면, 모인 기부금은 추운 겨울을 홀로 보내는 어르신들의 난방비·생필품 등 물품 지원에 전액 사용된다. 이번 나눔에는 ▲리드스팟(대표 안덕진) ▲우기(대표 김성욱) ▲알바트로스(한국지사장 박윤찬)도 뜻을 함께했다.티로는 대화를 실시간으로 기록하고 맥락을 담은 요약노트를 제공하는 AI 서비스다. 출시 2년 만에 가입자 30만명 이상을 확보했으며, LG유플러스 등"
+    },
+    {
+      "id": "ff1d9497ac1a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "출시 열흘 앞둔 '실버 팰리스'…AGF 2026 출전 분위기는",
+      "link": "https://zdnet.co.kr/view/?no=20261204164839",
+      "published": "2026-12-04T07:51:30+00:00",
+      "summary": "[지디넷코리아]엘리멘타가 신작 '실버 팰리스' 정식 출시를 열흘 앞두고 국내 서브컬처 게임 이용자들과 만났다. 게임 시연부터 세계관을 활용한 체험형 콘텐츠까지 마련하며 출시 전 기대감을 높였다.4일 경기 고양시 일산 킨텍스에서 개막한 'AGF 2026' 실버 팰리스 부스에는 신작을 미리 체험하려는 관람객들의 발길이 이어졌다. 엘리멘타는 이번 행사에 공식 스폰서로 참가해 실버 팰리스를 국내 이용자에게 처음으로 오프라인에서 선보였다. 게임 배경인 빅토리아풍 산업도시 '실버니아'를 테마로 부스를 꾸며 "
+    },
+    {
+      "id": "c0fcbedc7031",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "루드다이나믹스, 부산 ‘무한도전’ 팝업스토어서 ‘루드봇’ 선보여",
+      "link": "https://zdnet.co.kr/view/?no=20261204164534",
+      "published": "2026-12-04T07:45:34+00:00",
+      "summary": "[지디넷코리아]루드다이나믹스가 이달 4~13일 부산 신세계 센텀시티에서 열리는 MBC 예능 '무한도전' 팝업스토어 '무한도전 명수는 12살'에 출연자 박명수·정준하를 구현한 캐릭터 로봇을 선보인다.4일 회사에 따르면, 무한도전 명수는 12살은 인기 특집을 재해석해 어린 시절 골목길과 황금잉어 뽑기, 특별 포토존, '12살의 나에게 쓰는 편지' 코너 등을 마련한 공간이다. 팝업 메인 입구에는 이족보행 캐릭터 로봇 '루드봇'에 박명수·정준하 캐릭터를 입힌 로봇 각 1대씩 총 2대가 배치된다. 두 로봇"
+    },
+    {
+      "id": "219031d8a373",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "\"트랜스포머 대체 목표\"...400만 토큰 추론 모델 '서브Q 서번트' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218109",
+      "published": "2026-12-04T07:45:00+00:00",
+      "summary": "AI 스타트업 서브쿼드래틱(Subquadratic)이 400만 토큰의 컨텍스트를 지원하는 저비용 추론 모델을 출시했다. 기존 트랜스포머의 구조적 한계로 꼽히는 장문 처리 연산량 문제에 대응한 것으로, 대규모 코드 저장소와 기업 문서를 처리하는 AI 에이전트의 비용 절감에 초점을 맞췄다.서브쿼드래틱은 2일(현지시간) 공식 블로그를 통해 독자적인 희소 어텐션 기술을 적용한 초장문 추론 모델 '서브Q 서번트(SubQ Savant)'를 공개했다.핵심은 자체 개발한 '서브쿼드래틱 희소 어텐션(SSA)' 기"
+    },
+    {
+      "id": "cb6ca785cf6c",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "미스트랄, 자동차 충돌 예측 AI '크래스트랄' 공개...피지컬 AI로 영역 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218113",
+      "published": "2026-12-04T07:20:52+00:00",
+      "summary": "미스트랄 AI가 자동차 충돌 시 차량의 구조적 변형을 수초 만에 예측하는 모델을 선보였다. 특히 대형언어모델(LLM)에서 확인된 스케일링 법칙이 물리 시뮬레이션에도 적용된다는 연구 결과를 바탕으로 피지컬 AI 시장으로 사업 영역을 넓히고 있다.미스트랄은 3일(현지시간) 공식 블로그를 통해 물리 시뮬레이션 특화 모델 '미스트랄 크래시 다이내믹스(Mistral Crash Dynamics)', 일명 '크래스트랄(Crashtral)'을 공개했다.산업용 AI 모델 제품군인 '포지드(Forged)'의 최신 "
+    },
+    {
+      "id": "a11f2c1385f2",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "앤트로픽 \"삶의 만족도, AI 사용량 아닌 사용 목적과 관련\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218111",
+      "published": "2026-12-04T07:10:00+00:00",
+      "summary": "AI를 얼마나 많이 사용하는지보다는 어떤 목적을 가지고 사용하는지가 삶의 만족도와 관련이 있다는 연구 결과가 나왔다. 특히 18~24세 이용자는 6개월 사이 자신의 능력에 대한 자신감이 다른 연령대에 비해 크게 떨어진 것으로 나타났다.앤트로픽은 2일(현지시간) 클로드 이용자 2192명을 대상으로 실시한 'AI 사용과 삶의 질(Wellbeing and AI use)' 연구 결과를 공개했다. 연구진은 2026년 3월 설문과 인터뷰에 참여한 2192명 가운데 2026년 9월 624명을 대상으로 추적 조"
+    },
+    {
+      "id": "687f6094c7bc",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "블랙프라이데이 AI 쇼핑 이용 급증...에이전트 결제는 0.5% 미만",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218125",
+      "published": "2026-12-04T07:06:08+00:00",
+      "summary": "블랙프라이데이 기간 AI를 활용한 상품 검색이 크게 늘었지만, AI 에이전트가 직접 결제한 거래의 비중은 1%에도 미치지 못한 것으로 나타났다. 빅테크가 차세대 수익원으로 주목하는 '에이전틱 커머스'가 아직 초기 단계에 머물러 있다는 것을 보여준다.CNBC는 3일(현지시간) 결제·유통업계의 집계 자료를 통해 소비자들이 AI를 활용한 상품 검색과 가격 비교에는 적극적이지만, 구매까지 맡기는 데는 소극적인 것으로 나타났다고 전했다.세일즈포스는 앞서 올해 사이버위크 전체 지출 3570억달러 중 758억"
+    },
+    {
+      "id": "8559fc70169d",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "오픈소스를 너무 믿어도 안되는 이유 ㄷㄷ",
+      "link": "https://www.youtube.com/shorts/yx2eWVLkq-Y",
+      "published": "2026-12-04T07:00:24+00:00",
+      "summary": ""
+    },
+    {
+      "id": "c65ed0d0bb74",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "파도 에너지로 AI 데이터센터 가동...태평양서 실증 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218122",
+      "published": "2026-12-04T06:56:59+00:00",
+      "summary": "파도의 움직임으로 전기를 생산해 바다에서 직접 AI 연산을 수행하는 프로젝트가 실증을 앞두고 있다. AI 데이터센터의 전력 확보와 부지 부족 문제를 해결하기 위한 새로운 방식으로, 내년 상용화를 목표로 하고 있다.월스트리트저널(WSJ)은 3일(현지시간) 미국 스타트업 판탈라사(Panthalassa)가 해상 발전·컴퓨팅 설비인 '오션 3(Ocean 3)'의 실증을 앞두고 최종 점검을 진행 중이라고 보도했다.길이 약 52m, 폭 7.6m의 강철 구조물로, 워싱턴주 에버렛에서 점검을 마친 뒤 태평양 외"
+    },
+    {
+      "id": "4ddced6445d3",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "오픈AI, 연환산 매출 500억달러서 두달째 정체...전망치 20% 하회",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218123",
+      "published": "2026-12-04T06:41:40+00:00",
+      "summary": "오픈AI의 연환산 매출이 두달째 사실상 제자리걸음을 하며 내부 전망치를 크게 밑돈 것으로 알려졌다. 최신 모델인 'GPT-6.2'의 시장 반응이 기대에 미치지 못한 데다 최근 투자 유치 목표까지 축소, 내년 기업공개(IPO)를 앞두고 재무 부담이 커지고 있다.월스트리트저널(WSJ)은 3일(현지시간) 소식통을 인용, 오픈AI의 11월 말 기준 연환산 매출이 500억달러(약 66조원)로 두달 전과 거의 같은 수준이라고 보도했다. 이는 4분기 내부 전망치를 20% 가까이 밑도는 수치다.사라 프라이어 오"
+    },
+    {
+      "id": "5e16f94f13b6",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Keeping HTTPS Connections Safe in Chrome",
+      "link": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "published": "2026-12-04T05:16:56+00:00",
+      "summary": "Article URL: https://blog.google/security/keeping-https-connections-safe-in-chrome/ Comments URL: https://news.ycombinator.com/item?id=50756729 Points: 225 # Comments: 112"
+    },
+    {
+      "id": "2eb955a1a12d",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "내가 주인공인 TV 등장하나??",
+      "link": "https://www.youtube.com/shorts/bHWPltUmOKM",
+      "published": "2026-12-04T05:00:31+00:00",
+      "summary": ""
+    },
+    {
+      "id": "a88ca56bf5d8",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Qwen4-35B-A3B",
+      "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "published": "2026-12-04T02:12:12+00:00",
+      "summary": "https://artificialanalysis.ai/models/qwen4-35b-a3b Comments URL: https://news.ycombinator.com/item?id=50755448 Points: 686 # Comments: 150"
+    },
+    {
+      "id": "85c8ef080a05",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "published": "2026-12-04T00:55:48+00:00",
+      "summary": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an i"
+    },
+    {
+      "id": "5b4b8644959b",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+      "published": "2026-12-04T00:38:56+00:00",
+      "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public."
+    },
+    {
+      "id": "2f90a631700e",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "published": "2026-12-04T00:35:52+00:00",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive."
+    },
+    {
+      "id": "fc207d3015ee",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+      "published": "2026-12-04T00:06:25+00:00",
+      "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The rea"
+    },
+    {
+      "id": "a17c7457e56b",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Silicon Valley, is this your king?",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "published": "2026-12-03T23:15:00+00:00",
+      "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly could. And what I "
+    },
+    {
+      "id": "2e3e1bf11633",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "published": "2026-12-03T22:59:14+00:00",
+      "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of so"
+    },
+    {
+      "id": "548c4cad683d",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "published": "2026-12-03T22:46:02+00:00",
+      "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration."
+    },
+    {
+      "id": "d5221e6dc3eb",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+      "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+      "published": "2026-12-03T22:27:30+00:00",
+      "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions."
+    },
+    {
+      "id": "ef20a9329b95",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "published": "2026-12-03T22:22:38+00:00",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers."
+    },
+    {
+      "id": "4406ee610a5c",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Jensen Huang’s Story Keeps Changing",
+      "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+      "published": "2026-12-03T22:13:08+00:00",
+      "summary": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive."
+    },
+    {
+      "id": "3e0d8c412415",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "9 big moments from Jensen Huang’s hearing",
+      "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+      "published": "2026-12-03T21:47:18+00:00",
+      "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his affairs with former Megaspeed executive and alleged Chinese spy "
+    },
+    {
+      "id": "3c79548d6118",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+      "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+      "published": "2026-12-03T21:41:18+00:00",
+      "summary": "Article URL: https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/ Comments URL: https://news.ycombinator.com/item?id=50752861 Points: 305 # Comments: 212"
+    },
+    {
+      "id": "ab59e587a5fd",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+      "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+      "published": "2026-12-03T21:38:30+00:00",
+      "summary": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold."
+    },
+    {
+      "id": "9f1f598ba4cc",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Congress to Jensen: Seriously?",
+      "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+      "published": "2026-12-03T21:36:56+00:00",
+      "summary": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable companies in the world at the forefront of a rapidly developing tec"
+    },
+    {
+      "id": "a483d6c147ef",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+      "published": "2026-12-03T21:35:43+00:00",
+      "summary": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA."
+    },
+    {
+      "id": "58f9a4f02bcf",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+      "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+      "published": "2026-12-03T21:28:07+00:00",
+      "summary": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down from the single-unit price of $199.99 — the prospect of equippi"
+    },
+    {
+      "id": "4c673cfa7fd5",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "published": "2026-12-03T20:30:54+00:00",
+      "summary": "Article URL: https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090 Comments URL: https://news.ycombinator.com/item?id=50751970 Points: 332 # Comments: 69"
+    },
+    {
+      "id": "d66b400f1f93",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "published": "2026-12-03T20:22:46+00:00",
+      "summary": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint makes the case that OpenAI is \"failing to take adequate action"
+    },
+    {
+      "id": "1daa5301909d",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google gives Googlebook OS some much-needed attention in big December update",
+      "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+      "published": "2026-12-03T20:01:42+00:00",
+      "summary": "Google is addressing several notable pain points in its new laptop OS."
+    },
+    {
+      "id": "efd67df4d433",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "published": "2026-12-03T19:59:55+00:00",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia."
+    },
+    {
+      "id": "05d41e5160a4",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "published": "2026-12-03T19:52:11+00:00",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them."
+    },
+    {
+      "id": "bcfb9b9541a4",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+      "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+      "published": "2026-12-03T19:50:34+00:00",
+      "summary": "Ukraine quadruples-down on robots as Russia commits more human soldiers."
+    },
     {
       "id": "43f1376be62c",
       "source": "TechCrunch",
@@ -34,6 +573,17 @@
       "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
       "published": "2026-12-03T18:39:06+00:00",
       "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says."
+    },
+    {
+      "id": "b071c798dc7c",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
+      "published": "2026-12-03T18:29:02+00:00",
+      "summary": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 430 # Comments: 73"
     },
     {
       "id": "6ac61c7ef6fe",
@@ -113,6 +663,17 @@
       "summary": "If you and your siblings are struggling to figure out what to get mom or dad for the holidays, the Aura Carver is a gift you can all help make special. The 10.1-inch digital photo frame lets multiple people remotely upload photos and videos, and right now, you can pick up the whi"
     },
     {
+      "id": "c2f9d8799d33",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "published": "2026-12-03T17:20:53+00:00",
+      "summary": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 868 # Comments: 297"
+    },
+    {
       "id": "15305930f5d3",
       "source": "The Verge",
       "kind": "article",
@@ -179,6 +740,17 @@
       "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 223 # Comments: 167"
     },
     {
+      "id": "e6e968345ebd",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "How far behind are open-weight models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "published": "2026-12-03T16:22:57+00:00",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 670 # Comments: 530"
+    },
+    {
       "id": "a9315959de06",
       "source": "The Verge",
       "kind": "article",
@@ -212,6 +784,17 @@
       "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 251 # Comments: 81"
     },
     {
+      "id": "ed7c08833b96",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "link": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "published": "2026-12-03T15:52:34+00:00",
+      "summary": "Article URL: https://github.com/MiniMax-AI/MiniMax-M4 Comments URL: https://news.ycombinator.com/item?id=50747624 Points: 497 # Comments: 170"
+    },
+    {
       "id": "c6de14c3a0bb",
       "source": "TechCrunch",
       "kind": "article",
@@ -243,6 +826,17 @@
       "link": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
       "published": "2026-12-03T15:17:42+00:00",
       "summary": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned."
+    },
+    {
+      "id": "7a9c95c11222",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "link": "https://huggingface.co/blog/qwen4",
+      "published": "2026-12-03T15:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "81d877642599",
@@ -471,6 +1065,17 @@
       "category": "AI",
       "lang": "en",
       "title": "Claude's Cryptography AI: Things Got Out of Control",
+      "link": "https://www.youtube.com/watch?v=rQktQuQajV0",
+      "published": "2026-12-03T09:52:34+00:00",
+      "summary": ""
+    },
+    {
+      "id": "d392a7d3327c",
+      "source": "Two Minute Papers",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Claude’s New Discovery Is Not What You Think",
       "link": "https://www.youtube.com/watch?v=rQktQuQajV0",
       "published": "2026-12-03T09:52:34+00:00",
       "summary": ""
@@ -1538,6 +2143,17 @@
       "category": "AI",
       "lang": "en",
       "title": "Threat of AI Superintelligence and the Future of Human Civilization | Lex Fridman Podcast #506",
+      "link": "https://www.youtube.com/watch?v=69lmLakvDdE",
+      "published": "2026-12-01T20:53:53+00:00",
+      "summary": ""
+    },
+    {
+      "id": "81df681a66eb",
+      "source": "Lex Fridman",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Threat of AI Superintelligence | Lex Fridman Podcast #506",
       "link": "https://www.youtube.com/watch?v=69lmLakvDdE",
       "published": "2026-12-01T20:53:53+00:00",
       "summary": ""
