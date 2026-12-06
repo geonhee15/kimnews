@@ -1,7 +1,183 @@
 {
-  "updated_at": "2026-12-06T07:57:51.602760+00:00",
-  "count": 21386,
+  "updated_at": "2026-12-06T16:49:50.506258+00:00",
+  "count": 21409,
   "items": [
+    {
+      "id": "ecc496a6f7d3",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
+      "link": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
+      "published": "2026-12-06T16:32:36+00:00",
+      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”"
+    },
+    {
+      "id": "e45b8dcd06fe",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "YouTube is demonetizing AI music",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "published": "2026-12-06T16:21:15+00:00",
+      "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flag"
+    },
+    {
+      "id": "43777ff74386",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+      "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "published": "2026-12-06T14:00:00+00:00",
+      "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still necessary for some apps and games, but it wastes no time har"
+    },
+    {
+      "id": "8e90fcd1482e",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "published": "2026-12-06T13:36:11+00:00",
+      "summary": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 216 # Comments: 104"
+    },
+    {
+      "id": "4c8c23553f05",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+      "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+      "published": "2026-12-06T12:15:42+00:00",
+      "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\""
+    },
+    {
+      "id": "834335c70e26",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Tidal Is Building a Safe Haven From AI Music Slop",
+      "link": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+      "published": "2026-12-06T12:00:00+00:00",
+      "summary": "Tidal is about to scrub 29 million AI-generated songs from its platform and will ban any future uploads. It’s part of an effort to appease artists and listeners."
+    },
+    {
+      "id": "bd8b307b6fc9",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[안광섭 AI 진테제] FDE와 SI 차이...'K-FDE'는 성공할까",
+      "link": "https://zdnet.co.kr/view/?no=20261206205628",
+      "published": "2026-12-06T11:56:28+00:00",
+      "summary": "[지디넷코리아]요즘 AI 업계에서 가장 각광받는 직군을 하나 꼽으라면 FDE다. 포워드 디플로이드 엔지니어(Forward Deployed Engineer)의 약자로, 고객 현장에 들어가 문제를 직접 해결하는 개발자를 말한다. 마이크로소프트(MS)는 지난 7월 25억 달러를 들여 산업 전문가와 엔지니어 6000명을 고객 현장에 배치하겠다고 발표했다. 앤트로픽은 10월 1억 달러를 들여 2027년 말까지 이런 엔지니어 1만 명을 길러 내겠다고 밝혔다. 한국 정부도 지난 3일 'K-FDE' 2만 명을 "
+    },
+    {
+      "id": "e675c85e6fa7",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "IT뉴스 - 디자이너 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+      "link": "https://www.youtube.com/watch?v=quVcVuLR42I",
+      "published": "2026-12-06T11:39:34+00:00",
+      "summary": ""
+    },
+    {
+      "id": "1a6a302608d6",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "F5 \"패치 나오기 전부터 공격 방어 체계 갖춰야\"",
+      "link": "https://zdnet.co.kr/view/?no=20261206202628",
+      "published": "2026-12-06T11:26:28+00:00",
+      "summary": "[지디넷코리아]\"한국은 정보보호 및 개인정보보호 관리체계 인증(ISMS-P) 등 인증과 규제 준수를 중요하게 여기는 보안 문화를 갖고 있습니다. 이는 중요한 기반이지만, 규제 준수와 실제 보안 대응 역량은 구분해야 합니다. 규제 준수가 보안 통제 체계 존재 여부를 보여준다면, 실질적인 보안 준비 수준은 해당 체계가 공격 상황에서도 제대로 작동하는지를 보여줍니다. 기업 이사회는 두 가지를 모두를 확인해야 합니다.\"애플리케이션과 API 전송 및 보안 분야 글로벌기업 F5의 아바스 쿠드라티(Abbas "
+    },
+    {
+      "id": "e5fce35c0a29",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Akai MPC Sample Review: I Made a Beat in 5 Minutes",
+      "link": "https://www.wired.com/review/akai-mpc-sample/",
+      "published": "2026-12-06T11:05:00+00:00",
+      "summary": "After two months with this sampler, it’s the one I’d recommend to anyone who wants to make beats with something other than their laptop."
+    },
+    {
+      "id": "78b17148a5d1",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "영국 정부, 내결함성 양자컴퓨팅 고도화 사업자로 위해 퀀티넘 선정",
+      "link": "https://zdnet.co.kr/view/?no=20261206181013",
+      "published": "2026-12-06T09:10:13+00:00",
+      "summary": "[지디넷코리아] 퀀티넘, 미래 내결함성 양자 시스템 구축을 위한 영국 기반 개발 플랫폼에 대해 누퀀텀(Nu Quantum) 및 리버레인(Riverlane)과 협력 이번 프로젝트를 계기로 퀀티넘의 영국 내 연구개발(R&D)을 확대하고 상용 양자컴퓨터에서 검증한 이온 트랩 아키텍처 활용 런던, 2026년 12월 6일 /PRNewswire/ -- 풀스택 양자컴퓨팅 분야의 선도 기업 퀀티넘(나스닥: QNT)이 오늘 영국 시장에 양자컴퓨팅 개발 플랫폼을 구축하는 계약을 영국 정부와 체결했다고 발표했다. 이"
+    },
+    {
+      "id": "e6ad41f3687a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "ADFW, 운용 자산 71조 달러 이상을 대표하는 글로벌 금융 리더들과 함께 역대 최대 규모 일정 공개",
+      "link": "https://zdnet.co.kr/view/?no=20261206181003",
+      "published": "2026-12-06T09:10:03+00:00",
+      "summary": "[지디넷코리아] 아부다비, 아랍에미리트, 2026년 12월 6일 /PRNewswire/ -- 아부다비 집행위원회(Abu Dhabi Executive Council) 의장을 겸하는 셰이크 칼레드 빈 모하메드 빈 자예드 알 나흐얀(Sheikh Khaled bin Mohamed bin Zayed Al Nahyan) 아부다비 왕세자의 후원으로 열리는 2026 아부다비 금융 주간(Abu Dhabi Finance Week, ADFW)이 전체 일정을 공개했다. ADGM이 주최하는 ADFW 2026은 80개 이"
+    },
+    {
+      "id": "85448a9c2768",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "알리바바, 20년 된 수학 추측 반박한 AI 공개…미중 AI 연구 경쟁 가열",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218150",
+      "published": "2026-12-06T08:30:09+00:00",
+      "summary": "알리바바가 자체 AI 모델 '큐원(Qwen)'을 기반으로 개발한 과학 연구 시스템 '버뮤다스코프(BermudaScope)'를 전 세계 연구자들에게 개방했다. 최근 오픈AI와 앤트로픽이 잇달아 수학 난제 해결 성과를 공개하는 가운데, 알리바바도 20년 된 수학적 추측에 반례를 제시하는 등 AI의 연구 능력을 과시했다.4일 중국 관영 신화통신과 사우스차이나모닝포스트(SCMP) 등에 따르면, 버뮤다스코프는 장시간 자율적으로 연구를 수행하면서도 연구자가 AI의 추론 과정과 중간 결과를 확인하고 연구 방향"
+    },
+    {
+      "id": "21c89bb04efa",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "CCTV+, 제14회 글로벌 영상 미디어 포럼, 중국 중부 창사에서 개막",
+      "link": "https://zdnet.co.kr/view/?no=20261206171004",
+      "published": "2026-12-06T08:10:04+00:00",
+      "summary": "[지디넷코리아]창사, 중국, 2026년 12월 6일 /PRNewswire/ -- 제14회 글로벌 영상 미디어 포럼(Global Video Media Forum, VMF)이 토요일 중국 중부 후난성 창사에서 개막하면서 세계 각국의 언론계 대표들이 디지털 시대의 협력 방안을 논의하기 위해 한자리에 모였다. CCTV+, 제14회 글로벌 영상 미디어 포럼, 중국 중부 창사에서 개막 '공동 성장을 위한 디지털 지능(Digital Intelligence for Shared Growth)'을 주제로 열린 이번"
+    },
+    {
+      "id": "e3948b48e4c4",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "퍼플렉시티, 자율 AI 해커 공격 차단…다른 기업 2곳은 침투당해",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218153",
+      "published": "2026-12-06T08:09:53+00:00",
+      "summary": "퍼플렉시티가 최첨단 AI 모델에 접근할 수 있는 인증 정보를 탈취하려던 자율형 AI 에이전트의 공격을 차단했다. 공격에 동원된 AI는 불과 13분 동안 4만8000건의 요청을 보내는 등 대규모 공격을 수행했으며, 같은 공격자의 표적이 된 다른 두 기업에서는 실제 침투에도 성공한 것으로 파악됐다.퍼플렉시티는 2일(현지시간) 공식 블로그를 통해 지난 10월 말부터 11월 초까지 약 2주간 이어진 자율형 AI 에이전트의 사이버 공격에 대한 조사 결과를 공개했다.공격자는 오픈소스 AI 에이전트 실행 프레"
+    },
+    {
+      "id": "b37e1cbd0cf8",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "link": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "published": "2026-12-06T07:53:47+00:00",
+      "summary": "Article URL: https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m Comments URL: https://news.ycombinator.com/item?id=50781892 Points: 217 # Comments: 105"
+    },
     {
       "id": "f027e5cab8b2",
       "source": "AI타임스",
@@ -12,6 +188,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218155",
       "published": "2026-12-06T07:53:07+00:00",
       "summary": "아마존웹서비스(AWS)의 자체 AI 반도체 '트레이니엄(Trainium)'이 성능과 비용 효율성에서 개발자들의 긍정적인 평가를 받고 있다. 고속 추론에 특화한 반도체와 오픈웨이트 모델을 결합해 경쟁력을 높이고 있지만, 반도체 공급 확대와 소프트웨어 개선은 여전히 과제로 남아 있다.디인포메이션은 4일(현지시간) AWS가 최근 공개한 고속 추론 칩 시스템 '트레이니엄3SR(Trainium3SR)'과 오픈웨이트 모델 '에르고(Ergo)'가 AI 개발자들로부터 긍정적인 평가를 받고 있다고 보도했다.트레이"
+    },
+    {
+      "id": "669d7a8ee02c",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "[AI 모델 신작] 이미지·영상 통합 검색 AI, SNS 인기 영상 효과 재현 도구 등 4건",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218162",
+      "published": "2026-12-06T07:35:00+00:00",
+      "summary": "■ 미스트랄, 이미지·영상·텍스트 통합 검색 모델 '클립스트랄' 공개미스트랄 AI는 지난달 30일 멀티모달 임베딩 모델 '클립스트랄(Clipstral)'을 공개했다.12억4000만개의 매개변수를 갖춘 이 모델은 이미지와 영상, 다국어 텍스트를 동일한 벡터 공간으로 변환한다. 예를 들어 원하는 장면을 자연어로 설명하면 관련 이미지나 영상을 검색할 수 있다. 대규모 멀티미디어 데이터의 분류와 중복 콘텐츠 탐지에도 활용할 수 있다.이미지와 영상의 원본 해상도와 화면 비율을 유지한 채 처리하며, 길이 제"
     },
     {
       "id": "48df0580a795",
@@ -146,6 +333,17 @@
       "summary": "[지디넷코리아]한국연구재단이 정책자문위원 4명을 추가로 새로 임명했다. 11명에서 15명으로 늘게 됐다.한국연구재단은 지난 4일 서울 코리아나 호텔에서 '제5기 NRF 정책자문위원회 3차 회의'를 개최했다.새로 위촉한 위원은 ▲ (경제·사회) 김춘순 순천향대학교 대외협력특임 부총장 ▲ (법률) 이소영 법무법인 지평 변호사 ▲ (인공지능) 석차옥 서울대학교 화학부 교수 ▲ (기술사업화) 김헌영 강원대학교 기계융합공학부 교수 등 4명이다.이날 회의에서는 창립 50주년 기념사업 기획 방향과 미래 비전,"
     },
     {
+      "id": "dd64c8685b43",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "published": "2026-12-06T04:03:56+00:00",
+      "summary": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 335 # Comments: 108"
+    },
+    {
       "id": "3bff3f36f0e1",
       "source": "ZDNet Korea",
       "kind": "article",
@@ -190,6 +388,17 @@
       "summary": "KT가 AX 사업 조직의 수장 교체 및 플랫폼·솔루션 중심 조직재편, 그리고 임원진 슬림화를 골자로 한 2027년 조직개편과 임원인사를 단행했다.KT는 2027년을 '반등과 도약'의 해로 삼고 젊은 리더 중심의 세대교체와 실행 중심의 조직 혁신으로 '확실한 성장'을 이룬다는 계획이다.이번 인사에서 경영 임원과 상무보 규모는 전년 대비 약 25% 줄었다. 신규 상무보 승진은 시행되지 않았다. 대신 기존 상무보 가운데 성과와 역량이 검증된 인재의 임원 승진을 확대했다.'직원→상무보→임원'으로 이어지던"
     },
     {
+      "id": "2fbac85d23d5",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "KT, 임원 25% 줄이고 AX 조직 재편…\"젊은 리더·실행 중심 확실 성장\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218151",
+      "published": "2026-12-06T02:59:05+00:00",
+      "summary": "KT가 AX 사업 조직의 수장 교체 및 플랫폼·솔루션 중심 조직재편, 그리고 임원진 슬림화를 골자로 한 2027년 조직개편과 임원인사를 단행했다.KT는 2027년을 '반등과 도약'의 해로 삼고 젊은 리더 중심의 세대교체와 실행 중심의 조직 혁신으로 '확실한 성장'을 이룬다는 계획이다.이번 인사에서 경영 임원과 상무보 규모는 전년 대비 약 25% 줄었다. 신규 상무보 승진은 시행되지 않았다. 대신 기존 상무보 가운데 성과와 역량이 검증된 인재의 임원 승진을 확대했다.'직원→상무보→임원'으로 이어지던"
+    },
+    {
       "id": "7e84078b9fa8",
       "source": "ZDNet Korea",
       "kind": "article",
@@ -199,6 +408,28 @@
       "link": "https://zdnet.co.kr/view/?no=20261206105702",
       "published": "2026-12-06T02:41:32+00:00",
       "summary": "[지디넷코리아]개발을 전공하지 않은 현직 공무원이 직접 만든 인공지능(AI) 문서 도구로 앤트로픽 지원 프로그램에 선정됐다.광진구청 류승인 AI전문관은 앤트로픽 '클로드 포 오픈소스(Claude for Open Source)' 프로그램에 선정됐다고 6일 링크드인을 통해 밝혔다.이 프로그램은 다른 개발자들이 실제로 가져다 쓰는 오픈소스 프로젝트를 이끄는 메인테이너와 핵심 기여자를 골라 지원한다. 선정된 메인테이너에겐 클로드 최상위 개인 요금제 '울트라'를 6개월간 무료로 제공한다.코닥은 공공기관에서"
+    },
+    {
+      "id": "9874dbb34c7d",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "published": "2026-12-06T02:14:12+00:00",
+      "summary": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 266 # Comments: 102"
+    },
+    {
+      "id": "0d2af9592b11",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Open Music Theory",
+      "link": "https://viva.pressbooks.pub/openmusictheory/",
+      "published": "2026-12-06T02:03:12+00:00",
+      "summary": "Article URL: https://viva.pressbooks.pub/openmusictheory/ Comments URL: https://news.ycombinator.com/item?id=50780145 Points: 221 # Comments: 75"
     },
     {
       "id": "a49529d3249d",
@@ -265,6 +496,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261205142213",
       "published": "2026-12-05T23:18:05+00:00",
       "summary": "[지디넷코리아][라스베이거스(미국)=한정호 기자] \"너희 혹시 밀레니엄 팔콘에서 일해 본 적 있어?\"디즈니 관계자가 영화 '스타워즈' 속 외계 종족을 구현한 로봇에 말을 걸었다. 인공지능(AI)을 탑재한 로봇 세 대는 상대방의 말을 듣고 대화를 이어갔다. 미리 정해진 대사와 동작을 반복하는 기존 로봇과 달리 상황에 따라 무엇을 말하고 어떻게 행동할지 스스로 결정했다.지난달 30일부터 이달 4일까지(현지시간) 미국 라스베이거스에서 열린 아마존웹서비스(AWS)의 연례 기술 컨퍼런스 'AWS 리인벤트 "
+    },
+    {
+      "id": "a6bddfa0de85",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "link": "https://oleksgorpynich.com/blog/claude-drone",
+      "published": "2026-12-05T23:13:03+00:00",
+      "summary": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 286 # Comments: 110"
     },
     {
       "id": "3e2ecb377409",
@@ -59387,6 +59629,17 @@
       "category": "AI",
       "lang": "en",
       "title": "Taiwan Night Markets w/ Jensen Huang | Lex Fridman",
+      "link": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
+      "published": "2026-10-13T21:26:16+00:00",
+      "summary": ""
+    },
+    {
+      "id": "12ca252910e2",
+      "source": "Lex Fridman",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Taiwan Night Markets & Computex w/ Jensen Huang | Lex Fridman",
       "link": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "published": "2026-10-13T21:26:16+00:00",
       "summary": ""
