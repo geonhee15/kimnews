@@ -1,7 +1,370 @@
 {
-  "updated_at": "2026-12-07T04:15:37.194877+00:00",
-  "count": 21444,
+  "updated_at": "2026-12-07T15:30:25.864296+00:00",
+  "count": 21482,
   "items": [
+    {
+      "id": "906bff949034",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
+      "link": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
+      "published": "2026-12-07T15:20:46+00:00",
+      "summary": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that "
+    },
+    {
+      "id": "d0b101e8e07b",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+      "link": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+      "published": "2026-12-07T14:27:44+00:00",
+      "summary": "About 85,000 AI songs hit Tidal daily, and 96% never get a single listen."
+    },
+    {
+      "id": "b22be1373fd7",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"AI 답변에 쓰인 뉴스, 사용량 따라 대가 매겨야\"",
+      "link": "https://zdnet.co.kr/view/?no=20261207170527",
+      "published": "2026-12-07T14:09:09+00:00",
+      "summary": "[지디넷코리아]생성형 AI가 이용자 질문에 답하기 위해 뉴스를 실시간으로 검색하고 요약하는 만큼, 답변에 쓰인 뉴스의 사용량을 기준으로 언론사에 대가를 지급해야 한다는 주장이 나왔다. 구글과 오픈AI 등 글로벌 AI 기업을 상대로 국내 언론사가 공동으로 협상할 수 있는 체계도 제안됐다.조영신 동국대 교수는 7일 서울 여의도 FKI타워에서 열린 ‘AI 시대, 뉴스의 가치를 묻다’ 세미나에서 “이용자가 구글, 클로드, 챗GPT 등 생성형 AI를 통해 뉴스를 소비하는 일이 늘고 있지만, 현재 그에 따른"
+    },
+    {
+      "id": "2314d25093f8",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "link": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "published": "2026-12-07T14:00:00+00:00",
+      "summary": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation"
+    },
+    {
+      "id": "6a9b5a2dc10e",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "LGU+, AWS 클라우드로 AI 개발 시간 60% 단축",
+      "link": "https://zdnet.co.kr/view/?no=20261207174045",
+      "published": "2026-12-07T13:59:52+00:00",
+      "summary": "[지디넷코리아]LG유플러스가 AI 개발부터 서비스 배포까지 전 과정을 통합한 시스템을 구축해 개발 시간을 60% 이상 단축했다.LG유플러스는 AWS 리인벤트2026에서 AI 개발부터 서비스 배포까지 전 과정을 통합 관리하는 시스템을 구축해 개발 시간을 단축한 사례를 소개했다고 7일 밝혔다.지난 3일(현지시간) 미국 라스베이거스에서 열린 AWS 리인벤트는 아마존웹서비스(AWS)가 매년 펼치는 글로벌 기술 행사다. 올해는 지난달 30일부터 이달 4일까지 열렸으며, 전 세계 기업과 개발자들이 AI, 클"
+    },
+    {
+      "id": "84616e182846",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "구글, AI 에이전트 토큰 낭비 잡는 탐지 기능 공개",
+      "link": "https://zdnet.co.kr/view/?no=20261207222917",
+      "published": "2026-12-07T13:29:17+00:00",
+      "summary": "[지디넷코리아]구글이 AI 에이전트가 쓸모없는 출력에 토큰을 낭비하는 세션을 찾아내는 '토큰 오남용 탐지기(Token Misuse detector)'를 공개했다고 현지 시각 12월 3일 구글 개발자 블로그에서 밝혔다. 토큰은 AI 모델이 글을 처리하는 단위로, 에이전트 이용 요금은 생성한 토큰 수에 따라 매겨진다. 이 기능은 제미나이 엔터프라이즈 에이전트 플랫폼의 '에이전트 이상 탐지(Agent Anomaly Detection)'에 비공개 미리보기로 들어갔다.구글은 외부 이용자에게 공개된 에이전트"
+    },
+    {
+      "id": "b5452646ae8f",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "앤트로픽 투자자 얀 탈린, AI 모델 학습 일시 중단 촉구",
+      "link": "https://zdnet.co.kr/view/?no=20261207222838",
+      "published": "2026-12-07T13:28:38+00:00",
+      "summary": "[지디넷코리아]앤트로픽 투자자이자 스카이프 공동창업자인 얀 탈린이 AI 모델의 추가 학습을 일시 중단하자고 영국 BBC 인터뷰에서 밝혔다. BBC는 현지 시각 12월 5일 탈린이 시사 프로그램 '선데이 위드 로라 쿤스버그'와 한 인터뷰 내용을 보도했다. 탈린은 AI가 사람의 통제에서 벗어나지 못하게 막는 조치가 없으면 앞으로 몇 년 안에 인류가 멸종할 수 있다고 경고했다.탈린은 각국 정부의 인식이 높아지고는 있지만 아직 크게 부족하다고 말했다. 그는 지구상 어떤 정부도 조치를 하지 않으면 앞으로 "
+    },
+    {
+      "id": "9cf698fc6873",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"4차원 매끄러운 푸앵카레 추측 틀렸다\"…오픈AI, 수학계 난제 반증 제시",
+      "link": "https://zdnet.co.kr/view/?no=20261207165313",
+      "published": "2026-12-07T13:28:00+00:00",
+      "summary": "[지디넷코리아]오픈AI가 현대 수학의 대표적인 난제인 '4차원 매끄러운 푸앵카레 추측(Smooth Four-dimensional Poincaré Conjecture)'을 반증했다고 주장하는 논문을 공개했다.미출시 내부 인공지능(AI) 모델을 활용한 연구 성과로 증명의 타당성이 확인되면 리만 가설, 나비에-스토크스 방정식 문제와 함께 올해 AI가 해법을 제시한 주요 수학 난제로 기록될 전망이다.오픈AI는 지난 4일 공식 깃허브 수학 연구 저장소를 통해 '호바노프 호몰로지로 검출한 이국적 4차원 구면"
+    },
+    {
+      "id": "b4f8b0aedd21",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "렉사, FC 바르셀로나 글로벌 파트너 선정",
+      "link": "https://zdnet.co.kr/view/?no=20261207221003",
+      "published": "2026-12-07T13:10:03+00:00",
+      "summary": "[지디넷코리아] 창립 30주년을 맞은 렉사, 2030년까지 FC 바르셀로나의 공식 메모리 및 스토리지 파트너로 활동 바르셀로나, 스페인, 2026년 12월 7일 /PRNewswire/ -- 고성능 메모리 및 스토리지 솔루션을 공급하는 글로벌 기업 렉사(Lexar)가 12월 7일 바르셀로나에서 열린 공식 협약식에서 2030년까지 FC 바르셀로나(FC Barcelona)와 글로벌 파트너로 활동하는 내용의 협약을 체결했다고 밝혔다. 렉사는 FC 바르셀로나의 공식 메모리 및 스토리지 파트너로도 활동하며,"
+    },
+    {
+      "id": "8b6977e2840e",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "link": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "published": "2026-12-07T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point” —Will Douglas Heaven Each time I speak to OpenAI’s chief scientist, Jakub Pacho"
+    },
+    {
+      "id": "c5968d873199",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "AI뉴스 - 디자이너 뛰어넘은 AI, 코인 급락 암호학 위기, Qwen4-35B-A3B, Gemini 4 Live, MiniMax M4, Groktimus 등",
+      "link": "https://www.youtube.com/watch?v=xwLdWewSymg",
+      "published": "2026-12-07T13:00:07+00:00",
+      "summary": ""
+    },
+    {
+      "id": "53aff6cccf91",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "2026 was the make-or-break year for foldable phones",
+      "link": "https://www.theverge.com/tech/1043295/foldable-phones-changed-iphone-duo-passport-2026",
+      "published": "2026-12-07T13:00:00+00:00",
+      "summary": "This was the year that foldable phones changed for good. They changed shape, the market matured, perhaps they even went mainstream, mostly thanks to Apple's arrival. Whether all of us are flipping and folding our phones this way and that 10 years from now, or slab phones are all "
+    },
+    {
+      "id": "093be150996f",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "中, 위성에서 미사일 잡는 무기 시험…美 '발등에 불' [우주로 간다]",
+      "link": "https://zdnet.co.kr/view/?no=20261207145422",
+      "published": "2026-12-07T12:43:10+00:00",
+      "summary": "[지디넷코리아]미국 관리들이 중국이 위성에서 무기를 발사하는 새로운 우주 기반 미사일 방어 시험을 실시했다고 확인하면서 전 세계의 관심이 쏠리고 있다고 IT매체 아스테크니카가 6일(이하 현지시간) 보도했다.5일 미국 태평양사령부 사령관인 새뮤얼 파파로 제독은 레이건 국방 포럼에서 중국의 이례적인 미사일 방어 시험 사실을 확인했다고 밝혔다.파파로 제독은 “중국이 처음으로 우주에서 무기를 발사하는 대담한 행보를 보였다는 사실에 놀랐다”며 “이제 그 실체가 드러났다. 무기 개발 자체는 놀라운 일이 아니"
+    },
+    {
+      "id": "32323daf9538",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[카드뉴스] 배우 논란에도 '두번째 시그널'은 방송돼요",
+      "link": "https://zdnet.co.kr/view/?no=20261207104733",
+      "published": "2026-12-07T12:41:09+00:00",
+      "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 오늘 tvN '두번째 시그널'이 예정대로 첫 방송을 시작하는데요, 방영 전부터 주연 배우 논란으로 뜨거웠던 작품이라 많이 궁금하셨을 거예요. 2025년 12월쯤 주연 배우의 소년범 전력이 알려졌지만, tvN은 작품을 없애지 않고 12월 7일 방송을 택했어요. 다만 제작발표회는 열리지 않았답니다. 사실 제작진은 AI로 얼굴을 바꾸는 방법도 시험해 봤는데요, 2026년 상반기에 진행한 이 시험은 결국 접었어요. 스티커처럼 얼굴만 바꾸려 했지만 아주 작"
+    },
+    {
+      "id": "8013f7571cfb",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Welcome to the age of AI paranoia",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+      "published": "2026-12-07T12:30:00+00:00",
+      "summary": "Hollywood has increasingly embraced AI, but many people have made it clear that they won't support entertainment that in any way uses machine-generated assets, which is probably why many studios aren't open about when they use the technology. But that opaqueness is feeding into a"
+    },
+    {
+      "id": "eb2ba5af9a39",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "RCE Exploit in TeamViewer",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "published": "2026-12-07T11:35:17+00:00",
+      "summary": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 307 # Comments: 75"
+    },
+    {
+      "id": "a14f1c6255cd",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "published": "2026-12-07T11:21:08+00:00",
+      "summary": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development "
+    },
+    {
+      "id": "5b37d43c6aa5",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
+      "link": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+      "published": "2026-12-07T11:00:00+00:00",
+      "summary": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in."
+    },
+    {
+      "id": "62006b5056d8",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "published": "2026-12-07T10:46:20+00:00",
+      "summary": "Article URL: https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/ Comments URL: https://news.ycombinator.com/item?id=50793627 Points: 260 # Comments: 82"
+    },
+    {
+      "id": "5941303482bf",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
+      "link": "https://www.wired.com/story/the-best-organic-mattresses/",
+      "published": "2026-12-07T10:38:00+00:00",
+      "summary": "These natural, organic mattresses are eco-friendly alternatives to conventional models and just as comfortable."
+    },
+    {
+      "id": "bdb92ea18710",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글 \"AI 시대 핵심은 성장 아닌 분배...'집사 경제' 등장할 수도\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218188",
+      "published": "2026-12-07T08:55:00+00:00",
+      "summary": "AI가 막대한 부를 창출하는 시대에도 대다수 인간은 빈곤에 시달릴 수 있다는 경고가 나왔다. AI를 소유한 소수에게 부가 집중되면 경제가 급성장하더라도 대부분의 인간은 부유층을 위한 서비스 노동에 종사하는 '집사 경제(Butler economy)'가 등장할 수 있다는 것이다.알렉스 이마스 구글 딥마인드 AGI 경제학 책임자는 3일(현지시간) 공개된 공식 팟캐스트에서 AI 시대에는 경제 성장 자체보다 AI가 창출한 부를 어떻게 분배하느냐가 중요하다고 지적했다.시카고대학교 부스경영대학원 경제학 교수이"
+    },
+    {
+      "id": "ce883f4d8449",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+      "published": "2026-12-07T08:50:00+00:00",
+      "summary": "귀가 중 차에서 낮게 울리는 소리를 들은 운전자가 주행 소음을 2분간 녹음해 앤트로픽의 ‘클로드’에 분석을 맡겼다. 클로드는 녹음과 주행 속도를 바탕으로 뒷바퀴 베어링을 원인으로 지목했으며, 차주는 이튿날 정비소에서도 같은 진단을 받았다고 밝혔다.레딧 이용자 ‘u/poetry_in_shm’은 클로드 커뮤니티 ‘r/ClaudeAI’에 귀가하던 중 차량에서 평소와 다른 소리가 나기 시작했다고 밝혔다.옆에서 오토바이 엔진을 조정하는 것처럼 낮은 소리가 반복해서 울렸다고 설명했다. 자동차 정비 지식이 없"
+    },
+    {
+      "id": "8547527f9438",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "AI 경쟁을 멈추지 못하는 이유...'재귀적 자기개선'의 승자독식",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218185",
+      "published": "2026-12-07T08:50:00+00:00",
+      "summary": "막대한 개발 비용과 안전 문제에도 불구하고 AI 기업들이 경쟁을 멈추지 못하는 이유로 '재귀적 자기개선(RSI)'의 승자독식 효과가 지목됐다. AI가 스스로 더 뛰어난 AI를 개발하는 단계에 들어서면 불과 몇달의 기술 격차가 경쟁사들이 따라잡기 어려운 지능 격차로 이어질 수 있다는 것이다. 먼저 도달한 기업이 AI 시장을 넘어 세계 경제까지 장악할 가능성도 제기됐다.AI 발전 시나리오 'AI 2027'의 공동 저자인 다니엘 코코타일로 전 오픈AI 연구원은 1일(현지시간) 공개된 렉스 프리드먼과의 "
+    },
+    {
+      "id": "c8014c61c149",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "AI에 GPU 16개·24시간 주고 사전학습 맡겨…일부 인간 개발 모델 앞서",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218183",
+      "published": "2026-12-07T08:50:00+00:00",
+      "summary": "AI 에이전트에 엔비디아 H100 GPU 16개와 24시간을 주고 언어모델 개발을 맡겼더니, 일부 인간 개발 모델보다 적은 학습 연산으로 더 높은 평가 점수를 냈다. 연구진은 AI가 후속 모델을 만들고 그 모델이 다시 다음 모델을 개선하는 ‘재귀적 자기개선(RSI)’의 진전을 추적하기 위해, 우선 사전학습을 어디까지 자동화할 수 있는지 평가했다.MATS 리서치와 튀빙겐 AI 센터 등이 참여한 연구진은 4일(현지시간) AI 에이전트의 사전학습 능력을 평가하는 ‘프리트레인벤치(PreTrainBench"
+    },
+    {
+      "id": "eb1b0370d5a6",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "So all software is free as in money now?",
+      "link": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "published": "2026-12-07T08:43:46+00:00",
+      "summary": "Article URL: https://matduggan.com/so-all-software-is-free-as-in-money-now/ Comments URL: https://news.ycombinator.com/item?id=50792816 Points: 222 # Comments: 199"
+    },
+    {
+      "id": "481da6e17ecc",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "월 200달러 AI 구독 비교했더니...구글 'AI 울트라'가 가장 많은 작업 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218191",
+      "published": "2026-12-07T08:35:28+00:00",
+      "summary": "구글과 오픈AI, 앤트로픽의 월 200달러대 최고급 AI 구독 상품을 비교한 결과, 구글의 ‘AI 울트라’에서 예상 작업량이 가장 많았다. 비교 대상 가운데 에이전트 아레나 지수 최고점은 앤트로픽의 ‘클로드 페이블 5.2’가 기록했다.AI 평가기관 아레나는 4일(현지시간) 에이전트 아레나 데이터와 세미애널리시스의 추정치를 바탕으로 구독 상품별 월간 사용 한도를 API 정가로 환산한 금액을 모델별 작업당 API 비용 중앙값으로 나눴다.이 방식으로 계산한 월간 예상 작업량은 구글의 ‘제미나이 4 네온"
+    },
+    {
+      "id": "8bf1e4f931f7",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "KISA, 건설 현장 특화 'AI CCTV' 성능평가 기준 만든다",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218192",
+      "published": "2026-12-07T07:50:00+00:00",
+      "summary": "건설 현장의 위험 탐지용 지능형(AI) CCTV를 위한 전용 성능평가 기준이 마련된다.한국인터넷진흥원(KISA)은 국토안전관리원, 서울특별시와 건설 현장 지능형 CCTV 성능 향상을 위한 업무협약을 체결했다고 7일 밝혔다. 지능형 CCTV는 AI로 영상을 분석해 위험 상황 등을 자동 탐지하는 제품이다.이번 협약은 작업 환경이 수시로 바뀌는 건설 현장에 맞는 평가 체계를 만들기 위해 추진됐다. KISA는 향후 현장 작업 특성과 위험 요인을 반영한 평가 기준을 마련하고, 성능시험 안전 분야에 '건설·"
+    },
+    {
+      "id": "7020405df935",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "아마존 ‘크로노스-3’ 공개…휴일·개점 일정도 수요 예측에 반영",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218194",
+      "published": "2026-12-07T07:45:00+00:00",
+      "summary": "아마존이 과거 판매량이나 전력 사용량에 휴일·개점 일정 등을 설명한 문장을 더해 수요를 예측하는 AI 모델 ‘크로노스-3(Chronos-3)’를 공개했다. 아마존 자체 평가에서 이 모델에 텍스트 정보를 제공하자, 같은 모델이 수치 데이터만으로 예측했을 때보다 오차가 평균 약 30% 줄었다.아마존은 4일(현지시간) 시간에 따라 기록된 수치인 ‘시계열’ 데이터를 예측하는 크로노스의 세 번째 버전을 발표했다. 크로노스-3는 매장의 정상 영업 개시나 서버 이전처럼 과거 기록에 아직 나타나지 않은 변화도 "
+    },
+    {
+      "id": "9b81776adfab",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "깃허브 코파일럿 퓨전, 코딩 에이전트 평가 1위…작업당 4.13달러",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218190",
+      "published": "2026-12-07T07:20:00+00:00",
+      "summary": "마이크로소프트(MS) 산하 깃허브의 ‘코파일럿 퓨전’이 아티피셜 애널리시스의 코딩 에이전트 평가에서 1위를 차지했다. 오픈AI와 앤트로픽 등의 모델을 작업에 따라 선택하거나 조합하는 방식으로 60점을 기록했으며, 평가에서 산정한 평균 API 비용은 작업당 4.13달러였다.아티피셜 애널리시스는 4일(현지시간) 11월 도입한 ‘코딩 에이전트 인덱스 v2.1’을 기준으로 코파일럿 퓨전의 평가 결과를 공개했다.깃허브 코파일럿 명령줄 도구(CLI)에서 퓨전의 ‘맥스’ 설정을 사용한 구성이 60점을 받았다."
+    },
+    {
+      "id": "a7affbe9a09e",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "서브 로보틱스, 배달로봇 AI 공개…혼잡 구간 속도 50% 이상↑",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218159",
+      "published": "2026-12-07T07:16:57+00:00",
+      "summary": "미국 자율주행 배달로봇 기업 서브 로보틱스가 보행자가 많은 곳에서 로봇의 주행을 개선하는 AI 모델을 공개했다. 회사는 초기 적용 결과 혼잡 구간의 주행 속도가 50% 이상 빨라졌고, 원격 감독자의 개입 횟수는 약 3분의 1 줄었다고 밝혔다.서브 로보틱스는 2일(현지시간) ‘서브 공유 공간 파운데이션 모델(Serve Shared-Space Foundation Model)’을 출시했다.이 모델은 로스앤젤레스와 마이애미, 시카고 등에서 운용 중인 로봇 2000대 이상의 실제 배달 데이터를 활용해 개발"
+    },
+    {
+      "id": "36fb333088fd",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "애플, AI 에이전트용 앱스토어 검토…수수료 수익 지킬까",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218181",
+      "published": "2026-12-07T07:09:55+00:00",
+      "summary": "애플이 AI 에이전트용 앱스토어 구축을 내부적으로 논의했다고 블룸버그가 6일(현지시간) 보도했다. 아이폰 앱을 내려받으면 해당 앱과 연동된 에이전트도 함께 설치하는 방안이 거론됐다.앱을 설치하면 아이메시지(iMessage) 확장 기능을 함께 쓸 수 있는 것과 비슷한 방식이다. 앞서 디 인포메이션도 지난 5월 애플이 외부 AI 에이전트를 앱스토어에 수용하는 방안을 모색하고 있다고 보도했다.애플은 그동안 외부 개발사가 앱의 기능을 시리에 연결할 수 있도록 해 왔다. 지난 11월에는 ‘iOS 27.3’"
+    },
+    {
+      "id": "9b343d581872",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "무어스레드, 단일 AI 클러스터에 자체 GPU 2만개 공급…자사 최대 규모",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218193",
+      "published": "2026-12-07T06:40:00+00:00",
+      "summary": "중국 AI 칩 기업 무어스레드가 단일 AI 컴퓨팅 클러스터용으로 자체 GPU ‘MTT S5000’ 2만개를 공급하며 대규모 클러스터 상용화 단계에 진입했다.무어스레드는 6일 상하이증권거래소 공시를 통해 단일 AI 클러스터에 MTT S5000 2만개를 납품했으며, 고객사 확인 기준 설치와 전원 가동까지 마쳤다고 밝혔다.단일 클러스터 기준으로는 회사 설립 이후 최대 물량이다. 블룸버그에 따르면 이번 클러스터는 대규모 AI 모델 학습을 주력으로 하면서 추론 작업도 함께 처리하도록 설계됐다.주문은 OEM"
+    },
+    {
+      "id": "ae517633979c",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "LGU+, AWS서 ‘익시 심플로우’ 공개…AI 개발~배포 60% 단축",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218186",
+      "published": "2026-12-07T06:26:57+00:00",
+      "summary": "LG유플러스가 AI 개발에서 서비스 배포까지 걸리는 시간을 60% 이상 단축한 통합 개발·운영 시스템을 글로벌 무대에서 공개했다.LGU+는 지난 3일(현지시간) 미국 라스베이거스에서 열린 아마존웹서비스(AWS)의 연례 기술 행사 'AWS 리인벤트 2026'에서 AI 개발 전 과정을 통합 관리하는 시스템 '익시 심플로우(ixi-simflow)' 구축 사례를 소개했다고 7일 밝혔다.이번 행사에서 정성권 LGU+ CTO(전무)는 AWS 클라우드를 활용해 AI 통화 에이전트 '익시오(ixi-O)'와 기업"
+    },
     {
       "id": "d947d5ab3579",
       "source": "AI타임스",
@@ -23,6 +386,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218179",
       "published": "2026-12-07T03:48:46+00:00",
       "summary": "SK하이닉스와 TSMC가 최대 고객인 엔비디아에 대한 매출 의존도를 낮추기 위해 고객 다변화에 나서고 있다. 젠슨 황 엔비디아 CEO를 둘러싼 논란과 미국 정부의 중국 반도체 우회 유출 조사로 특정 기업에 지나치게 의존하는 AI 반도체 공급망의 취약성이 드러났다는 분석이다.파이낸셜타임스(FT)는 6일(현지시간) 엔비디아가 SK하이닉스와 TSMC 매출의 약 20%를 차지하는 최대 고객이라며, 최근 황 CEO의 일시적인 퇴진과 복귀를 계기로 두 기업의 고객 다변화 필요성이 커졌다고 보도했다.특히 SK"
+    },
+    {
+      "id": "fce1ff5f4ecb",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "FreeCAD 26.3 released, moving to three releases a year",
+      "link": "https://github.com/FreeCAD/FreeCAD/releases/tag/26.3",
+      "published": "2026-12-07T03:31:52+00:00",
+      "summary": "Article URL: https://github.com/FreeCAD/FreeCAD/releases/tag/26.3 Comments URL: https://news.ycombinator.com/item?id=50790663 Points: 254 # Comments: 159"
     },
     {
       "id": "4d6b46030f2f",
@@ -67,6 +441,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261207103646",
       "published": "2026-12-07T03:27:17+00:00",
       "summary": "[지디넷코리아]LG CNS가 3164억원 규모 한국예탁결제원 차세대시스템 2단계 구축 사업 우선협상대상자로 선정됐다.이번 사업은 2011년 구축한 예탁결제원 핵심 업무시스템을 전면 개편하는 대형 시스템통합(SI) 프로젝트다. 인공지능(AI) 기반 업무 자동화와 토큰증권 등 신규 금융서비스 대응, 재해복구 및 정보보호 체계 고도화를 추진한다.7일 나라장터 개찰 결과에 따르면 LG CNS는 지난달 30일 한국예탁결제원 차세대시스템 2단계 구축 SI 사업에 단독으로 참여했다. 투찰금액은 3163억 60"
+    },
+    {
+      "id": "f7efbe4bc33a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
+      "link": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "published": "2026-12-07T03:19:31+00:00",
+      "summary": "Article URL: https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the Comments URL: https://news.ycombinator.com/item?id=50790598 Points: 208 # Comments: 157"
     },
     {
       "id": "17684fa349f2",
@@ -243,6 +628,28 @@
       "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
       "published": "2026-12-06T21:42:49+00:00",
       "summary": "Anything is recommending that its app-building customers migrate to rival Replit."
+    },
+    {
+      "id": "67804de28e00",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+      "link": "https://github.com/matu6968/open-mt7601u-fw",
+      "published": "2026-12-06T21:33:36+00:00",
+      "summary": "Article URL: https://github.com/matu6968/open-mt7601u-fw Comments URL: https://news.ycombinator.com/item?id=50788025 Points: 220 # Comments: 74"
+    },
+    {
+      "id": "4d3bed8be955",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Build a 100% Local Family Medical Companion on Mac with Google MedGemma 2",
+      "link": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+      "published": "2026-12-06T21:26:22+00:00",
+      "summary": "Article URL: https://ashutoshai.com/showcase/guides/local-family-medical-companion Comments URL: https://news.ycombinator.com/item?id=50787943 Points: 219 # Comments: 87"
     },
     {
       "id": "b0ba066ad403",
@@ -2619,6 +3026,17 @@
       "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
       "published": "2026-12-04T00:06:25+00:00",
       "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The rea"
+    },
+    {
+      "id": "89ab32299975",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Hardware design rules you should never break",
+      "link": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "published": "2026-12-03T23:23:49+00:00",
+      "summary": "Article URL: https://predictabledesigns.com/hardware-design-rules-never-break/ Comments URL: https://news.ycombinator.com/item?id=50753954 Points: 444 # Comments: 129"
     },
     {
       "id": "a17c7457e56b",
