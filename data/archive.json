@@ -1,7 +1,645 @@
 {
-  "updated_at": "2026-12-09T13:39:34.369400+00:00",
-  "count": 21662,
+  "updated_at": "2026-12-10T04:36:56.874295+00:00",
+  "count": 21727,
   "items": [
+    {
+      "id": "b2e5d5c82f55",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "오픈AI 이어 클로드로 밀레니엄 난제 '양-밀스 문제' 일부 해결",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218285",
+      "published": "2026-12-10T04:21:52+00:00",
+      "summary": "오픈AI가 지난 10월 밀레니엄 난제 중 하나인 '양-밀스 질량 간극 문제'의 일부를 해결했다고 발표한 데 이어, 앤트로픽의 '클로드'를 활용한 연구팀도 별도의 증명에 성공한 것으로 알려졌다. 수십 년간 정체됐던 연구에서 AI가 잇달아 성과를 내놓자, 수학자들은 AI를 활용해 증명 내용을 분석하는 후속 연구에 나섰다.과학 전문 매체 콴타 매거진은 9일(현지시간) 오픈AI와 클로드를 활용한 두 연구팀의 양-밀스 문제 연구 성과와 학계의 검증 및 후속 연구 상황을 소개했다.양-밀스 문제는 원자핵 내부"
+    },
+    {
+      "id": "4b4b8d6f9b22",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, 비트코인 개인 키 해독 시간 '21초'로 줄이는 양자 알고리즘 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218293",
+      "published": "2026-12-10T04:02:59+00:00",
+      "summary": "구글이 여러 대의 양자 컴퓨터를 연결해 비트코인의 개인 키를 해독하는 데 걸리는 시간을 21초까지 줄일 수 있다는 연구 결과를 공개했다. 현재 기술로는 구현할 수 없는 이론적 계산이지만, 양자 컴퓨터의 병렬 연산으로 기존 암호체계에 대한 위협이 커질 수 있음을 보여준다.구글 퀀텀 AI와 스웨덴 왕립공과대(KTH) 연구진은 8일(현지시간) 논문을 통해 비트코인과 주요 암호화폐의 디지털 서명에 사용되는 타원곡선 암호체계 'secp256k1'의 개인 키 복구 시간을 크게 단축하는 양자 알고리즘을 제시했"
+    },
+    {
+      "id": "7775b5143643",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "국세청, AI 검색 장착한 ‘홈택스' 앱 개통",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218297",
+      "published": "2026-12-10T03:49:21+00:00",
+      "summary": "국세청이 모바일 세금 신고 앱 ‘손택스’를 전면 개편한 ‘홈택스 앱’을 10일 개통했다. AI 검색을 도입해 세법 용어를 모르는 납세자도 일상 언어로 필요한 정보를 찾을 수 있게 했고, 개인별 세무 일정도 미리 안내한다.개편의 핵심은 개인 맞춤 서비스다. 로그인하면 납세자 유형과 시기에 따라 챙겨야 할 신고 일정과 세금 정보를 먼저 알려 준다. 첫 화면에는 신고·민원신청·납부 내역 등 자주 쓰는 서비스를 모았고, 460여개 메뉴 가운데 개인의 이용 패턴을 빅데이터로 분석해 추천 메뉴도 띄운다.종합"
+    },
+    {
+      "id": "45c3b715cf2f",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "메가스피드, 엔비디아 칩 중국 밀반출 관여 의혹 부인",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218290",
+      "published": "2026-12-10T03:45:22+00:00",
+      "summary": "싱가포르 데이터센터 기업 메가스피드가 엔비디아 AI 칩의 중국 밀반출에 관여했다는 미국 검찰의 의혹을 부인했다. 밀반출 혐의로 기소된 중국 기업인에게 회사를 대리할 권한을 부여한 적이 없다는 주장이다.월스트리트저널(WSJ)과 워싱턴포스트 등에 따르면, 메가스피드는 9일(현지시간) 성명을 통해 중국 전자기업 CEO인 슈웨이 '샘' 샤오가 자사 직원으로 근무한 적이 없다고 밝혔다.탄용퐁 메가스피드 회장 겸 CEO는 \"샤오에게 회사를 대리할 권한을 부여한 적이 없다\"라며 \"그가 메가스피드의 이름으로 수"
+    },
+    {
+      "id": "ef4476b9c121",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "에이티넘, 1조 규모 초대형 벤처펀드 결성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218295",
+      "published": "2026-12-10T03:29:36+00:00",
+      "summary": "에이티넘인베스트먼트(대표 맹두진)가 1조원 규모의 벤처펀드 ‘에이티넘성장투자조합2026’을 결성했다고 10일 밝혔다. 이로써 에이티넘의 운용자산(AUM)은 2조8600억원으로 늘었다.이번 투자조합에는 한국산업은행, 국민연금, IBK기업은행 등이 주요 출자자로 참여했다. 에이티넘은 올해 국민성장펀드 간접투자 대형 부문 위탁운용사(GP)로 선정되며 산업은행 출자금 1975억원을 확보한 바 있다. 대표 펀드매니저는 올해 대표에 오른 맹두진 대표가 맡는다.이번 펀드는 투자 분야 제한 없이 AI·딥테크, "
+    },
+    {
+      "id": "1331cbd4318f",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"GPU 가동률 높아도 생산성은 별개\"…에버퓨어, 데이터 중심 AI 전략 제시",
+      "link": "https://zdnet.co.kr/view/?no=20261210121744",
+      "published": "2026-12-10T03:24:30+00:00",
+      "summary": "[지디넷코리아]인공지능(AI) 모델이 범용화되면서 기업 AI 경쟁력을 확보하기 위해서는 자체 데이터를 효과적으로 활용하고 추론 비용을 낮추는 데 집중해야 한다는 제언이 나왔다.에버퓨어는 기업 내부 데이터를 AI에 적합한 형태로 전환하고 스토리지를 활용해 그래픽처리장치(GPU) 중복 연산을 줄이는 데이터 중심 아키텍처를 제시했다.김영택 에버퓨어 전무는 10일 서울 중구 서울신라호텔에서 지디넷코리아가 개최한 'AI & 클라우드 컨퍼런스 2026(ACC 2026)'에서 '데이터 준비부터 AI 토크노믹스"
+    },
+    {
+      "id": "a75f08a8c7aa",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "노벨툰, AI로 웹툰 제작 문턱 낮춘다…콘티부터 숏폼까지 자동화",
+      "link": "https://zdnet.co.kr/view/?no=20261210121441",
+      "published": "2026-12-10T03:14:41+00:00",
+      "summary": "[지디넷코리아]인공지능(AI) 콘텐츠 제작 플랫폼 노벨툰이 개인 창작자를 겨냥한 올인원 AI 웹툰 스튜디오를 개발했다. 웹소설 원고를 웹툰으로 전환하는 제작 공정을 하나의 플랫폼으로 통합해 개인 창작자의 비용 부담과 진입 장벽을 낮춘다는 구상이다.노벨툰은 별도 소프트웨어 설치 없이 웹 브라우저에서 웹소설을 세로 스크롤 웹툰과 홍보용 숏폼 영상으로 제작할 수 있는 AI 웹툰 스튜디오를 구축했다고 10일 밝혔다.기존 AI 웹툰 솔루션이 대형 제작사와 플랫폼을 중심으로 기업 간 거래(B2B) 시장에 집"
+    },
+    {
+      "id": "eafc7baae5cc",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "아고다(Agoda), 한국에서 메타(Meta)의 '뮤즈(Muse)'와 원활하게 연동되는 최초의 여행 플랫폼으로 자리매김",
+      "link": "https://zdnet.co.kr/view/?no=20261210121003",
+      "published": "2026-12-10T03:10:03+00:00",
+      "summary": "[지디넷코리아] 서울, 대한민국, 2026년 12월 10일 /PRNewswire/ -- 디지털 여행 플랫폼 아고다(Agoda)가 오늘 한국에 출시된 메타(Meta)의 개인용 AI 에이전트 '뮤즈(Muse)'와 연동을 시작했다. 아고다는 뮤즈와 연동된 최초의 여행 플랫폼으로서, 사용자들이 뮤즈를 통해 아고다의 다양한 여행 서비스를 더욱 편리하게 이용할 수 있는 새로운 경로를 제공한다. Agoda x Muse 이번 연동을 통해, 뮤즈 앱 사용자들은 아고다의 AI 여행 어시스턴트를 활용해 여행지를 탐색"
+    },
+    {
+      "id": "34708c79721b",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "모레, 프리뉴와 국방·공공 분야 피지컬AI 사업 협력",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218289",
+      "published": "2026-12-10T02:52:15+00:00",
+      "summary": "AI 인프라 솔루션 전문 모레(대표 조강원)가 무인항공기 설계·제조 전문기업 프리뉴(대표 이종경)와 손잡고 국방·공공안전용 피지컬 AI 솔루션 개발과 사업화에 나선다.모레는 프리뉴와 이 같은 내용의 피지컬 AI 사업협력을 담은 업무협약(MOU)을 체결했다고 10일 밝혔다.두 회사는 향후 모레의 무인이동체 협업 지능 소프트웨어 ‘MORIC’과 프리뉴의 무인항공기 플랫폼을 연동한 통합 솔루션을 공동 개발하고, 실증과 전투실험, 국내외 사업화를 공동 추진한다.MORIC은 운용자가 시스템과의 대화를 통해"
+    },
+    {
+      "id": "f34d7e380297",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "SBVA, 로봇 학습 데이터 전문 메카 1700억원 시리즈 C 참여",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218288",
+      "published": "2026-12-10T02:51:50+00:00",
+      "summary": "SBVA(대표 이준표)가 로봇 학습 데이터 기업 메카(Mecka)의 1억2600만달러(약 1700억 원) 규모 시리즈 C 투자 라운드에 참여했다고 10일 밝혔다.이번 투자 라운드에는 라이트스피드와 세쿼이아캐피털, 인텔 등이 함께 참여했으며, 메카는 14억달러(약 1조8500억 원)의 기업가치를 인정 받았다. 지난 10월 세쿼이아캐피털 주도로 6000만달러 규모 시리즈 B를 유치한 지 두 달 만이다.2025년 설립돼 미국 뉴욕에 본사를 둔 메카는 자체 설계한 센서 장비로 사람이 물건을 집고 옮기는 "
+    },
+    {
+      "id": "f8694211a4af",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "딥노이드, KMI에 검진 결과지 오류 탐지 AI ‘딥리뷰’ 첫 공급",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218286",
+      "published": "2026-12-10T02:50:26+00:00",
+      "summary": "의료 AI 전문 딥노이드(대표 최우식)가 검진 결과지의 오류 탐지 AI ‘딥리뷰(DEEP:REVUE)’의 첫 공급처를 확보하며 의료영상 판독 중심 사업을 건강검진 관리 분야로 넓혔다.딥노이드는 10일 KMI한국의학연구소(KMI)와 ‘딥리뷰’의 공급계약을 체결했다고 10일 밝혔다. 지난해 5월 양 기관이 맺은 ‘검진 결과판정 AI 모니터링 연구’ 업무협약(MOU)이 실제 공급계약으로 이어졌다.‘딥리뷰’는 결과지 확정 전 필수 정보와 서식, 판정·소견 일치 여부, 추적검사 안내 등 표준 문구를 점검해"
+    },
+    {
+      "id": "1a711f4771a0",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "LGU+, '유독'에 AI 회의록 '티로' 탑재...구독 AI 라인업 확대",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218287",
+      "published": "2026-12-10T02:49:28+00:00",
+      "summary": "LG유플러스(대표 홍범식)는 자체 구독 플랫폼 '유독'에 AI 회의록 서비스 '티로(Tiro)'를 추가했다고 10일 밝혔다.이번 추가로 유독의 AI 상품은 티로를 포함해 구글 AI 프로와 AI 수면 관리·AI 리서치 솔루션 등 13종으로 확대됐다.티로는 화상·대면 회의와 전화 통화 내용을 0.5초 안에 받아 적고, 15개 언어 실시간 번역 자막을 제공한다. 받아쓰기 부담 없이 대화에 집중하고, 잠시 흐름을 놓쳐도 화면으로 바로 따라잡을 수 있는 것이 특징이다.회의가 끝나면 요약과 할 일 목록을 정"
+    },
+    {
+      "id": "c7080d89575d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "AI에 매달 수십억 쓰던 뉴타닉스…자체 인프라로 돌파구",
+      "link": "https://zdnet.co.kr/view/?no=20261210111549",
+      "published": "2026-12-10T02:48:44+00:00",
+      "summary": "[지디넷코리아]외부 인공지능(AI) 모델 사용료로 매달 15억~25억원을 지출하던 뉴타닉스가 자체 AI 인프라 구축을 통해 토큰당 비용을 대폭 낮췄다. 외부 AI 서비스 의존도를 낮춰 운영 비용 예측 가능성을 높이고 데이터 통제권도 확보한다는 전략이다.마이클 신 뉴타닉스 코리아 시스템 엔지니어링 전무는 10일 서울 중구 신라호텔에서 지디넷코리아가 개최한 'AI & 클라우드 컨퍼런스 2026(ACC 2026)'에서 \"자체 인프라에서 추론할 때 드는 토큰당 비용은 가장 저렴한 프론티어 모델과 비교해도"
+    },
+    {
+      "id": "0bbe8b8c4f7a",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "SKT, 노타와 'A.X K2' 경량화...'모두의 AI' 응답 속도 높인다",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218281",
+      "published": "2026-12-10T02:48:32+00:00",
+      "summary": "SK텔레콤(대표 정재헌)은 '모두의 AI'의 운영 효율을 높이기 위해 노타(대표 채명수)와 독자 파운데이션 모델 'A.X K2'의 경량화와 추론 최적화를 진행했다고 10일 밝혔다.기존 대규모 AI 모델 'A.X K2'를 양자화한 경량 모델 'A.X K2 NVFP4'에 추가 경량화와 GPU 실행 최적화를 적용했다.해당 모델은 허깅페이스에 공개됐으며, SKT의 모두의 AI 서비스 '에이닷올(A.ll)'에서 이용자 증가에 대비한 응답 속도 및 운영 효율 확보에 활용될 예정이다.노타는 자체 '비균일 전문"
+    },
+    {
+      "id": "f67662c3f4a5",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "엑셈, 금융 IT 이노베이션 콘퍼런스 참여...‘엑스튜너 AI’ 소개",
+      "link": "https://zdnet.co.kr/view/?no=20261210114621",
+      "published": "2026-12-10T02:46:21+00:00",
+      "summary": "[지디넷코리아]AI 및 IT 인프라 성능 관리 솔루션 전문 기업 엑셈(대표 조종암, 고평석)이 9일 더그랜드롯데 서울에서 열린 ‘제22회 금융 IT 이노베이션 콘퍼런스’에 참여했다. 행사에서 엑셈은 전시 부스를 운영, AI 기반 SQL 튜닝 자동화 솔루션 ‘엑스튜너 AI(ExTuner AI)’ 데모를 시연, 다수 고객과 PoC 상담을 진행했다. 김철환 엑셈 이사는 ‘AI 기반 성능 분석과 SQL 튜닝 자동화의 미래’를 주제로 발표했다.엑셈은 이번 행사에서 은행, 증권, 보험 등 다양한 금융권 고객"
+    },
+    {
+      "id": "5688fe0fd70b",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "제미나이서 앤트로픽·오픈AI 모델도 쓴다…구글 클라우드 AI 생태계 확장",
+      "link": "https://zdnet.co.kr/view/?no=20261210114343",
+      "published": "2026-12-10T02:44:13+00:00",
+      "summary": "[지디넷코리아]구글 클라우드가 기업용 인공지능(AI) 에이전트에 자체 모델 제미나이뿐 아니라 앤트로픽과 오픈AI 모델까지 도입한다.기업이 특정 AI 모델이나 클라우드 환경에 종속되지 않고 업무 특성에 맞는 기술을 활용할 수 있도록 선택권을 넓혀 기업용 AI 시장 공략에 속도를 낸다는 전략이다.구글 클라우드는 9일(현지시간) 전 세계 기업 고객을 대상으로 웹과 모바일 환경에서 '제미나이 에이전트'를 공식 출시하고 AI 모델 선택권과 업무 자동화 기능을 확대한다고 발표했다.기업은 제미나이 에이전트에서"
+    },
+    {
+      "id": "8ebb3dda2dc9",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "예술경영지원센터, 예술산업 정책금융 고도화 모색…민간 자본 유입 확대",
+      "link": "https://zdnet.co.kr/view/?no=20261210112012",
+      "published": "2026-12-10T02:20:12+00:00",
+      "summary": "[지디넷코리아]정부가 예술기업의 자금조달과 성장을 지원하기 위한 정책금융 제도 개선에 나선다. 올해 처음으로 예술산업 금융지원 시범사업을 추진한 가운데 공공 재원을 활용한 민간 자본 유입과 예술기업 특성을 반영한 금융평가체계 구축 등이 주요 과제로 제시됐다.문화체육관광부와 예술경영지원센터는 지난 9일 서울 잠실 SKY31 컨벤션에서 '2026 예술산업 금융 포럼: 예술산업 금융지원의 역할과 발전 방향'을 개최했다고 10일 밝혔다.이번 포럼에는 예술기업과 금융기관, 유관기관 관계자를 비롯해 국내외 "
+    },
+    {
+      "id": "9569cb6e1514",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nothing plans to be more than a challenger in AI wearables, says Carl Pei",
+      "link": "https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/",
+      "published": "2026-12-10T02:00:00+00:00",
+      "summary": "Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster."
+    },
+    {
+      "id": "87575ef91fc1",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "GitHub availability report: November 2026",
+      "link": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "published": "2026-12-10T01:36:41+00:00",
+      "summary": "In November, we experienced five incidents that resulted in degraded performance across GitHub services. The post GitHub availability report: November 2026 appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "811a42a0d684",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218278",
+      "published": "2026-12-10T00:56:02+00:00",
+      "summary": "메타가 개인용 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시했다. 오픈AI의 '닷츠(Dots)'에 이어 메타도 가세하며 국내 개인 AI 에이전트 시장의 경쟁이 본격화할 전망이다.알렉산더 왕 메타 최고AI책임자(CAIO)는 10일 X를 통해 한글로 \"안녕하세요, 한국\"이라는 인사와 함께 뮤즈의 국내 출시 소식을 전했다. 뮤즈 공식 X 계정에도 캐릭터가 한국 노래방에서 노래하는 모습을 담은 홍보 영상이 올라왔다.메타가 지난 9월 처음 선보인 뮤즈는 질문에 답하는 기존 AI 챗봇과 달리 이용자를"
+    },
+    {
+      "id": "b2644e69a254",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "House House confirms it pulled Untitled Goose Game from Xbox",
+      "link": "https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott",
+      "published": "2026-12-10T00:45:02+00:00",
+      "summary": "Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated Microsoft a \"priority\" target in 2025 because of the company's"
+    },
+    {
+      "id": "7313f50f91be",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia just issued a slew of new warnings about problems with its business",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+      "published": "2026-12-10T00:38:14+00:00",
+      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles."
+    },
+    {
+      "id": "2c828489514a",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "[기고] AI가 학과는 추천해 줘도, 길까지 정해 줄 수 있을까?",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218275",
+      "published": "2026-12-10T00:32:32+00:00",
+      "summary": "\"우리 아이, 어느 대학 무슨 과를 가면 좋을까?\"이제 AI에게 이렇게 물으면 답은 몇 초 만에 나온다. 입시 결과도, 취업률도, 교육과정도 깔끔하게 정리해 준다. 그러나 그 학과에서 아이 가 행복할지, 그 일을 잘해 낼지는 알려 주지 않는다. 그것은 직접 해 봐야 안다.그래서 지인들이 같은 질문을 해 오면 요즘 나는 질문 하나를 돌려준다. \"아이가 지금까지 무 엇을 해 봤나요?\"대학 이름이 한 사람의 앞날을 상당 부분 설명해 주던 때가 있었다. 지금은 다르다. 기업은 학위보다 역량을 묻고, AI"
+    },
+    {
+      "id": "91a0a6c896c3",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
+      "published": "2026-12-09T23:19:04+00:00",
+      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protecti"
+    },
+    {
+      "id": "2074aa801b03",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal",
+      "link": "https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/",
+      "published": "2026-12-09T22:45:59+00:00",
+      "summary": "In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO."
+    },
+    {
+      "id": "8fa6c36595b4",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Former product chief at X launches trust infrastructure startup called Foil",
+      "link": "https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/",
+      "published": "2026-12-09T22:26:39+00:00",
+      "summary": "A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life."
+    },
+    {
+      "id": "bfec1e5a65c7",
+      "source": "Fireship",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "link": "https://www.youtube.com/watch?v=UiZvk0CbId4",
+      "published": "2026-12-09T22:22:11+00:00",
+      "summary": ""
+    },
+    {
+      "id": "364d307f73dd",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "published": "2026-12-09T22:19:32+00:00",
+      "summary": "Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion."
+    },
+    {
+      "id": "c201a880dc66",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Microsoft finally addresses years of complaints about Windows Search",
+      "link": "https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/",
+      "published": "2026-12-09T22:18:23+00:00",
+      "summary": "Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane."
+    },
+    {
+      "id": "c5b5c885ca2a",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Howard Lutnick Is About to Sit in the Hot Seat",
+      "link": "https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/",
+      "published": "2026-12-09T22:00:00+00:00",
+      "summary": "Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information."
+    },
+    {
+      "id": "ae586ea0ef56",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+      "link": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+      "published": "2026-12-09T21:48:56+00:00",
+      "summary": "In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year."
+    },
+    {
+      "id": "1aa48f55272a",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+      "link": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+      "published": "2026-12-09T21:43:58+00:00",
+      "summary": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary."
+    },
+    {
+      "id": "6d3b0e60180a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Olo – A whole desktop for Linux, in the spirit of BeOS",
+      "link": "https://olo-desktop.com/",
+      "published": "2026-12-09T21:29:44+00:00",
+      "summary": "Article URL: https://olo-desktop.com/ Comments URL: https://news.ycombinator.com/item?id=50829167 Points: 287 # Comments: 153"
+    },
+    {
+      "id": "880ca0d7b84b",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar",
+      "link": "https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/",
+      "published": "2026-12-09T21:29:30+00:00",
+      "summary": "Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel."
+    },
+    {
+      "id": "ccd611c6e625",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+      "link": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+      "published": "2026-12-09T21:17:22+00:00",
+      "summary": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world."
+    },
+    {
+      "id": "fd7b36f75028",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "After Oakland installed classroom air purifiers, kids missed less school",
+      "link": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+      "published": "2026-12-09T21:16:45+00:00",
+      "summary": "Article URL: https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/ Comments URL: https://news.ycombinator.com/item?id=50828982 Points: 462 # Comments: 240"
+    },
+    {
+      "id": "4ed7c0fecd10",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China",
+      "link": "https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/",
+      "published": "2026-12-09T21:15:28+00:00",
+      "summary": "First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps."
+    },
+    {
+      "id": "e1fbfb85be4b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Backblaze customer found a tracking pixel that sent user file names to LinkedIn",
+      "link": "https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/",
+      "published": "2026-12-09T21:12:15+00:00",
+      "summary": "Article URL: https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/ Comments URL: https://news.ycombinator.com/item?id=50828924 Points: 214 # Comments: 59"
+    },
+    {
+      "id": "be7b6a962cbe",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+      "published": "2026-12-09T21:02:22+00:00",
+      "summary": "Article URL: https://openai.com/index/how-much-water-and-electricity-does-ai-use/ Comments URL: https://news.ycombinator.com/item?id=50828791 Points: 212 # Comments: 238"
+    },
+    {
+      "id": "4030f6585a1c",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Just how shady is Trump’s Nvidia stock?",
+      "link": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+      "published": "2026-12-09T21:00:00+00:00",
+      "summary": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pu"
+    },
+    {
+      "id": "931e180288d6",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+      "link": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+      "published": "2026-12-09T21:00:00+00:00",
+      "summary": "A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use."
+    },
+    {
+      "id": "0e432269287b",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google will spin up quantum computer at MIT in 2028",
+      "link": "https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/",
+      "published": "2026-12-09T20:36:12+00:00",
+      "summary": "Google is being paid an undisclosed sum to build and operate the computer for MIT."
+    },
+    {
+      "id": "7ef736ead41b",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "You might be able to get an iPhone Duo for the holidays after all",
+      "link": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+      "published": "2026-12-09T20:21:26+00:00",
+      "summary": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find."
+    },
+    {
+      "id": "86604238c4c8",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI’s Jevons paradox may be losing steam",
+      "link": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+      "published": "2026-12-09T20:04:30+00:00",
+      "summary": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks."
+    },
+    {
+      "id": "fe6387054f7a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+      "link": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "published": "2026-12-09T19:55:07+00:00",
+      "summary": "Article URL: https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394 Comments URL: https://news.ycombinator.com/item?id=50827884 Points: 455 # Comments: 161"
+    },
+    {
+      "id": "72f4b236a98d",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The Guy Behind Siri Wants to Make Online Shopping Less Scammy",
+      "link": "https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/",
+      "published": "2026-12-09T19:45:00+00:00",
+      "summary": "AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests."
+    },
+    {
+      "id": "23c618698512",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+      "link": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+      "published": "2026-12-09T19:11:23+00:00",
+      "summary": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days."
+    },
+    {
+      "id": "d34d9a2e50fa",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+      "link": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "published": "2026-12-09T19:00:00+00:00",
+      "summary": "Anthropic is also releasing a curated page of public artifacts."
+    },
+    {
+      "id": "6750b73e57e5",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Dario Amodei approved torrenting 5M books from LibGen, lawsuit filings say",
+      "link": "https://twitter.com/i/trending/2130681329087906197",
+      "published": "2026-12-09T18:43:50+00:00",
+      "summary": "Article URL: https://twitter.com/i/trending/2130681329087906197 Comments URL: https://news.ycombinator.com/item?id=50826766 Points: 760 # Comments: 426"
+    },
+    {
+      "id": "ed4854411c25",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Creative coding from algoraves to quantum computing",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "published": "2026-12-09T18:29:37+00:00",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "8ad9ddceaf1b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "published": "2026-12-09T18:24:12+00:00",
+      "summary": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 366 # Comments: 128"
+    },
+    {
+      "id": "ade8de03a44b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "The internet needs new locks. Don't let NSA pick them",
+      "link": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "published": "2026-12-09T18:16:47+00:00",
+      "summary": "Article URL: https://soghoian.net/blog/internet-needs-new-locks/ Comments URL: https://news.ycombinator.com/item?id=50826306 Points: 855 # Comments: 331"
+    },
+    {
+      "id": "feb69c955cc9",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "link": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "published": "2026-12-09T17:01:50+00:00",
+      "summary": "2026 was a year of change for our bug bounty program. From our highest bounty ever to a restructured program built around the researchers we work with most, here's a look back at what we accomplished together. The post 12 years of the GitHub Security Bug Bounty program appeared f"
+    },
+    {
+      "id": "21cb495c373a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+      "link": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "published": "2026-12-09T17:01:47+00:00",
+      "summary": "Article URL: https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844 Comments URL: https://news.ycombinator.com/item?id=50825254 Points: 434 # Comments: 148"
+    },
+    {
+      "id": "3e86a4ab8288",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "link": "https://weightspacelabs.ai/theta/",
+      "published": "2026-12-09T14:59:58+00:00",
+      "summary": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 507 # Comments: 168"
+    },
+    {
+      "id": "c198a0b6dd0f",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
+      "published": "2026-12-09T14:54:05+00:00",
+      "summary": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former "
+    },
+    {
+      "id": "5ab885fd3718",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The UK Plans to Arm Police With £120 Million Worth of Weapons",
+      "link": "https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/",
+      "published": "2026-12-09T14:02:25+00:00",
+      "summary": "Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal."
+    },
+    {
+      "id": "aead80ba4690",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Amazon Bee Eclipse Review: AI Notetaking Assistant",
+      "link": "https://www.wired.com/review/amazon-bee-eclipse/",
+      "published": "2026-12-09T14:00:00+00:00",
+      "summary": "The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape."
+    },
     {
       "id": "447c9ee3d0b5",
       "source": "MIT Tech Review",
@@ -113,6 +751,17 @@
       "summary": "[지디넷코리아]공장 CCTV가 작업자가 쓰러진 것을 감지하자 사족보행로봇이 현장으로 출동한다. 로봇이 보내온 영상은 인근 기지국의 AI가 분석한다. 위험 여부를 판단한 결과는 관제 시스템으로 전달된다.SK텔레콤이 SK인천석유화학 공장에서 실증한 산업안전 순찰로봇의 작동 방식이다.8일부터 나흘간 인천 송도컨벤시아에서 열리는 ‘6G 비전 페스트 2026’에서 SK텔레콤은 이 순찰로봇과 AI 무선접속망(AI-RAN) 기술을 선보였다.SK텔레콤 전시 관계자는 “하이퍼 AI 네트워크를 활용하면 위험 요소를"
     },
     {
+      "id": "6b4c6b0db593",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "link": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+      "published": "2026-12-09T10:14:53+00:00",
+      "summary": ""
+    },
+    {
       "id": "f40945d93dd1",
       "source": "ZDNet Korea",
       "kind": "article",
@@ -212,6 +861,17 @@
       "summary": ""
     },
     {
+      "id": "1a79fe43b8bb",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published": "2026-12-09T09:00:00+00:00",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm."
+    },
+    {
       "id": "8b07ac81e159",
       "source": "AI타임스",
       "kind": "article",
@@ -243,6 +903,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218272",
       "published": "2026-12-09T08:15:00+00:00",
       "summary": "미국의 중국 반도체 수출 통제가 강화되면서 중국 AI 칩 밀수업자들이 유럽으로 조달 경로를 옮기고 있다. 그러나 새로운 경로로 확보할 수 있는 물량도 제한적이어서 중국 AI 업계의 반도체 공급난은 갈수록 심각해지고 있다.파이낸셜타임스(FT)는 8일(현지시간) 중국 밀수업자들이 최근 영국과 프랑스, 독일, 덴마크 등 유럽 국가를 엔비디아 AI 칩의 새로운 조달 거점으로 활용하고 있다고 보도했다.이는 미국이 동남아시아를 통한 중국의 불법 반도체 조달을 집중적으로 단속한 데 따른 것이다. 특히 싱가포르"
+    },
+    {
+      "id": "8c866c51b196",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "link": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published": "2026-12-09T08:04:49+00:00",
+      "summary": ""
     },
     {
       "id": "b1375a95b80d",
@@ -320,6 +991,17 @@
       "link": "https://www.youtube.com/shorts/XBtoUWN9Q4g",
       "published": "2026-12-09T07:00:39+00:00",
       "summary": ""
+    },
+    {
+      "id": "d5e132b75177",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published": "2026-12-09T07:00:00+00:00",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research."
     },
     {
       "id": "bf064dbea546",
@@ -452,6 +1134,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218090",
       "published": "2026-12-09T00:00:00+00:00",
       "summary": "에이전트 시대의 AI 시스템 설계발리아파 락슈마난·하네스 하프케 | 한빛미디어2026년 4월 27일추천이유저자는 LLM 애플리케이션을 프로토타입에서 프로덕션으로 안정적으로 전환하기 위한 32가지 검증된 설계 패턴을 제시합니다. 이 책은 환각, 비결정적 응답 등 AI의 태생적 한계를 극복하는 구조적 해법을 제공하며, 특정 모델이나 프레임워크에 종속되지 않는 원칙 기반의 실무 지침으로 흔들리지 않는 AI 시스템 구축을 돕습니다.상세보기 온라인몰에서 RAG를 찾은 독자가 이어서 가드레일과 프롬프트 캐싱"
+    },
+    {
+      "id": "4ac856a5706f",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published": "2026-12-09T00:00:00+00:00",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits."
     },
     {
       "id": "2fa976cc1ecb",
@@ -903,6 +1596,17 @@
       "link": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
       "published": "2026-12-08T15:01:22+00:00",
       "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity."
+    },
+    {
+      "id": "78c740d5c23a",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "link": "https://huggingface.co/blog/recall-eval",
+      "published": "2026-12-08T15:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "433e1c94f528",
@@ -62423,6 +63127,17 @@
       "category": "AI",
       "lang": "en",
       "title": "Taiwan's AI Revolution w/ Jensen Huang | Lex Fridman",
+      "link": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
+      "published": "2026-10-13T21:26:16+00:00",
+      "summary": ""
+    },
+    {
+      "id": "90c1107c1abd",
+      "source": "Lex Fridman",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Inside Taiwan's Night Markets & AI Revolution w/ Jensen Huang & Lex Fridman",
       "link": "https://www.youtube.com/watch?v=FGCP2F_7rQk",
       "published": "2026-10-13T21:26:16+00:00",
       "summary": ""
