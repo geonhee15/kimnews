@@ -1,7 +1,315 @@
 {
-  "updated_at": "2026-12-17T15:34:28.080723+00:00",
-  "count": 22337,
+  "updated_at": "2026-12-17T19:59:39.158850+00:00",
+  "count": 22383,
   "items": [
+    {
+      "id": "ccf803c08622",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "published": "2026-12-17T19:55:41+00:00",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations."
+    },
+    {
+      "id": "6105618b4a3c",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Apple and Micron announce $8.5 billion deal for American-made memory",
+      "link": "https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/",
+      "published": "2026-12-17T19:51:27+00:00",
+      "summary": "Memory production for Apple's in-house modems is expected to begin in 2028."
+    },
+    {
+      "id": "34b62b23a191",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault But His Own",
+      "link": "https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/",
+      "published": "2026-12-17T19:36:49+00:00",
+      "summary": "The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it."
+    },
+    {
+      "id": "623e5bc054ae",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "link": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
+      "published": "2026-12-17T19:30:32+00:00",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities e"
+    },
+    {
+      "id": "8b1836b9c395",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "LG announces \"AI sidekick\" software for its 2027 monitors",
+      "link": "https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/",
+      "published": "2026-12-17T19:18:22+00:00",
+      "summary": "With AIbyME, the new monitors can have an area dedicated to a chatbot."
+    },
+    {
+      "id": "beb15c4420d3",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
+      "link": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
+      "published": "2026-12-17T19:15:00+00:00",
+      "summary": "Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook Air. Thankfully, the 13-inch M5 MacBook Air with 16GB of RAM an"
+    },
+    {
+      "id": "c2abdcd3fdae",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google Finance lands on iPhone with a dedicated iOS app",
+      "link": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+      "published": "2026-12-17T19:01:29+00:00",
+      "summary": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more."
+    },
+    {
+      "id": "2ed22961dab7",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+      "published": "2026-12-17T18:53:08+00:00",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explo"
+    },
+    {
+      "id": "ab4d2e943e08",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s",
+      "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/",
+      "published": "2026-12-17T18:42:51+00:00",
+      "summary": "The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that."
+    },
+    {
+      "id": "9fbe5d188f7e",
+      "source": "AI Explained",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Astra-6.3, Model 7, and Hyper-Acceleration",
+      "link": "https://www.youtube.com/watch?v=7GZkLqD6qJg",
+      "published": "2026-12-17T18:39:07+00:00",
+      "summary": ""
+    },
+    {
+      "id": "774f6fce33be",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Mistral 5 Nano and Flash",
+      "link": "https://mistral.ai/news/mistral-5/",
+      "published": "2026-12-17T18:33:57+00:00",
+      "summary": "Article URL: https://mistral.ai/news/mistral-5/ Comments URL: https://news.ycombinator.com/item?id=50940325 Points: 259 # Comments: 136"
+    },
+    {
+      "id": "cb67e55bea02",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "link": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+      "published": "2026-12-17T18:29:37+00:00",
+      "summary": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier."
+    },
+    {
+      "id": "682a6b04f109",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI",
+      "link": "https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/",
+      "published": "2026-12-17T18:16:09+00:00",
+      "summary": "The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves."
+    },
+    {
+      "id": "80d055c5eef7",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "You can use Claude to dictate text in other apps and websites now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+      "published": "2026-12-17T18:12:25+00:00",
+      "summary": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a t"
+    },
+    {
+      "id": "d2a6034f4bde",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Lovable now lets you vibe-code native iOS and Android apps",
+      "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+      "published": "2026-12-17T18:09:35+00:00",
+      "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores."
+    },
+    {
+      "id": "82e919c58221",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Meta’s Muse wants to be the voice of your app",
+      "link": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
+      "published": "2026-12-17T18:00:31+00:00",
+      "summary": "The same model powering Muse's voice interactions is now available to developers."
+    },
+    {
+      "id": "7e2ac7705aa0",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Claude will now let you trigger tasks and write emails by voice",
+      "link": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+      "published": "2026-12-17T18:00:08+00:00",
+      "summary": "Claude can also now live translate a conversation with another person"
+    },
+    {
+      "id": "351872019a44",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "published": "2026-12-17T17:42:57+00:00",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China."
+    },
+    {
+      "id": "65e8ee8eab5c",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Suno’s new Spin feature lets users remix AI music without writing prompts",
+      "link": "https://techcrunch.com/2026/12/17/sunos-new-spin-feature-lets-users-remix-ai-music-without-writing-prompts/",
+      "published": "2026-12-17T17:30:00+00:00",
+      "summary": "With Spin, users can experiment with instruments, tempo, musical styles, and lyrics while getting near-real-time feedback."
+    },
+    {
+      "id": "c8c9b5b1d6ea",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "published": "2026-12-17T17:05:34+00:00",
+      "summary": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 270 # Comments: 132"
+    },
+    {
+      "id": "03f3a60862e0",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+      "link": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "The startup’s new developer tools let users share relevant photos and screenshots with apps without exposing their entire photo library."
+    },
+    {
+      "id": "37ddd6b9c370",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "link": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue."
+    },
+    {
+      "id": "5fb99cc0c33f",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Anthropic Wants to Solve Biology. It Needs Scientists’ Help",
+      "link": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-17T17:00:00+00:00",
+      "summary": "A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities."
+    },
+    {
+      "id": "e7bab0b2c6ae",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Readwise Books launches its all-in-one alternative to Kindle and Goodreads",
+      "link": "https://techcrunch.com/2026/12/17/readwise-books-launches-its-all-in-one-alternative-to-kindle-and-goodreads/",
+      "published": "2026-12-17T16:57:03+00:00",
+      "summary": "The app lets book lovers track their reading across e-books, audiobooks, and physical books, while offering detailed reading stats and AI tools."
+    },
+    {
+      "id": "e1b3b15b9c6e",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+      "published": "2026-12-17T16:51:38+00:00",
+      "summary": "Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny."
+    },
+    {
+      "id": "2f9d642f33dc",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+      "link": "https://canarics.com/blog/google-suspended-our-gcp-project",
+      "published": "2026-12-17T16:45:43+00:00",
+      "summary": "Article URL: https://canarics.com/blog/google-suspended-our-gcp-project Comments URL: https://news.ycombinator.com/item?id=50938539 Points: 320 # Comments: 152"
+    },
+    {
+      "id": "60482e816876",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The Fitbit Air and Fitbit Edge are both on sale for the first time",
+      "link": "https://www.theverge.com/gadgets/1057694/google-fitbit-air-edge-fitness-tracker-holiday-sale-2026-deals",
+      "published": "2026-12-17T16:32:31+00:00",
+      "summary": "For anyone looking to track their fitness progress in the new year, the Fitbit Air and Fitbit Edge are now on sale for $89.99 and $149.99, respectively, marking the first discount we’ve seen on either fitness tracker. You can get the screenless Air for $10 off at Amazon, Best Buy"
+    },
+    {
+      "id": "d724466a78da",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The Halide camera app is now faster at capturing photos",
+      "link": "https://www.theverge.com/tech/1058134/slug-halide-mark-iii-update-faster-process-zero-capture-prora",
+      "published": "2026-12-17T15:50:56+00:00",
+      "summary": "Lux Optics' Halide camera app for the iPhone and iPad just got a big speed boost when taking photos as part of an update to Halide Mark III released yesterday. Capturing photos using the app's Process Zero option that skips all of Apple's AI and image processing is now 500 percen"
+    },
     {
       "id": "10117c6bd2da",
       "source": "TechCrunch",
@@ -12,6 +320,17 @@
       "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
       "published": "2026-12-17T15:21:16+00:00",
       "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    },
+    {
+      "id": "e0997559ecf3",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Goodbye Electron: Native desktop and web on Rune",
+      "link": "https://opencode.ai/changelog/v2.6.0",
+      "published": "2026-12-17T15:01:06+00:00",
+      "summary": "Article URL: https://opencode.ai/changelog/v2.6.0 Comments URL: https://news.ycombinator.com/item?id=50936753 Points: 622 # Comments: 331"
     },
     {
       "id": "f9b3aa646a4a",
@@ -58,6 +377,28 @@
       "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
     },
     {
+      "id": "4ad5987b54dd",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "개보위 기술포럼, 올해 어떤 성과를...3개 분과 보고회 개최",
+      "link": "https://zdnet.co.kr/view/?no=20261217232514",
+      "published": "2026-12-17T14:25:14+00:00",
+      "summary": "[지디넷코리아]개인정보보호위원회(개인정보위)는 17일 서울 서초구 엘타워에서 제4기 '개인정보 기술포럼(의장 장항배 중앙대 교수)' 총회와 성과보고회를 개최했다.기술포럼은 급격히 변화하는 기술환경 속에서 개인정보 보호와 안전한 활용을 위해 개인정보 보호 강화기술(PET) 발굴 및 활용방안, 기술 표준화 등을 산·학·연 전문가들이 모여 논의하는 협력체다. 2022년 9월 제1기가 출범했다. 이후 개인정보 보호‧활용 기술 생태계 조성에 중추적인 역할을 수행하고 있다.PET(Privacy Enhanci"
+    },
+    {
+      "id": "e86538db8977",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Bill C-22's passage is a generational mistake",
+      "link": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "published": "2026-12-17T14:24:52+00:00",
+      "summary": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinato"
+    },
+    {
       "id": "c49ad785e9b9",
       "source": "Ars Technica",
       "kind": "article",
@@ -69,6 +410,50 @@
       "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests."
     },
     {
+      "id": "eb419523fe66",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "셀레브라이트, 제네시스 온프레미스로 에이전틱 AI 플랫폼 적용 범위 확대",
+      "link": "https://zdnet.co.kr/view/?no=20261217231004",
+      "published": "2026-12-17T14:10:04+00:00",
+      "summary": "[지디넷코리아] 제네시스 온프레미스, 오프라인 요건을 지닌 기관과 조직에 에이전틱 AI 제공 버지니아 타이슨스 코너 및 이스라엘 페타티크바, 2026년 12월 17일 /PRNewswire/ -- 공공 및 민간 부문을 위한 AI 기반 디지털 수사 및 정보 솔루션 분야의 글로벌 선도 기업 셀레브라이트(Cellebrite, Nasdaq: CLBT)가 12월 17일 디지털 수사를 위해 구축한 에이전틱 AI 플랫폼 셀레브라이트 제네시스(Cellebrite Genesis)의 신규 배포 옵션 제네시스 온프레미"
+    },
+    {
+      "id": "b9f87a793651",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "KISA-현대해상보험, 부산권 중기 사이버보안 가입 지원",
+      "link": "https://zdnet.co.kr/view/?no=20261217225820",
+      "published": "2026-12-17T13:58:20+00:00",
+      "summary": "[지디넷코리아]한국인터넷진흥원(KISA, 원장 이상중)은 현대해상화재보험과 함께 부산권 중소기업의 사이버보안 역량 강화와 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 17일 밝혔다.최근 인공지능(AI)•디지털 전환이 가속화하면서 사이버 위협이 증가하고 있지만, 중소기업은 정보보호 전문인력과 예산 부족으로 침해사고 예방과 피해 복구에 어려움을 겪고 있다.이에 양 기관은 중소기업의 사이버 침해사고 발생 위험을 낮추고, 사고 발생에 따른 경제적 부담을 줄이기위해 이번 협약을 마련했다.협약에 "
+    },
+    {
+      "id": "0494b3a56384",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "넥슨 '크레이지레이싱 카트라이더', 2027년 1월 14일 베타 테스트 실시",
+      "link": "https://zdnet.co.kr/view/?no=20261217223446",
+      "published": "2026-12-17T13:50:02+00:00",
+      "summary": "[지디넷코리아]넥슨코리아(공동 대표 강대현∙김정욱)는 ‘크레이지레이싱 카트라이더(이하 카트라이더)’의 클로즈 베타 테스트(CBT) 일정을 확정했다고 17일 밝혔다. 회사 측에 따르면 이번 테스트는 새해 1월 14일 오전 11시부터 21일 오전 10시 59분까지 8일간 24시간 실시한다. 이번 테스트는 현재 개발 중인 ‘카트라이더’를 이용자가 직접 플레이해볼 수 있는 첫 자리로, 넥슨닷컴 회원이라면 누구나 ‘카트라이더’ 공식 홈페이지에서 신청할 수 있으며, 선정 결과는 새해 1월 12일 확인할 수 "
+    },
+    {
+      "id": "3df97e7088eb",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "고대 정보보호대학원, 5개 기업과 개인정보 보호·활용 전문인력 양성 협약",
+      "link": "https://zdnet.co.kr/view/?no=20261217224851",
+      "published": "2026-12-17T13:48:51+00:00",
+      "summary": "[지디넷코리아]고려대학교 정보보호대학원은 17일 대학 미래융합기술관에서 소만사, 이지서티, 투온소프트, 포뎁스, 플레인비트 등 5개 기업과 '개인정보 보호·활용 석·박사 전문인력 양성을 위한 업무협약'을 각각 체결했다.이번 협약은 개인정보보호위원회가 추진하고 한국인터넷진흥원(KISA)이 전문기관으로 참여하는 ‘개인정보 보호·활용 석·박사 전문인력 양성 사업’ 일환이다. 고려대는 이 사업을 통해 개인정보 보호·활용 기술과 정책을 폭넓게 이해하고, 새로운 연구 과제를 발굴·수행하며, 연구 성과를 현장"
+    },
+    {
       "id": "dd8f265edf8f",
       "source": "TechCrunch",
       "kind": "article",
@@ -78,6 +463,17 @@
       "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
       "published": "2026-12-17T13:45:00+00:00",
       "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
+    },
+    {
+      "id": "02c951dac48f",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "엔씨, 글로벌 모바일 캐주얼 플랫폼 '스크램블리' 품는다...1683억 규모",
+      "link": "https://zdnet.co.kr/view/?no=20261217222958",
+      "published": "2026-12-17T13:30:05+00:00",
+      "summary": "[지디넷코리아]엔씨(공동대표 김택진, 박병무)는 글로벌 모바일 캐주얼 사업 확대를 위해 유럽의 리워드 플랫폼 기업 ‘스크램블리(Scrambly)’ 인수를 결정했다고 17일 밝혔다.엔씨는 이날 이사회를 열고 스크램블리 인수를 의결했다. 엔씨의 모바일 캐주얼 사업 자회사인 ‘베로플레이(VeroPlay)’를 통해 스크램블리의 지분 70%를 확보할 예정이다. 투자 규모는 1억 2600만 달러(약 1683억원)다. 인수 절차는 새해 1월 중 완료할 계획이라고 회사 측은 설명했다.스크램블리는 2022년 설립"
     },
     {
       "id": "0d36985e9e14",
@@ -102,6 +498,28 @@
       "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks aro"
     },
     {
+      "id": "ced30ee7c69b",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "한국피지컬AI협회 \"모두의 AI 출시 환영\"",
+      "link": "https://zdnet.co.kr/view/?no=20261217213508",
+      "published": "2026-12-17T12:35:08+00:00",
+      "summary": "[지디넷코리아]한국피지컬AI협회(회장 유태준)는 지난 15일 출시한 대국민 인공지능 서비스 ‘모두의 AI(모두아이)’를 환영하고, 국산 AI 모델의 피지컬 AI 분야 활용 확대에 적극 나서겠다고 17일 밝혔다.‘모두의 AI’는 국민이 국내 AI 모델을 기반으로 한 서비스를 쉽게 이용할 수 있게 한 사업이다. SK텔레콤의 ‘에이닷올’, 카카오의 ‘톡톡박사’, KT의 ‘이음큐브’가 공동 브랜드로 출시됐다. 서비스별로 앱·웹, 전화·문자, 카카오톡, TV 등 다양한 채널을 통해 사용할 수 있다. 생활 "
+    },
+    {
+      "id": "23a375c0f14a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "한화, 자체 개발중인 발사체 HLV-1 2031년까지 29기 쏘나",
+      "link": "https://zdnet.co.kr/view/?no=20261217212456",
+      "published": "2026-12-17T12:24:56+00:00",
+      "summary": "[지디넷코리아]한화에어로스페이스가 오는 2031년까지 자체 개발 중인 발사체 HLV-1을 총 31기(비행모델 2기 포함) 발사할 계획인 것으로 파악돼 비상한 관심을 끌었다.오승호 한화에어로스페이스 발사체연구센터장은 17일 대전 유성구 대전컨벤션센터에서 열린 '제1회 대한민국 우주수송 콘퍼런스'에서 UHR SAR(초고해상도 합성개구레이더) 우주수송 계획과 함께 이 같은 내용을 공개했다.발사체 개발 목표는 그룹사 캡티브 위성 수요 대응 및 글로벌 소형위성 발사 서비스가 가능한 1톤급 2단형 소모성 발"
+    },
+    {
       "id": "30ff9266b300",
       "source": "Ars Technica",
       "kind": "article",
@@ -124,6 +542,17 @@
       "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of "
     },
     {
+      "id": "838a1a1170a6",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat",
+      "link": "https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru."
+    },
+    {
       "id": "fb3c72880b65",
       "source": "Wired",
       "kind": "article",
@@ -133,6 +562,17 @@
       "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
       "published": "2026-12-17T11:45:00+00:00",
       "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check."
+    },
+    {
+      "id": "5508e38f5417",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It",
+      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "published": "2026-12-17T11:45:00+00:00",
+      "summary": "WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it."
     },
     {
       "id": "1370ee653c2f",
@@ -199,6 +639,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261217170832",
       "published": "2026-12-17T10:43:01+00:00",
       "summary": "[지디넷코리아]AI 산업 주도로 고성능 적층세라믹커패시터(MLCC)에 대한 공급난이 지속되고 있다. 이에 MLCC 업계 1위인 일본 무라타도 기존 설비투자 계획 상향 가능성을 검토 중인 것으로 알려졌다.MLCC 업계 1위인 무라타의 나카지마 노리히로 최고경영자(CEO)는 지난 15일(현지시간) 닛케이와의 인터뷰를 통해 \"1조엔 투자 계획의 규모를 상향할 여지가 있다\"며 \"수요가 공급을 훨씬 초과하고 있고, AI를 통해 제조 효율성을 개선할 수 있다면 추가 투자가 가능하다\"고 말했다.앞서 무라타는 "
+    },
+    {
+      "id": "c7455d0f0540",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "link": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published": "2026-12-17T10:24:18+00:00",
+      "summary": ""
     },
     {
       "id": "507a66af5d3c",
@@ -333,6 +784,17 @@
       "summary": "[지디넷코리아]이재현 CJ그룹 회장 장남인 이선호 CJ 미래기획그룹장이 그룹 경영 전면에 나섰다. 신사업 발굴과 계열사 간 협력을 담당해 온 이 그룹장이 국내외 전 계열사 임직원을 대상으로 그룹의 미래 성장 전략을 발표한 것은 이번이 처음이다.17일 CJ에 따르면 이 그룹장은 전날 서울 중구 CJ인재원에서 열린 '2026 성장포럼'에서 그룹의 미래 혁신 방향과 새로운 경영 가치체계인 'CJ WAY'를 소개했다.이날 행사에는 이재현 회장을 비롯해 그룹 주요 경영진과 계열사 최고경영자(CEO), 실무"
     },
     {
+      "id": "744fa501be1b",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "link": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "published": "2026-12-17T08:52:43+00:00",
+      "summary": ""
+    },
+    {
       "id": "3755700dcabc",
       "source": "AI타임스",
       "kind": "article",
@@ -465,6 +927,17 @@
       "summary": ""
     },
     {
+      "id": "c1580fd0a9f3",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
+      "published": "2026-12-17T08:00:00+00:00",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems."
+    },
+    {
       "id": "d8b4c7d75edf",
       "source": "ZDNet Korea",
       "kind": "article",
@@ -595,6 +1068,17 @@
       "link": "https://www.youtube.com/shorts/3l3RUMrNFWE",
       "published": "2026-12-17T06:30:10+00:00",
       "summary": ""
+    },
+    {
+      "id": "a37bdf27435c",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Reflections on xkcd's “Internet Friends”",
+      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+      "published": "2026-12-17T05:55:27+00:00",
+      "summary": "Related: Internet Friends - https://news.ycombinator.com/item?id=50924121 Comments URL: https://news.ycombinator.com/item?id=50931374 Points: 239 # Comments: 199"
     },
     {
       "id": "4c51204145cf",
@@ -1136,6 +1620,17 @@
       "summary": "Article URL: https://annas-archive.gl/ Comments URL: https://news.ycombinator.com/item?id=50924202 Points: 1638 # Comments: 369"
     },
     {
+      "id": "a2dc384f581e",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Internet Friends",
+      "link": "https://xkcd.com/3338/",
+      "published": "2026-12-16T18:53:47+00:00",
+      "summary": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374 Comments URL: https://news.ycombinator.com/item?id=50924121 Points: 810 # Comments: 182"
+    },
+    {
       "id": "9c1d7c8a3516",
       "source": "Ars Technica",
       "kind": "article",
@@ -1363,6 +1858,17 @@
       "lang": "en",
       "title": "SmolSwarm: learning to collaborate through self-distillation",
       "link": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-16T15:00:00+00:00",
+      "summary": ""
+    },
+    {
+      "id": "660797b6f745",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "link": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
       "published": "2026-12-16T15:00:00+00:00",
       "summary": ""
     },
