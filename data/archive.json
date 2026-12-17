@@ -1,7 +1,337 @@
 {
-  "updated_at": "2026-12-17T08:54:41.592755+00:00",
-  "count": 22303,
+  "updated_at": "2026-12-17T15:34:28.080723+00:00",
+  "count": 22337,
   "items": [
+    {
+      "id": "10117c6bd2da",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "published": "2026-12-17T15:21:16+00:00",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs."
+    },
+    {
+      "id": "f9b3aa646a4a",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Crux raises $100M Series C to help finance energy for the AI buildout",
+      "link": "https://techcrunch.com/2026/12/17/crux-raises-100m-series-c-to-help-finance-energy-for-the-ai-buildout/",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "Demand for electricity is rising at unprecedented rates, which helped energy finance platform Crux raise $100 million."
+    },
+    {
+      "id": "a44804f67a49",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Signal’s Meredith Whittaker warns AI could end private messaging within two years",
+      "link": "https://www.theverge.com/podcast/1057751/signal-meredith-whittaker-privacy-ai-cybersecurity-post-quantum-encryption",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "Today, I’m talking with Meredith Whittaker, president of the Signal Foundation, the nonprofit that oversees the encrypted messaging app Signal. Meredith is also the cofounder and chief advisor of the AI Now Institute, an independent AI research group. And until recently, her exte"
+    },
+    {
+      "id": "9fd7818f244e",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Spotify now lets users upload and stream their own audio across devices",
+      "link": "https://techcrunch.com/2026/12/17/spotify-now-lets-users-upload-and-stream-their-own-audio-across-devices/",
+      "published": "2026-12-17T14:39:21+00:00",
+      "summary": "With this update, Spotify is playing catchup with its rivals YouTube Music and Apple Music, both of which already offer ways for users to upload and access their personal music libraries across devices."
+    },
+    {
+      "id": "49a459080792",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "published": "2026-12-17T14:30:22+00:00",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action."
+    },
+    {
+      "id": "c49ad785e9b9",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app",
+      "link": "https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/",
+      "published": "2026-12-17T14:10:45+00:00",
+      "summary": "Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests."
+    },
+    {
+      "id": "dd8f265edf8f",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Cybersecurity leaders are not alright",
+      "link": "https://techcrunch.com/2026/12/17/cybersecurity-leaders-are-not-alright/",
+      "published": "2026-12-17T13:45:00+00:00",
+      "summary": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come."
+    },
+    {
+      "id": "0d36985e9e14",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+      "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+      "published": "2026-12-17T13:30:00+00:00",
+      "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account, don't come crying to us. As users begin giving agents access to just about everything in their"
+    },
+    {
+      "id": "e59553c2bd3a",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "The Download: AI’s year in 10 charts and China’s grip on rare earths",
+      "link": "https://www.technologyreview.com/2026/12/17/1153824/the-download-ai-2026-charts-china-rare-earths/",
+      "published": "2026-12-17T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. These 10 charts show what changed in AI in 2026 It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks aro"
+    },
+    {
+      "id": "30ff9266b300",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Open models had a moment this year: Here's what you need to know about them.",
+      "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+      "published": "2026-12-17T12:00:05+00:00",
+      "summary": "Experts explain why open models don’t work quite like open source software."
+    },
+    {
+      "id": "f4b29fd4e3c1",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Tesla spent 2026 quietly quitting the car business",
+      "link": "https://www.theverge.com/transportation/1056399/tesla-2026-quitting-car-business-elon-musk-robots-cybercab",
+      "published": "2026-12-17T12:00:00+00:00",
+      "summary": "When Elon Musk took the stage at Tesla's annual shareholder meeting in Austin, Texas, earlier this month, he was flanked by two of the newest members of the family: the revamped Roadster and the Cybercab. One is a wedge-shaped, cold-gas-thruster-equipped party trick with lots of "
+    },
+    {
+      "id": "fb3c72880b65",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Meet the Nigerian Creators Posting Fake Celebrity AI Gossip for Rage Clicks",
+      "link": "https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/",
+      "published": "2026-12-17T11:45:00+00:00",
+      "summary": "Slop-driven accounts are trying to monetize viral lies about famous people. One creator tells WIRED he feels bad about it—the other says it’s not his problem that people don’t fact-check."
+    },
+    {
+      "id": "1370ee653c2f",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "link": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "published": "2026-12-17T11:26:21+00:00",
+      "summary": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view mor"
+    },
+    {
+      "id": "dac4b6a01ba0",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think",
+      "link": "https://www.wired.com/story/dell-xps-13-vs-macbook-air/",
+      "published": "2026-12-17T11:15:00+00:00",
+      "summary": "I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up."
+    },
+    {
+      "id": "6900221d4093",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "대 AI 시대 노마드 코더들의 필수품?",
+      "link": "https://www.youtube.com/shorts/eQ_-At8eEyU",
+      "published": "2026-12-17T11:00:12+00:00",
+      "summary": ""
+    },
+    {
+      "id": "4e67a94d9a32",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Why is the world so worried about China’s control of rare earths?",
+      "link": "https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/",
+      "published": "2026-12-17T11:00:00+00:00",
+      "summary": "Leaders from the world’s largest economies met this week at the G20 summit, where they discussed huge topics like the war in Ukraine and how to govern artificial intelligence. Also on the agenda? Dysprosium. That’s right, the international political order hinges in part on lantha"
+    },
+    {
+      "id": "4e7fcd655fb1",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "AIDC 생산유발효과 87%가 지역에...연간 6.8조원",
+      "link": "https://zdnet.co.kr/view/?no=20261217194518",
+      "published": "2026-12-17T10:45:18+00:00",
+      "summary": "[지디넷코리아]1기가와트(GW) 규모의 AI 데이터센터가 가동되면 생산유발효과의 87% 가량이 유치 지역에 남는다는 분석이 나왔다.한순구 연세대 경제학과 교수는 17일 국회서 열린 토론회에서 윤영진 한양대 교수와 공동 연구한 결과를 공개하며 “AIDC 운영 단계에서는 건설 단계보다 지역에 미치는 효과가 더 컸다”며 “발생하는 경제적 효과의 86~87%가 해당 지역에 남는 것으로 분석됐다”고 밝혔다.이를테면 건설비 22조 8000억원이 들어가는 1GW급 AIDC 한 곳을 지을 때 생산유발효과는 35"
+    },
+    {
+      "id": "4a700317907e",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "MLCC 극심한 공급난…日 무라타, 추가 투자 가능성도 거론",
+      "link": "https://zdnet.co.kr/view/?no=20261217170832",
+      "published": "2026-12-17T10:43:01+00:00",
+      "summary": "[지디넷코리아]AI 산업 주도로 고성능 적층세라믹커패시터(MLCC)에 대한 공급난이 지속되고 있다. 이에 MLCC 업계 1위인 일본 무라타도 기존 설비투자 계획 상향 가능성을 검토 중인 것으로 알려졌다.MLCC 업계 1위인 무라타의 나카지마 노리히로 최고경영자(CEO)는 지난 15일(현지시간) 닛케이와의 인터뷰를 통해 \"1조엔 투자 계획의 규모를 상향할 여지가 있다\"며 \"수요가 공급을 훨씬 초과하고 있고, AI를 통해 제조 효율성을 개선할 수 있다면 추가 투자가 가능하다\"고 말했다.앞서 무라타는 "
+    },
+    {
+      "id": "507a66af5d3c",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "KT, 에이전틱·피지컬AI 안정성 평가 확대",
+      "link": "https://zdnet.co.kr/view/?no=20261217170750",
+      "published": "2026-12-17T10:12:59+00:00",
+      "summary": "[지디넷코리아]KT가 에이전틱 AI와 피지컬 AI까지 안전성 평가 체계를 확대했다.KT는 AI 안전성과 신뢰성 확보를 위한 기술 개발과 실천 활동을 담은 2026 KT 책임감 있는 AI 리포트, 변화하는 AI, 진화하는 책임을 발간했다고 17일 밝혔다.리포트에는 KT AI 윤리 원칙을 바탕으로 한 책임감 있는 AI 기술 개발 성과와 주요 활동이 담겼다. 특히 올해는 AI 평가 범위를 자율적으로 판단하고 행동하는 에이전틱 AI와 물리적 환경에서 작동하는 피지컬 AI까지 확대했다.KT는 AI 잠재적 "
+    },
+    {
+      "id": "d6d0a77c76af",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[카드뉴스] 카드도 폰도 먹통이 되면 지갑에 뭐가 있어야 할까요",
+      "link": "https://zdnet.co.kr/view/?no=20261217102900",
+      "published": "2026-12-17T10:12:18+00:00",
+      "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 카드도 폰도 먹통이 되면 지갑에 뭐가 있어야 할까요? 스웨덴, 노르웨이, 핀란드 같은 북유럽 정부는 국민에게 현금을 챙기라고 권하고 있어요. 전기가 끊기거나 해킹을 당하면 카드와 폰 결제가 멈출 수 있기 때문인데요. 스웨덴은 생존 물품 목록에 약 2주 치 현금을 넣었고, 노르웨이는 성인 1인당 최소 3일 치 소액권을, 핀란드는 72시간을 버틸 현금을 권해요.재난 상황에서의 대응력을 5점 만점으로 따져 보면 지폐와 동전이 5점, 신용카드가 2점, 모"
+    },
+    {
+      "id": "5caaf1320a11",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "These Couples Therapists Think AI Can Help Solve Your Relationship Crisis",
+      "link": "https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/",
+      "published": "2026-12-17T10:00:00+00:00",
+      "summary": "A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious."
+    },
+    {
+      "id": "49d085e984b0",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "published": "2026-12-17T09:40:09+00:00",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and c"
+    },
+    {
+      "id": "f550594b61d0",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "일레븐랩스 잡아버린 구글 음성인식 ㄷㄷ",
+      "link": "https://www.youtube.com/shorts/aNhTmFN3EiY",
+      "published": "2026-12-17T09:30:19+00:00",
+      "summary": ""
+    },
+    {
+      "id": "55cee25885c2",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "앤트로픽, 클로드 코드에 실시간 음성 대화 도입...개발자와 말로 협업",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218555",
+      "published": "2026-12-17T09:23:59+00:00",
+      "summary": "앤트로픽이 코딩 에이전트와의 상호작용을 텍스트 입력에서 실시간 음성 대화로 확장했다. 개발자가 자연어로 작업을 지시하면 AI가 이를 수행하고 음성으로 결과를 전달하는 방식으로, 개발 환경에서도 대화형 AI 에이전트 활용이 본격화하는 모습이다.앤트로픽은 16일(현지시간) 코딩 에이전트 '클로드 코드(Claude Code)'에 음성 대화 기능을 추가했다고 밝혔다. 웹과 데스크톱 앱에서 세션 화면의 '클로드와 대화하기(Talk to Claude)'를 선택하면 음성 대화를 시작할 수 있다. 사용자가 구현"
+    },
+    {
+      "id": "c325c7dc8df6",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "NST, 대표연구성과 39건 82명에 총 33억 5000만원 포상",
+      "link": "https://zdnet.co.kr/view/?no=20261217181315",
+      "published": "2026-12-17T09:13:15+00:00",
+      "summary": "[지디넷코리아]올해 처음 정부출연연구기관 15곳의 대표연구성과 39건, 82명에 성과 포상금(STARs)으로 총 33억 5000만원이 수여됐다.국가과학기술연구회(NST)는 17일 서울 양재 엘타워에서 우수연구자 성과 포상금 수여식을 개최했다.포상 기준은 SS등급 6000만원, S등급 5000만원, A등급 4000만원이 각 개인별로 지급됐다. 다만, 올해 포상에서는 SS등급이 나오지 않았다.NST는 기관평가 결과를 바탕으로 출연연 추천을 받아, 대국민 공개검증과 심의를 진행했다.S등급은 한국과학기술"
+    },
+    {
+      "id": "6d10773ab771",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "KT스튜디오지니, 구글 AI로 영화·드라마 제작 고도화",
+      "link": "https://zdnet.co.kr/view/?no=20261217172447",
+      "published": "2026-12-17T09:09:36+00:00",
+      "summary": "[지디넷코리아]KT스튜디오지니가 구글 AI 기반 콘텐츠 제작 체계를 영화와 드라마 전반으로 확대한다.KT스튜디오지니는 구글과 협력해 영상 생성과 보강, 후반작업 등 창작, 제작 과정 전반에 구글 차세대 AI 도구를 적용할 계획이라고 17일 밝혔다.양사는 협력을 바탕으로 다수의 드라마를 통해 쌓아온 KT 스튜디오지니 기획 역량과 구글 AI 기술을 결합해 새로운 제작 방식을 모색할 계획이다.특히 기획 단계 시각화 작업부터 후반작업까지 제작 과정 곳곳에서 AI 활용 방안을 검토한다. 창작자가 과감한 아"
+    },
+    {
+      "id": "6ed64bbfc84c",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "플러스제로, AI 리뷰 분석·광고 제작 '캠펭' 출시",
+      "link": "https://zdnet.co.kr/view/?no=20261217173836",
+      "published": "2026-12-17T09:09:17+00:00",
+      "summary": "[지디넷코리아]AI 마케팅 전문기업 플러스제로는 제품 URL 입력만으로 이용자 리뷰를 분석해 광고 배너와 카드뉴스를 자동 제작하는 GEO 기반 광고제작 서비스 '캠펭'을 출시했다고 17일 밝혔다.캠펭은 자사 AI 최적화 서비스 브랜드브레인 고객의 소리(VoC) 분석 에이전트를 활용해 이용자 니즈 분석부터 광고소재 제작까지 전 과정을 자동화한 솔루션이다.마케터가 제품 설명과 광고 문구를 처음부터 기획해야 하는 부담을 줄이고, 소비자 실제 반응을 반영한 콘텐츠를 빠르게 제작할 수 있도록 돕는다.서비스"
+    },
+    {
+      "id": "147bee445598",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "메타, 이미지·동영상 생성 모델 동시 출시...영상 생성 시간 3배로",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218551",
+      "published": "2026-12-17T09:08:27+00:00",
+      "summary": "메타가 개인용 AI 서비스 '뮤즈(Muse)'에 새로운 이미지·동영상 생성 모델을 도입했다. 영상 생성 시간을 기존의 3배인 최대 30초로 늘리고, 여러 장면을 연결하거나 기존 영상을 정밀하게 편집할 수 있도록 했다.메타는 16일(현지시간) 공식 블로그를 통해 이미지 생성 모델 '뮤즈 이미지 2(Muse Image 2)'와 동영상 생성 모델 '뮤즈 비디오 2(Muse Video 2)'를 동시에 공개했다.뮤즈 비디오 2는 720p 해상도로 4~30초 분량의 동영상을 생성하고 영상에 맞춰 음향을 동기"
+    },
+    {
+      "id": "97227b5df056",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, 보고 듣고 말하기 동시에 하는 AI 공개...대화 중 맞장구도",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218569",
+      "published": "2026-12-17T08:58:03+00:00",
+      "summary": "구글이 보고 듣고 말하는 작업을 동시에 수행할 수 있는 AI 모델을 공개했다. 사용자의 말이 끝날 때까지 기다리지 않고 대화 도중에도 맞장구를 치거나 주변 상황에 따라 먼저 말을 건네는 등 사람처럼 자연스럽게 대화할 수 있다는 것이 특징이다.구글은 16일(현지시간) 공식 블로그를 통해 실시간 대화 모델 '제미나이 라이브 1(Gemini Live 1)'과 '제미나이 라이브 듀플렉스 1(Gemini Live Duplex 1)'을 공개했다.제미나이 라이브 1은 대규모 음성 에이전트 서비스에 최적화한 모"
+    },
+    {
+      "id": "a0fa02957411",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "CJ 4세 이선호, 경영 전면…전 임직원에 미래 전략 첫 발표",
+      "link": "https://zdnet.co.kr/view/?no=20261217174140",
+      "published": "2026-12-17T08:54:21+00:00",
+      "summary": "[지디넷코리아]이재현 CJ그룹 회장 장남인 이선호 CJ 미래기획그룹장이 그룹 경영 전면에 나섰다. 신사업 발굴과 계열사 간 협력을 담당해 온 이 그룹장이 국내외 전 계열사 임직원을 대상으로 그룹의 미래 성장 전략을 발표한 것은 이번이 처음이다.17일 CJ에 따르면 이 그룹장은 전날 서울 중구 CJ인재원에서 열린 '2026 성장포럼'에서 그룹의 미래 혁신 방향과 새로운 경영 가치체계인 'CJ WAY'를 소개했다.이날 행사에는 이재현 회장을 비롯해 그룹 주요 경영진과 계열사 최고경영자(CEO), 실무"
+    },
     {
       "id": "3755700dcabc",
       "source": "AI타임스",
@@ -12,6 +342,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218578",
       "published": "2026-12-17T08:49:17+00:00",
       "summary": "알리바바가 720p 영상을 3분 이상 실시간으로 생성하는 월드 모델을 공개했다. 영상 생성 도중에도 사용자가 원하는 내용을 입력하면 빠르면 1초 만에 등장인물의 행동이나 주변 환경을 바꿀 수 있다.알리바바는 15일(현지시간) 공식 발표를 통해 실시간 상호작용을 지원하는 월드 모델 '해피오이스터 1.5(HappyOyster 1.5)'를 공개했다.자연어 프롬프트나 이미지를 입력하면 가상 세계를 구성하고 이를 실시간 영상으로 제공한다. 사용자가 완성된 영상을 감상하는 데 그치지 않고 게임처럼 가상 세계"
+    },
+    {
+      "id": "0f228d69be50",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "최윤범, 핵심광물 승부수…증권가도 고려아연 성장성 주목",
+      "link": "https://zdnet.co.kr/view/?no=20261217165202",
+      "published": "2026-12-17T08:44:00+00:00",
+      "summary": "[지디넷코리아]고려아연이 희소금속 생산 확대와 미국 통합제련소 건설을 통해 수익원 다변화에 나섰다. 증권가에서는 고부가가치 제품 확대에 따른 실적 개선 가능성과 대규모 투자에 따른 재무 부담을 동시에 짚었다.17일 금융투자업계에 따르면 신한투자증권은 전날 발간한 보고서에서 고려아연에 대한 투자의견 '매수'와 목표주가 150만원을 유지했다.박광래 신한투자증권 연구위원은 \"2027년 게르마늄 매출 본격 발생, 황산의 고부가가치화(반도체용 비중 확대), 인듐 회수율 개선, 구리 증산은 긍정적\"이라며 \""
     },
     {
       "id": "1314f6513e06",
@@ -474,6 +815,17 @@
       "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
       "published": "2026-12-17T01:25:21+00:00",
       "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro."
+    },
+    {
+      "id": "c40771d8aa77",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+      "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+      "published": "2026-12-17T01:12:08+00:00",
+      "summary": "Article URL: https://www.pgbouncer.org/changelog.html#pgbouncer-126x Comments URL: https://news.ycombinator.com/item?id=50928992 Points: 261 # Comments: 77"
     },
     {
       "id": "15ead812a7c2",
@@ -991,6 +1343,28 @@
       "link": "https://zdnet.co.kr/view/?no=20261217000136",
       "published": "2026-12-16T15:01:36+00:00",
       "summary": "[지디넷코리아]생체신호·뇌파(EEG) 기업 브레인유가 보호자와 반려견 교감을 돕는 앱 '애니루미'(ANILUMI) 체험행사를 개최한다고 16일 밝혔다. 18일까지 '모여라! 애니루미 체험단' 행사를 서울 광진구 건국대 생명과학관 부속동에서 연다. 뇌파 측정기기를 앱과 연동하면 '우리 아이 취향 찾기' 기능으로 간식이나 놀이에 대한 반려견 반응을 분석해 선호도를 볼 수 있다. 앱 체험행사는 31일까지 진행한다. 구글플레이나 애플 앱스토어에서 애니루미 앱을 다운받아 7일간 4가지 기능을 체험할 수 있"
+    },
+    {
+      "id": "e5b4c6df88c7",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "published": "2026-12-16T15:00:00+00:00",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand."
+    },
+    {
+      "id": "292bffb9b628",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "SmolSwarm: learning to collaborate through self-distillation",
+      "link": "https://huggingface.co/blog/smolswarm",
+      "published": "2026-12-16T15:00:00+00:00",
+      "summary": ""
     },
     {
       "id": "2acfef8d33fb",
