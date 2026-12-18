@@ -1,7 +1,249 @@
 {
-  "updated_at": "2026-12-18T15:33:13.117957+00:00",
-  "count": 22479,
+  "updated_at": "2026-12-18T23:41:39.328602+00:00",
+  "count": 22510,
   "items": [
+    {
+      "id": "d21d565b91fb",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
+      "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
+      "published": "2026-12-18T23:23:02+00:00",
+      "summary": "During recycling, the carbon dioxide gets captured into a mineral."
+    },
+    {
+      "id": "77d999c2652f",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "ChatGPT’s Skydive voice control is now on Windows",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+      "published": "2026-12-18T23:04:08+00:00",
+      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporaril"
+    },
+    {
+      "id": "7dd722b43a72",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "published": "2026-12-18T22:37:33+00:00",
+      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"rev"
+    },
+    {
+      "id": "fda63bae924f",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Verizon Is Offering Bundles on Our Favorite Android Phones",
+      "link": "https://www.wired.com/story/verizon-samsung-google-december-2026-promotion/",
+      "published": "2026-12-18T22:30:00+00:00",
+      "summary": "Verizon’s limited-time deals include two of our favorite Android phones, plus a tablet and smartwatch."
+    },
+    {
+      "id": "b0a699581135",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "published": "2026-12-18T22:19:44+00:00",
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing."
+    },
+    {
+      "id": "a601952e8208",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "[12월18일] \"GTA 6도 수개월이면 만든다\"...발칵 뒤집힌 게임업계",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218592",
+      "published": "2026-12-18T22:00:00+00:00",
+      "summary": "생성 AI 등장 이후 가장 강하게 반발해 온 산업 중 하나가 게임업계입니다. 그러나 AI의 게임 제작 능력이 급격하게 향상되면서 게임사 경영진과 개발자, 이용자 사이의 갈등도 새로운 국면에 접어들었습니다.논쟁에 불을 붙인 것은 세계적인 게임 개발사이자 게임 엔진 '언리얼 엔진'으로 유명한 에픽게임즈의 대니얼 보겔 최고운영책임자(COO)입니다.보겔 COO는 12일(현지시간) X를 통해 오픈AI의 'GPT-6.3 아스트라'를 활용하면 '그랜드 테프트 오토 6(GTA 6)'와 같은 규모의 게임도 내년 "
+    },
+    {
+      "id": "78c99c9e05e3",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Mom sues Google, says Gemini urged teen daughter to run away",
+      "link": "https://arstechnica.com/tech-policy/2026/12/mom-sues-google-says-gemini-urged-teen-daughter-to-run-away/",
+      "published": "2026-12-18T21:59:31+00:00",
+      "summary": "Lawsuit: Chatbot called parents “emotional vampires,” told girl to “secure your freedom.”"
+    },
+    {
+      "id": "d32a9d46b68d",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+      "published": "2026-12-18T21:07:52+00:00",
+      "summary": "구글이 종합 지능 평가에서 앤트로픽의 '클로드 오퍼스 5.5'와 동점을 기록하면서도 작업 비용은 3분의 1에 불과한 중급 AI 모델을 출시했다. 여러 AI 에이전트를 동시에 가동하는 데 최적화한 것으로, 최근 국내에 무료로 출시한 '제미나이 에이전트'의 기본 모델로도 채택했다.구글 딥마인드는 18일(현지시간) 공식 블로그를 통해 대규모 업무 처리와 코딩, AI 에이전트 실행에 특화한 최신 모델 '제미나이 헬륨(Gemini Helium)'을 출시했다고 밝혔다.지난달 출시한 경량 모델 '제미나이 4 "
+    },
+    {
+      "id": "00ea9596e554",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "published": "2026-12-18T20:48:26+00:00",
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models."
+    },
+    {
+      "id": "e5bc5975b5fc",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Foxfire is the key to this wooden necklace's green glow",
+      "link": "https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/",
+      "published": "2026-12-18T19:40:03+00:00",
+      "summary": "Fungi feed on decaying wood and generate chemical reactions that emit a green glow."
+    },
+    {
+      "id": "69d1c64b4e68",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
+      "link": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
+      "published": "2026-12-18T19:01:12+00:00",
+      "summary": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99. Vampire Party seems to be "
+    },
+    {
+      "id": "1b23b76c8238",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "British tax agency was hacked and never told 8.5M people their data was stolen",
+      "link": "https://therecord.media/british-tax-agency-hacked-and-never-told-victims",
+      "published": "2026-12-18T18:20:59+00:00",
+      "summary": "Article URL: https://therecord.media/british-tax-agency-hacked-and-never-told-victims Comments URL: https://news.ycombinator.com/item?id=50955223 Points: 311 # Comments: 64"
+    },
+    {
+      "id": "a9eb4ed34441",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Anna's Archive Torrent Swarm Triage",
+      "link": "https://project-elyx.github.io/ATor/",
+      "published": "2026-12-18T18:06:01+00:00",
+      "summary": "Article URL: https://project-elyx.github.io/ATor/ Comments URL: https://news.ycombinator.com/item?id=50955002 Points: 790 # Comments: 243"
+    },
+    {
+      "id": "c24a8a3ef066",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Drone swarm talks like dolphins to hide military comms while hunting subs",
+      "link": "https://arstechnica.com/ai/2026/12/drone-swarm-talks-like-dolphins-to-hide-military-comms-while-hunting-subs/",
+      "published": "2026-12-18T17:59:32+00:00",
+      "summary": "Europe buys Greyshark drones to guard subsea Internet cables, map naval mines."
+    },
+    {
+      "id": "8fc878226cf8",
+      "source": "Fireship",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Computers have 11 years left to learn how to count...",
+      "link": "https://www.youtube.com/watch?v=I0wufgGa6VI",
+      "published": "2026-12-18T17:06:49+00:00",
+      "summary": ""
+    },
+    {
+      "id": "b69423b3fcd9",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Anthropic wants to solve biology. It needs scientists’ help.",
+      "link": "https://arstechnica.com/science/2026/12/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "published": "2026-12-18T17:00:22+00:00",
+      "summary": "A new program offers up to $100 million to pursue biology conjectures generated by Claude."
+    },
+    {
+      "id": "6ea8f81ab6af",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Gemini Helium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "published": "2026-12-18T16:33:12+00:00",
+      "summary": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 566 # Comments: 462"
+    },
+    {
+      "id": "a031094ff838",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Anthropic's Rattle Language",
+      "link": "https://github.com/anthropics/rattle",
+      "published": "2026-12-18T16:15:01+00:00",
+      "summary": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 523 # Comments: 336"
+    },
+    {
+      "id": "dad0ae4fb981",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "published": "2026-12-18T16:04:39+00:00",
+      "summary": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 371 # Comments: 163"
+    },
+    {
+      "id": "b60fbb731236",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "link": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing."
+    },
+    {
+      "id": "f797b08ae64a",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "A Kill Switch for AI Chips Is a Security Nightmare",
+      "link": "https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "The US government is considering a mandate that would brick AI chips if they cross into blacklisted territories. Security experts (and Nvidia) hate the idea."
+    },
+    {
+      "id": "ab3b6f047d56",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "link": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published": "2026-12-18T16:00:00+00:00",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog ."
+    },
     {
       "id": "c840005b2507",
       "source": "The Verge",
@@ -14,6 +256,28 @@
       "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't"
     },
     {
+      "id": "546a71f54cbe",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[카드뉴스] 더 좋은 AI가 나올때까지 기다려도 될까",
+      "link": "https://zdnet.co.kr/view/?no=20261218102114",
+      "published": "2026-12-18T14:39:29+00:00",
+      "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. \"더 좋은 AI가 나올 때까지 기다려도 될까?\"라는 질문, 한 번쯤 해보셨죠? 전문가 토론에서는 오히려 지금 쓰기 시작해야 하는 이유가 있다고 짚었어요. 실제로 AI는 이미 우리 곁의 일터에서 일하고 있는데요. 한국수력원자력이 경북 울진 신한울 3·4호기 건설 현장에서 AI 로봇으로 사고가 났을 때의 대응 훈련을 진행 중이에요. 2026년 현재도 계속되고 있는 이야기랍니다.그렇다면 우리는 얼마나 준비되어 있을까요? 2025년 기준 한국의 인터넷 이"
+    },
+    {
+      "id": "82a84b85bb22",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "The Future of Libjpeg-Turbo",
+      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
+      "published": "2026-12-18T14:18:32+00:00",
+      "summary": "Article URL: https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959 Comments URL: https://news.ycombinator.com/item?id=50951802 Points: 236 # Comments: 111"
+    },
+    {
       "id": "c96f63de44f1",
       "source": "The Verge",
       "kind": "article",
@@ -23,6 +287,17 @@
       "link": "https://www.theverge.com/tech/1059042/google-pixel-11a-tensor-g6-processor-battery-life-leak",
       "published": "2026-12-18T14:18:28+00:00",
       "summary": "An Australian electronics retailer appears to have leaked details about Google's next midrange Pixel phone. A Redditor snapped a photo of a display at a JB Hi-Fi store detailing the improvements coming to the Pixel 11A before Google has officially announced it, as spotted by Andr"
+    },
+    {
+      "id": "18cc47999830",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Contabo got pwned. How bad is it? They'd like to know too",
+      "link": "https://chalmovsky.com/posts/contabo",
+      "published": "2026-12-18T14:10:45+00:00",
+      "summary": "Article URL: https://chalmovsky.com/posts/contabo Comments URL: https://news.ycombinator.com/item?id=50951711 Points: 305 # Comments: 78"
     },
     {
       "id": "de261d1b1409",
@@ -399,6 +674,17 @@
       "summary": "구글의 AI가 콩고민주공화국에서 에볼라 감염자가 새로 발생한 지역 18곳 중 15곳을 사전에 고위험 지역으로 분류하는 데 성공했다. 세계보건기구(WHO)는 구글 AI를 활용해 전문가들이 수주간 작업해야 했던 감염 위험 지역 분석을 수분 만에 마쳤다.구글은 16일(현지시간) 공식 블로그를 통해 지리공간 AI 기술 '구글 어스 AI(Google Earth AI)'를 감염병 대응에 활용하는 '아웃브레이크 레질리언스(Outbreak Resilience)' 프로그램을 발표했다.이에 따르면 구글은 콩고민주공"
     },
     {
+      "id": "592588cffb84",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글 AI, 에볼라 발생 지역 18곳 중 15곳 예측...수주 분석 수분 만에",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218603",
+      "published": "2026-12-18T07:38:31+00:00",
+      "summary": "구글의 AI가 콩고민주공화국에서 에볼라 감염자가 새로 발생한 지역 18곳 중 15곳을 사전에 고위험 지역으로 분류하는 데 성공했다. 세계보건기구(WHO)는 구글 AI를 활용해 전문가들이 수주간 작업해야 했던 감염 위험 지역 분석을 수분 만에 마쳤다.구글은 16일(현지시간) 공식 블로그를 통해 지리공간 AI 기술 '구글 어스 AI(Google Earth AI)'를 감염병 대응에 활용하는 '아웃브레이크 레질리언스(Outbreak Resilience)' 프로그램을 발표했다.이에 따르면 구글은 콩고민주공"
+    },
+    {
       "id": "544bbd6c7a03",
       "source": "AI타임스",
       "kind": "article",
@@ -608,6 +894,17 @@
       "summary": ""
     },
     {
+      "id": "54598e7810e5",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "published": "2026-12-18T02:30:00+00:00",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them."
+    },
+    {
       "id": "cc59ff8f3fce",
       "source": "The Verge",
       "kind": "article",
@@ -793,6 +1090,28 @@
       "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
       "published": "2026-12-17T23:05:35+00:00",
       "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of th"
+    },
+    {
+      "id": "f8b78f9bdfd9",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published": "2026-12-17T23:00:00+00:00",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers."
+    },
+    {
+      "id": "bb0b7a9e3347",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published": "2026-12-17T23:00:00+00:00",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time."
     },
     {
       "id": "2e3782f9ca4a",
@@ -1321,6 +1640,28 @@
       "link": "https://huggingface.co/blog/qwen4-harness-adapters",
       "published": "2026-12-17T15:00:00+00:00",
       "summary": ""
+    },
+    {
+      "id": "c2e4e402fd54",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "From better models to faster inference with Etched",
+      "link": "https://openai.com/index/faster-inference-with-etched",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling."
+    },
+    {
+      "id": "7db8c5294f48",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Market beyond your means",
+      "link": "https://openai.com/index/market-beyond-your-means",
+      "published": "2026-12-17T15:00:00+00:00",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin."
     },
     {
       "id": "23142bf08ebe",
