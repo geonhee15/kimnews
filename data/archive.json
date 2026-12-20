@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-19T21:50:29.562157+00:00",
-  "count": 22593,
+  "updated_at": "2026-12-20T00:22:10.933139+00:00",
+  "count": 22597,
   "items": [
+    {
+      "id": "dff7b3010236",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "미 FAA, AI에 항공관제 맡기는 방안 추진...내부선 \"여객기 충돌 위험\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218650",
+      "published": "2026-12-19T22:52:22+00:00",
+      "summary": "미국 연방항공청(FAA)이 AI에 항공교통 관제 업무 일부를 맡기고 예외적인 상황에서만 인간이 개입하는 방안을 추진 중인 것으로 알려졌다. 그러나 이미 도입한 AI 시스템이 잘못된 항로를 추천하는 등 승객들의 안전을 위협하고 있으며, 자칫 항공기 간 충돌 사고로 이어질 수 있다는 내부 고발이 나왔다.뉴욕타임스(NYT)는 18일(현지시간) 전·현직 정부 관계자와 내부 회의 참석자 등의 말을 인용, 브라이언 베드퍼드 FAA 청장이 AI에 항공관제 업무 일부를 맡기는 방안을 적극 추진하고 있다고 전했다"
+    },
+    {
+      "id": "1f509fdd2962",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Don't Pay Claude API Rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "published": "2026-12-19T22:47:07+00:00",
+      "summary": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 241 # Comments: 109"
+    },
+    {
+      "id": "5659c04065f3",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "앤트로픽, 외부용 클로드만 AI 개발 능력 제한...머스크 등 업계 반발",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218649",
+      "published": "2026-12-19T22:28:20+00:00",
+      "summary": "앤트로픽이 외부 개발자들이 최신 '클로드'를 이용해 더 강력한 대형언어모델(LLM)을 개발하는 것을 제한하기로 했다. 하지만 자체 연구용 모델에는 같은 제한을 적용하지 않기로 해, 일론 머스크 CEO를 비롯한 AI 업계의 반발과 함께 기술 독점 논란이 불거졌다.샘 맥캔들리시 앤트로픽 공동창립자 겸 책임 있는 확장 담당 책임자는 18일(현지시간) 공식 블로그를 통해 차기 '클로드 오퍼스'부터 LLM 사전학습에 관한 연구를 차단한다고 밝혔다.또 앞으로 일반에 출시하는 클로드 모델의 LLM 연구개발 능"
+    },
     {
       "id": "6f6076fcce60",
       "source": "TechCrunch",
@@ -78,6 +111,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261220003908",
       "published": "2026-12-19T15:39:08+00:00",
       "summary": "[지디넷코리아]코오롱이 한미 정상의 골프 회동을 위해 도널드 트럼프 미국 대통령의 이름을 새긴 맞춤형 드라이버와 세계 최장 비거리 인증을 받은 골프공을 제작했다.코오롱은 18일(현지시간) 미국 플로리다주 마러라고에서 열린 한미 정상회담을 계기로 기념품 '더 골든 얼라이언스(THE GOLDEN ALLIANCE)'를 제작해 트럼프 대통령에게 전달했다고 밝혔다.기념품은 드라이버와 골프공, 골프 모자 등 3종으로 구성됐다. 코오롱은 1987년부터 국산 골프클럽을 생산하며 쌓아온 기술력을 인정받아 이번 기"
+    },
+    {
+      "id": "bd409acc9006",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "link": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "published": "2026-12-19T15:15:45+00:00",
+      "summary": "Article URL: https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662 Comments URL: https://news.ycombinator.com/item?id=50965782 Points: 233 # Comments: 223"
     },
     {
       "id": "c41f831258f8",
