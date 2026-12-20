@@ -1,7 +1,62 @@
 {
-  "updated_at": "2026-12-20T20:01:51.301231+00:00",
-  "count": 22660,
+  "updated_at": "2026-12-20T23:31:06.930427+00:00",
+  "count": 22669,
   "items": [
+    {
+      "id": "6cd979dda254",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "published": "2026-12-20T21:48:42+00:00",
+      "summary": "\"If it replaces human creativity, then there's a problem.\""
+    },
+    {
+      "id": "11c1e6f51957",
+      "source": "Lex Fridman",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "link": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+      "published": "2026-12-20T21:24:17+00:00",
+      "summary": ""
+    },
+    {
+      "id": "cccb4ee28be4",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published": "2026-12-20T21:05:06+00:00",
+      "summary": "The House could take up the bill on Monday."
+    },
+    {
+      "id": "7853dcdcae16",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "I got a live feed of everyone's Gemini chat titles",
+      "link": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "published": "2026-12-20T19:52:05+00:00",
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 263 # Comments: 76"
+    },
+    {
+      "id": "09c24fcc8097",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "3FS: High Performance Distributed Filesystem",
+      "link": "https://github.com/deepseek-ai/3fs",
+      "published": "2026-12-20T18:22:56+00:00",
+      "summary": "Article URL: https://github.com/deepseek-ai/3fs Comments URL: https://news.ycombinator.com/item?id=50979897 Points: 227 # Comments: 47"
+    },
     {
       "id": "e34dbfac8320",
       "source": "TechCrunch",
@@ -34,6 +89,17 @@
       "link": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
       "published": "2026-12-20T16:10:00+00:00",
       "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home."
+    },
+    {
+      "id": "c3fa6e32d76d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다",
+      "link": "https://zdnet.co.kr/view/?no=20261220225039",
+      "published": "2026-12-20T16:00:01+00:00",
+      "summary": "[지디넷코리아]사람의 얼굴에 나타나는 미세한 변화만으로도 건강 상태와 사망 위험을 파악할 수 있다는 연구 결과가 나왔다. 덴마크 연구진이 환자의 얼굴 사진 한 장을 분석해 단기간 내 사망 위험을 예측하는 인공지능(AI) 기술을 개발했다.최근 과학전문매체 사이언스데일리에 따르면 덴마크 코펜하겐대 연구진은 응급실 환자의 얼굴 사진을 활용해 기존 중증도 평가에서 놓칠 수 있는 고위험 환자를 선별하는 AI 모델을 개발했다.연구진은 숙련된 의사가 환자의 안색이나 표정 등을 보고 건강 상태를 직관적으로 판단"
     },
     {
       "id": "143e0a8ffb7c",
@@ -177,6 +243,17 @@
       "link": "https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/",
       "published": "2026-12-20T10:30:00+00:00",
       "summary": "OpenAI’s desktop agent played Candy Crush, replied to my TikTok DMs, and haggled over a pair of Doc Martens. It’s scary fast and got me $20 off."
+    },
+    {
+      "id": "7d4c344d5ee4",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "40C3 – Schedule Calendar",
+      "link": "https://fahrplan.events.ccc.de/congress/2026/fahrplan/",
+      "published": "2026-12-20T10:20:00+00:00",
+      "summary": "Article URL: https://fahrplan.events.ccc.de/congress/2026/fahrplan/ Comments URL: https://news.ycombinator.com/item?id=50975293 Points: 207 # Comments: 38"
     },
     {
       "id": "5e2f997ffdad",
@@ -1840,6 +1917,17 @@
       "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't"
     },
     {
+      "id": "3262b12306d1",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Mistral 5 Architecture Notes",
+      "link": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "published": "2026-12-18T14:51:24+00:00",
+      "summary": "Article URL: https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html Comments URL: https://news.ycombinator.com/item?id=50952276 Points: 288 # Comments: 38"
+    },
+    {
       "id": "546a71f54cbe",
       "source": "ZDNet Korea",
       "kind": "article",
@@ -2652,6 +2740,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261218102809",
       "published": "2026-12-18T01:28:51+00:00",
       "summary": "[지디넷코리아]인스웨이브가 국세청 PC 홈택스에 이어 모바일 앱에도 개발 솔루션을 공급하며 공공 모바일 전환 시장 공략을 확대한다.인스웨이브는 국세청 홈택스 앱에 사용자환경(UI·UX) 개발 플랫폼 '웹스퀘어 AI'와 모바일 플랫폼 'W-하이브리드'를 공급했다고 18일 밝혔다.국세청은 이번 개편을 통해 홈택스 앱 화면 1400여개를 모바일 환경에 맞춰 재설계했다. 카드형 인터페이스와 기기 크기에 따라 화면을 자동 조정하는 반응형 웹 기술을 적용해 스마트폰에서도 PC처럼 세금을 신고할 수 있도록 개"
+    },
+    {
+      "id": "84f90e0838d6",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "We Still Need to Memorise",
+      "link": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "published": "2026-12-18T00:31:00+00:00",
+      "summary": "Article URL: https://www.dcaulfield.com/memorisation-chatgpt Comments URL: https://news.ycombinator.com/item?id=50945257 Points: 289 # Comments: 109"
     },
     {
       "id": "f4a4c0335296",
