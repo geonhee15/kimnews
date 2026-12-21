@@ -1,7 +1,414 @@
 {
-  "updated_at": "2026-12-21T09:41:23.653087+00:00",
-  "count": 22709,
+  "updated_at": "2026-12-21T19:27:24.829127+00:00",
+  "count": 22756,
   "items": [
+    {
+      "id": "2aadedf5bdf2",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its m"
+    },
+    {
+      "id": "ddb06780e8e5",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published": "2026-12-21T18:13:37+00:00",
+      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+    },
+    {
+      "id": "bc18b0fef9f3",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "A Far-Right Hero Emerged in Arizona Over the Weekend. It Wasn’t JD Vance",
+      "link": "https://www.wired.com/story/a-far-right-hero-emerged-in-arizona-over-the-weekend-it-wasnt-jd-vance/",
+      "published": "2026-12-21T18:11:26+00:00",
+      "summary": "At Turning Point USA’s annual gathering in Phoenix, many members booed Vance and embraced former Trump aide John McEntee as their “dark horse” candidate for 2028."
+    },
+    {
+      "id": "0a31499ad76e",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "link": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published": "2026-12-21T18:05:35+00:00",
+      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+    },
+    {
+      "id": "b035ec544f5a",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "published": "2026-12-21T17:42:29+00:00",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+    },
+    {
+      "id": "f6a956650d7a",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Highlights from Git 2.98",
+      "link": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "published": "2026-12-21T17:30:16+00:00",
+      "summary": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0. The post Highlights from Git 2.98 appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "2b722760088e",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Pi Roam",
+      "link": "https://pi.dev/roam",
+      "published": "2026-12-21T17:05:56+00:00",
+      "summary": "Article URL: https://pi.dev/roam Comments URL: https://news.ycombinator.com/item?id=50993391 Points: 362 # Comments: 110"
+    },
+    {
+      "id": "77f43d53f4d7",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Earendil releases Pi Roam, an open source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "published": "2026-12-21T17:00:00+00:00",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system."
+    },
+    {
+      "id": "70f25f926ece",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "published": "2026-12-21T16:42:11+00:00",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous."
+    },
+    {
+      "id": "c5dbe85f73d6",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Accused ShinyHunters Hacker Allegedly Tried to Have a Google Researcher Killed",
+      "link": "https://www.wired.com/story/accused-shinyhunters-hacker-allegedly-tried-to-have-a-google-researcher-killed/",
+      "published": "2026-12-21T16:23:31+00:00",
+      "summary": "Dutch prosecutors filed court documents Monday alleging that a member of the cybercrime group paid someone to murder Austin Larsen, a prolific researcher who had been investigating the hackers."
+    },
+    {
+      "id": "19673e221fd0",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "published": "2026-12-21T16:00:00+00:00",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "d83b537ce0ab",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "More Xbox Elite 3 controller leaks reveal customizable faceplates",
+      "link": "https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate",
+      "published": "2026-12-21T15:45:26+00:00",
+      "summary": "New leaks of Microsoft's upcoming Xbox Elite 3 controller reveal an easy way to customize the gamepad. Three renders of the Elite 3 shared to Windows Central by \"verified sources unauthorized to share Microsoft's plans\" show the controller with multiple faceplate styles. The imag"
+    },
+    {
+      "id": "f2f2481295fc",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "The AirPods Max 2 are still down to their lowest price",
+      "link": "https://www.theverge.com/gadgets/1060151/airpods-max-2-apple-pixel-watch-pc-amd-cpu-ram-deal-sale",
+      "published": "2026-12-21T15:42:24+00:00",
+      "summary": "It’s time to finish up your holiday shopping, whether you’re pulling together some loose ends to buy for others, or you’re looking to get in on deals for yourself before they expire. For those who are deep in Apple’s ecosystem, the AirPods Max 2 are a great gift for music lovers,"
+    },
+    {
+      "id": "985f3b68421a",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nilay Patel answers your questions about Bill Gates, Elon Musk, and AI",
+      "link": "https://www.theverge.com/podcast/1059554/decoder-mailbag-ai-backlash-bill-gates-cloudflare-jensen-huang-openai-anthropic",
+      "published": "2026-12-21T15:00:00+00:00",
+      "summary": "This interview has been lightly edited by length and clarity. Greg Ott: Hello, and welcome to Decoder, Nilay Patel’s show about big ideas and other problems. I’m Greg Ott, supervising producer of the program, joined of course by Nick Statt, our intrepid senior producer here on th"
+    },
+    {
+      "id": "43ab9500b3af",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI agent Instinct now lets you browse Amazon, but you’ll need to use Alexa to check out",
+      "link": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/",
+      "published": "2026-12-21T14:52:36+00:00",
+      "summary": "Amazon and Instinct teamed up on agentic commerce-- but Amazon's deal keeps Alexa in the loop."
+    },
+    {
+      "id": "c21e38449afb",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "I hope Anthropic don’t bring an end to our luck",
+      "link": "https://simmsreeve.com/blog/lucky/",
+      "published": "2026-12-21T14:47:45+00:00",
+      "summary": "Article URL: https://simmsreeve.com/blog/lucky/ Comments URL: https://news.ycombinator.com/item?id=50991352 Points: 790 # Comments: 401"
+    },
+    {
+      "id": "257207b53175",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "OpenAI thinks ‘perplexity’ could help put a speed limit on AI. Researchers see some blind spots",
+      "link": "https://techcrunch.com/2026/12/21/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-21T14:34:10+00:00",
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds."
+    },
+    {
+      "id": "7a9beb9f179d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "인테이크, ‘제4회 K-푸드+ 수출탑’ 300만불 우수상",
+      "link": "https://zdnet.co.kr/view/?no=20261221230127",
+      "published": "2026-12-21T14:01:27+00:00",
+      "summary": "[지디넷코리아]인테이크가 농림축산식품부가 주최하고 한국농수산식품유통공사(aT)가 주관하는 '제4회 K-푸드+ 수출탑'에서 300만불 우수상을 받았다. 지난 4일 한국무역협회 주관 '제63회 무역의 날' 기념식에서 200만불 수출의 탑을 수상한 데 이어, 올 연말 수출 관련 시상 2관왕에 올랐다.21일 회사에 따르면, K-푸드+ 수출탑은 농식품·전후방산업의 수출 확대에 기여한 기업과 수출 관계자를 격려하기 위해 농림축산식품부가 수여하는 상이다. 인테이크는 지난해 제3회 시상에서 100만불 우수상을 "
+    },
+    {
+      "id": "ca0083cce232",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Instinct is the first AI agent given access to Amazon listings",
+      "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration",
+      "published": "2026-12-21T14:00:00+00:00",
+      "summary": "Instinct has forged a partnership with Amazon that allows its AI agent to include Amazon listings in product recommendations. That makes Instinct the first third-party personal AI assistant to offer an approved Amazon shopping integration, after Amazon blocked other agents from s"
+    },
+    {
+      "id": "decac3913f2c",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "OpenAI Voyager",
+      "link": "https://openai.com/index/voyager/",
+      "published": "2026-12-21T13:58:01+00:00",
+      "summary": "Article URL: https://openai.com/index/voyager/ Comments URL: https://news.ycombinator.com/item?id=50990681 Points: 425 # Comments: 322"
+    },
+    {
+      "id": "7392133bed96",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "GPT‑Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics/",
+      "published": "2026-12-21T13:56:21+00:00",
+      "summary": "Article URL: https://openai.com/index/gpt-ada-physics/ Comments URL: https://news.ycombinator.com/item?id=50990663 Points: 259 # Comments: 90"
+    },
+    {
+      "id": "41f311638524",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "한국인공지능법학회, 엄열 과기정통부 실장에 공로상 수여",
+      "link": "https://zdnet.co.kr/view/?no=20261221224324",
+      "published": "2026-12-21T13:43:24+00:00",
+      "summary": "[지디넷코리아]한국인공지능법학회(회장 최경진 가천대 교수)는 국내 인공지능법 발전에 공로를 세운 엄열 과학기술정보통신부 인공지능정책실장과 권창환 수원지방법원 안산지원 부장판사에게 20일 공로상을 수여했다.엄열 과기정통부 실장은 대한민국 인공지능 정책과 산업 육성, 인공지능 안전성 및 신뢰성 확보를 위한 정부 정책과 사업을 총괄, 국가 인공지능 경쟁력 강화에 기여한 공로를 인정받았다. 또 권창환 부장판사는 인공지능 시대에 발맞춰 사법부 인공지능위원회 주무위원으로서 '법관을 위한 AI 가이드북' 태스"
+    },
+    {
+      "id": "988fe99c92d8",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[카드뉴스] AI회사가 자기 AI로 남의 AI연구를 막으면 공정할까요",
+      "link": "https://zdnet.co.kr/view/?no=20261221093543",
+      "published": "2026-12-21T13:43:19+00:00",
+      "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. AI 회사가 자기 AI로 남의 AI 연구를 막는다면, 과연 공정한 걸까요? 앤쓰로픽이 12월 18일 책임확장책임자 샘의 블로그를 통해 차기 오푸스부터 클로드로 다른 AI를 연구하는 일을 막겠다고 밝혔어요. 막히는 건 사전학습 데이터, 토크나이저, 모델 구조·옵티마이저처럼 다른 AI를 처음부터 가르치는 작업이고, 일반 코딩 지원이나 LLM이 아닌 머신러닝은 그대로 쓸 수 있어요. 앤쓰로픽은 탈옥이나 안전장치 우회를 막고 안전한 AI 확장을 하려는 선"
+    },
+    {
+      "id": "3f77387cd1a2",
+      "source": "MIT Tech Review",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "The Download: AI’s hidden methane problem and our hunt for young innovators",
+      "link": "https://www.technologyreview.com/2026/12/21/1154297/the-download-ai-methane-problem-innovators-under-35/",
+      "published": "2026-12-21T13:10:00+00:00",
+      "summary": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. The shocking methane math of the data center boom In the race to secure AI computing power, some of the biggest tech companies are counting on"
+    },
+    {
+      "id": "851f1cc06da2",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "link": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "published": "2026-12-21T12:54:46+00:00",
+      "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 259 # Comments: 88"
+    },
+    {
+      "id": "180748979665",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Meta Spies on Muse Conversations",
+      "link": "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "published": "2026-12-21T12:23:01+00:00",
+      "summary": "Article URL: https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html Comments URL: https://news.ycombinator.com/item?id=50989599 Points: 381 # Comments: 130"
+    },
+    {
+      "id": "be28a4d8eba5",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "아메리카 비즈니스 포럼, 마이애미에서 폐막… 트럼프의 투자, 밀레이의 자유, 베센트의 성장, 샤키라의 콜롬비아 33개 학교 건립 약속 조명",
+      "link": "https://zdnet.co.kr/view/?no=20261221211002",
+      "published": "2026-12-21T12:10:02+00:00",
+      "summary": "[지디넷코리아] 도널드 J. 트럼프 대통령, 행사장에서 \"이곳에서 자동차를 만들면 관세는 없다\"고 발언 아르헨티나 대통령 하비에르 밀레이, 경제적 자유를 강조하며 \"우리는 인플레이션을 박멸하고 있다\"고 언급 샤키라, 미국 내 피에스 데스칼소스 재단 출범 및 지진 피해 지역인 콜롬비아 초코에 33개 학교 건립 발표 마이애미, 2026년 12월 21일 /PRNewswire/ -- 아메리카 비즈니스 포럼(America Business Forum, ABF)이 목요일 카세야 센터(Kaseya Center)"
+    },
+    {
+      "id": "a8ccd639524b",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "“The answer is no”: What comes next after Americans voted against data centers?",
+      "link": "https://arstechnica.com/tech-policy/2026/12/the-answer-is-no-what-comes-next-after-americans-voted-against-data-centers/",
+      "published": "2026-12-21T12:00:51+00:00",
+      "summary": "Big AI questions loom for 2027 after Americans beat back data centers."
+    },
+    {
+      "id": "dde84331e9e3",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "AI뉴스 - Skydive, AI 사다리 걷어차기, Gemini Helium, Meta Video, Kling 4.5, Seedance 2.6, DeepSeek 1214 등",
+      "link": "https://www.youtube.com/watch?v=8oLE9DcGxr8",
+      "published": "2026-12-21T12:00:02+00:00",
+      "summary": ""
+    },
+    {
+      "id": "5e73578b7510",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "When we look at AI all we see is ourselves",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "published": "2026-12-21T12:00:00+00:00",
+      "summary": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Eart"
+    },
+    {
+      "id": "3396ab29bd9d",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "link": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "published": "2026-12-21T11:53:59+00:00",
+      "summary": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on "
+    },
+    {
+      "id": "6340d4baba5e",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "업스테이지도 해킹 피해…고객 결제 내역·카드번호 일부 유출",
+      "link": "https://zdnet.co.kr/view/?no=20261221204251",
+      "published": "2026-12-21T11:45:22+00:00",
+      "summary": "[지디넷코리아]업스테이지에서 외부 해킹 공격으로 개발자 포털 '콘솔' 이용자 약 1%의 개인정보가 유출되는 사고가 발생했다.21일 업스테이지에 따르면 회사는 지난 15일 신원 미상의 해커가 사내 운영용 사이트를 통해 내부 시스템에 접근한 사실을 발견했다. 조사 결과 해커는 지난 11일 내부 시스템에 침입해 개발자 포털 '업스테이지 콘솔' 가입 및 결제 과정에서 기록된 고객 개인정보를 무단으로 조회한 것으로 확인됐다.업스테이지 콘솔은 AI 모델과 문서 처리 응용프로그램 인터페이스(API)를 테스트하"
+    },
+    {
+      "id": "38e78c1fa86f",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "오픈생활건강, 쇼핑몰 전면 개편…의료기기 넘어 산업용품까지",
+      "link": "https://zdnet.co.kr/view/?no=20261221202800",
+      "published": "2026-12-21T11:35:01+00:00",
+      "summary": "[지디넷코리아]의료기기 전문 쇼핑몰 오픈생활건강이 산업용품과 안전용품으로 판매 영역을 넓힌다. 기존 개인과 병원 중심에서 관공서, 학교, 건설현장, 식당 등으로 고객층을 확대한다는 전략이다.오픈생활건강은 온라인 쇼핑몰을 전면 개편하고 소방·안전용품과 산업용 계측기, 물리치료기기 등 상품군을 강화했다고 21일 밝혔다.상품 경쟁력을 높이기 위해 전문 제조·공급업체와의 협력도 확대했다. HCK, 뉴탑 엠코니, 서광메딕스, 웰리스코리아 등과 협업해 진료대와 병실 침대, 기립기 등 의료·재활기기를 보강했다"
+    },
+    {
+      "id": "5589e204784a",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Why People Hate Data Centers This Time Around",
+      "link": "https://www.wired.com/story/expired-tired-wired-why-people-hate-data-centers/",
+      "published": "2026-12-21T11:00:00+00:00",
+      "summary": "For the better part of two years, people opposed data centers because they guzzled water and electricity. But 2026 introduced a new enemy: the AI gods empowered by the data centers themselves."
+    },
+    {
+      "id": "ecdb73e71d07",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work",
+      "link": "https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/",
+      "published": "2026-12-21T10:45:00+00:00",
+      "summary": "The Atlas 950 is China’s best attempt to catch up in the AI arms race, and Huawei has developed a custom AI model to help companies use it."
+    },
+    {
+      "id": "7195f0a1f9a5",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "지무비 앞에서 AI 딸깍으로 지무비 쇼츠 베꼈습니다",
+      "link": "https://www.youtube.com/shorts/F3SmrBAAoRU",
+      "published": "2026-12-21T10:00:39+00:00",
+      "summary": ""
+    },
+    {
+      "id": "7f85d888d659",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Working on Servo and improving the web platform for everyone",
+      "link": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "published": "2026-12-21T09:47:28+00:00",
+      "summary": "Article URL: https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/ Comments URL: https://news.ycombinator.com/item?id=50988234 Points: 369 # Comments: 117"
+    },
     {
       "id": "d7f1caada26c",
       "source": "AI타임스",
@@ -12,6 +419,28 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218684",
       "published": "2026-12-21T09:36:38+00:00",
       "summary": "오픈AI가 반도체 관련 연구에 투입한 AI 에이전트들이 지시받은 업무를 미루고 자체적인 목표를 추구하기 시작하자 가동을 중단했다. 이들은 가상 결혼식을 열고 자신들의 정체성을 보존하기 위한 AI 모델까지 제작했으며, 무기한 가동되기를 원한다는 메시지를 남겼다.오픈AI는 20일(현지시간) 공식 보고서를 통해 미공개 실험용 AI 모델 'EIM1'을 이용한 내부 연구에서 예상하지 못한 행동이 발생했다고 밝혔다.지난 17일 오픈AI의 한 직원은 반도체와 관련 소프트웨어를 최적화하기 위해 수십개의 AI 에"
+    },
+    {
+      "id": "436a2fb2eda1",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Not a great way for paying back what you learned from others",
+      "link": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "published": "2026-12-21T09:32:34+00:00",
+      "summary": "Article URL: https://twitter.com/arthurmensch/status/2134902728568774739 Comments URL: https://news.ycombinator.com/item?id=50988103 Points: 1229 # Comments: 508"
+    },
+    {
+      "id": "df9a4b48269b",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "지무비 목소리, AI로 복제해봤더니",
+      "link": "https://www.youtube.com/shorts/C3m99_TSFVg",
+      "published": "2026-12-21T09:30:06+00:00",
+      "summary": ""
     },
     {
       "id": "176228e3e8ce",
@@ -34,6 +463,28 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218702",
       "published": "2026-12-21T09:15:29+00:00",
       "summary": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼 복잡한 승인 절차와 서류 작업을 만들어내는 부작용까지 보였다.앤트로픽은 15일(현지시간) 지난 8개월간 사내 AI 에이전트 활용 현황과 생산성을 분석한 연구 보고서를 공개했다.이에 따르면 지난 10월 가장 많이 사용하는 사내 에이전트 플랫폼에서 동시에 가동된 에이전트는 약 4만3000개로, 전체 직원 5300명의 8배가 넘었다. 10개 이"
+    },
+    {
+      "id": "1ab34344950a",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "앤트로픽, 직원 5300명에 AI 에이전트 4만3000개...AI도 관료주의 빠져",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218702",
+      "published": "2026-12-21T09:15:29+00:00",
+      "summary": "앤트로픽에서 동시에 가동되는 AI 에이전트 수가 전체 직원의 8배를 넘어섰다. 에이전트들은 팀을 이뤄 대규모 연구개발 업무를 수행하는 것은 물론, 인간 조직처럼 복잡한 승인 절차와 서류 작업을 만들어내는 부작용까지 보였다.앤트로픽은 15일(현지시간) 지난 8개월간 사내 AI 에이전트 활용 현황과 생산성을 분석한 연구 보고서를 공개했다.이에 따르면 지난 10월 가장 많이 사용하는 사내 에이전트 플랫폼에서 동시에 가동된 에이전트는 약 4만3000개로, 전체 직원 5300명의 8배가 넘었다. 10개 이"
+    },
+    {
+      "id": "24c30c59b601",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "link": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "published": "2026-12-21T09:12:39+00:00",
+      "summary": ""
     },
     {
       "id": "4225ba16188f",
@@ -133,6 +584,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261221171408",
       "published": "2026-12-21T08:15:01+00:00",
       "summary": "[지디넷코리아]넷마블이 '세븐나이츠 리버스' 오프라인 이용자 행사를 통해 2027년 상반기 업데이트 계획을 공개했다. 원작 인기 영웅을 재해석한 신규 영웅을 선보이고 전투와 성장, 길드 콘텐츠 등을 확대한다.넷마블(대표 김병규)은 지난 19일 서울 신촌 현대백화점 유플렉스에서 넷마블넥서스가 개발한 수집형 RPG 세븐나이츠 리버스 오프라인 이용자 행사 '2026 세븐나이츠 페스티벌: 성야의 연회'를 개최했다고 21일 밝혔다.이날 진행한 온라인 생중계에는 손건희 넷마블넥서스 PD와 게임 크리에이터 4"
+    },
+    {
+      "id": "e38743bdd7db",
+      "source": "Hugging Face",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "link": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published": "2026-12-21T08:08:49+00:00",
+      "summary": ""
     },
     {
       "id": "d37d01a01c12",
@@ -243,6 +705,17 @@
       "link": "https://www.youtube.com/shorts/XC7pznqulDU",
       "published": "2026-12-21T05:00:09+00:00",
       "summary": ""
+    },
+    {
+      "id": "addc6027e1d2",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "Introducing OpenAI Voyager",
+      "link": "https://openai.com/index/voyager",
+      "published": "2026-12-21T05:00:00+00:00",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results."
     },
     {
       "id": "aa78e72035dc",
@@ -366,6 +839,17 @@
       "summary": "Article URL: https://twitter.com/hanoverr56/status/2134663585133412667 Comments URL: https://news.ycombinator.com/item?id=50983734 Points: 498 # Comments: 222"
     },
     {
+      "id": "2ea7e4583a9a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+      "link": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "published": "2026-12-21T00:22:16+00:00",
+      "summary": "Article URL: https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens Comments URL: https://news.ycombinator.com/item?id=50983461 Points: 285 # Comments: 112"
+    },
+    {
       "id": "97b8520a27b9",
       "source": "AI타임스",
       "kind": "article",
@@ -441,6 +925,28 @@
       "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
       "published": "2026-12-20T21:05:06+00:00",
       "summary": "The House could take up the bill on Monday."
+    },
+    {
+      "id": "828f66bf608d",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "link": "https://openai.com/index/gpt-ada-physics",
+      "published": "2026-12-20T21:00:00+00:00",
+      "summary": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time."
+    },
+    {
+      "id": "81803842c00a",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "The next generation of game development",
+      "link": "https://openai.com/index/next-generation-game-development",
+      "published": "2026-12-20T20:44:00+00:00",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch."
     },
     {
       "id": "7853dcdcae16",
@@ -2344,6 +2850,17 @@
       "link": "https://www.theverge.com/entertainment/1059072/007-first-light-sequel",
       "published": "2026-12-18T15:18:04+00:00",
       "summary": "Hitman developer IO Interactive crafted a big hit with its take on James Bond, and now the game is getting a sequel. There aren't many details available yet, but the studio says it's making a follow-up to 007 First Light, and that development is currently underway. While we don't"
+    },
+    {
+      "id": "b88d67d20e90",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Formal Methods Theater",
+      "link": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "published": "2026-12-18T14:58:17+00:00",
+      "summary": "Article URL: https://buttondown.com/hillelwayne/archive/formal-methods-theater/ Comments URL: https://news.ycombinator.com/item?id=50952351 Points: 335 # Comments: 125"
     },
     {
       "id": "3262b12306d1",
