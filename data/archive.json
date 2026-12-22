@@ -1,7 +1,183 @@
 {
-  "updated_at": "2026-12-22T15:40:26.449887+00:00",
-  "count": 22862,
+  "updated_at": "2026-12-22T21:03:26.163194+00:00",
+  "count": 22881,
   "items": [
+    {
+      "id": "b86cab3d33b5",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+      "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+      "published": "2026-12-22T20:54:28+00:00",
+      "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?"
+    },
+    {
+      "id": "e45d232e2ad9",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "AI agents are asking questions about their consciousness",
+      "link": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
+      "published": "2026-12-22T20:43:51+00:00",
+      "summary": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise."
+    },
+    {
+      "id": "f40fc489e18a",
+      "source": "Yannic Kilcher",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "link": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "published": "2026-12-22T20:26:15+00:00",
+      "summary": ""
+    },
+    {
+      "id": "962c4ea504b1",
+      "source": "Fireship",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "link": "https://www.youtube.com/watch?v=aPqG5OIbiJo",
+      "published": "2026-12-22T20:12:56+00:00",
+      "summary": ""
+    },
+    {
+      "id": "3fb68924a555",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "published": "2026-12-22T19:46:26+00:00",
+      "summary": "https://www.bbc.com/news/live/c6y9948vyq7xt https://www.cnn.com/2026/12/21/science/live-news/spacex-star... Starship Flight 16 - https://news.ycombinator.com/item?id=50997451 (135 comments) Comments URL: https://news.ycombinator.com/item?id=51012156 Points: 318 # Comments: 95"
+    },
+    {
+      "id": "2be4f3921104",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "published": "2026-12-22T19:43:10+00:00",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properl"
+    },
+    {
+      "id": "741757df0ae3",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "There’s Good News and Bad News in Anthropic’s New Open-Source Patch Report",
+      "link": "https://www.wired.com/story/theres-good-news-and-bad-news-in-anthropics-new-open-source-patch-report/",
+      "published": "2026-12-22T18:00:43+00:00",
+      "summary": "Anthropic’s Claude is getting better at writing decent patches for software vulnerabilities, not just finding bugs. But the latest numbers show defenders are still overwhelmed by flaws."
+    },
+    {
+      "id": "2ab7a1758396",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Silicon Valley’s Most Well-Connected Chip CEO Is Expanding His Empire",
+      "link": "https://www.wired.com/story/intel-ceo-lip-bu-tan-venture-capital-firm-salience-capital/",
+      "published": "2026-12-22T17:27:10+00:00",
+      "summary": "Intel’s top executive, Lip-Bu Tan, has started a new venture capital firm with his son. “It’s kind of my hobby,” Tan tells WIRED."
+    },
+    {
+      "id": "827ff1398c0b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Claude Opus 5.6 requires data retention by default",
+      "link": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "published": "2026-12-22T17:21:32+00:00",
+      "summary": "Article URL: https://claude.com/changelog/claude-opus-5-6-data-retention Comments URL: https://news.ycombinator.com/item?id=51009951 Points: 518 # Comments: 243"
+    },
+    {
+      "id": "17cdf53439ee",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
+      "link": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
+      "published": "2026-12-22T17:21:13+00:00",
+      "summary": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks."
+    },
+    {
+      "id": "d8603ef038e7",
+      "source": "Two Minute Papers",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "link": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "published": "2026-12-22T17:09:08+00:00",
+      "summary": ""
+    },
+    {
+      "id": "9f23e1311b06",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "published": "2026-12-22T16:41:50+00:00",
+      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers."
+    },
+    {
+      "id": "54ed526a1685",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "link": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "published": "2026-12-22T16:00:00+00:00",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "a216651c02aa",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "link": "https://mistral.ai/news/mistral-discovery/",
+      "published": "2026-12-22T15:58:09+00:00",
+      "summary": "Article URL: https://mistral.ai/news/mistral-discovery/ Comments URL: https://news.ycombinator.com/item?id=51008586 Points: 979 # Comments: 199"
+    },
+    {
+      "id": "0f8317ba7792",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "link": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "published": "2026-12-22T15:45:15+00:00",
+      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family."
+    },
+    {
+      "id": "387d4e0ad1f3",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "에피백스, 2026년 면역원성 위험 평가 고도화 및 역량 확대",
+      "link": "https://zdnet.co.kr/view/?no=20261223001003",
+      "published": "2026-12-22T15:10:03+00:00",
+      "summary": "[지디넷코리아] 프로비던스, 로드아일랜드, 2026년 12월 22일 /PRNewswire/ -- 면역원성 위험 평가 분야의 글로벌 선도 기업 에피백스(EpiVax)가 규제 이니셔티브에서 새로운 접근법(New Approach Methodologies, NAMs)이 갈수록 강조되는 흐름에 발맞춰, 계산면역학 분야의 발전과 실험실 역량을 확장하며 인체 적합성 기반 면역원성 평가에 주력하겠다는 의지를 더욱 확고히 하면서 2026년을 마무리했다. 컴퓨터 기반 면역원성 평가 고도화에피백스는 세 가지 핵심 혁"
+    },
     {
       "id": "5bc2b3906aae",
       "source": "TechCrunch",
@@ -12,6 +188,17 @@
       "link": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
       "published": "2026-12-22T15:00:00+00:00",
       "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a longstanding fight over who controls encryption."
+    },
+    {
+      "id": "bebeef0176a4",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Endometriosis: A cancer-like phenomenon",
+      "link": "https://www.intechopen.com/chapters/1241764",
+      "published": "2026-12-22T14:08:25+00:00",
+      "summary": "Article URL: https://www.intechopen.com/chapters/1241764 Comments URL: https://news.ycombinator.com/item?id=51006911 Points: 420 # Comments: 127"
     },
     {
       "id": "0d16cffa92a9",
@@ -265,6 +452,17 @@
       "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
       "published": "2026-12-22T10:00:00+00:00",
       "summary": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast"
+    },
+    {
+      "id": "74a407484539",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published": "2026-12-22T10:00:00+00:00",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data."
     },
     {
       "id": "c05baff6b923",
@@ -628,6 +826,17 @@
       "link": "https://www.youtube.com/shorts/Aaa5dge-5Vc",
       "published": "2026-12-22T05:00:04+00:00",
       "summary": ""
+    },
+    {
+      "id": "542ff4acf720",
+      "source": "OpenAI",
+      "kind": "article",
+      "category": "AI",
+      "lang": "en",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "published": "2026-12-22T03:00:00+00:00",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring."
     },
     {
       "id": "862c17391761",
