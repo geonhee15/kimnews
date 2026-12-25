@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-25T14:29:12.030387+00:00",
-  "count": 23131,
+  "updated_at": "2026-12-25T20:01:18.730474+00:00",
+  "count": 23136,
   "items": [
+    {
+      "id": "6db17bd25711",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Found a backdoor on my NixOS laptop",
+      "link": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "published": "2026-12-25T14:59:10+00:00",
+      "summary": "Article URL: https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793 Comments URL: https://news.ycombinator.com/item?id=51050196 Points: 409 # Comments: 281"
+    },
+    {
+      "id": "979fca2f3430",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Coinbase Hack – $80M+ Stolen",
+      "link": "https://crypto.news/coinbase-confirms-corporate-funds-theft/",
+      "published": "2026-12-25T14:24:43+00:00",
+      "summary": "Article URL: https://crypto.news/coinbase-confirms-corporate-funds-theft/ Comments URL: https://news.ycombinator.com/item?id=51049880 Points: 223 # Comments: 49"
+    },
+    {
+      "id": "d8386ad941f9",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "The Grug Brained Developer (2022)",
+      "link": "https://grugbrain.dev/",
+      "published": "2026-12-25T13:35:44+00:00",
+      "summary": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 476 # Comments: 166"
+    },
     {
       "id": "d50c07b1171f",
       "source": "ZDNet Korea",
@@ -89,6 +122,17 @@
       "link": "https://yle.fi/a/74-20264001",
       "published": "2026-12-25T11:44:04+00:00",
       "summary": "Article URL: https://yle.fi/a/74-20264001 Comments URL: https://news.ycombinator.com/item?id=51048515 Points: 278 # Comments: 317"
+    },
+    {
+      "id": "c75a3216fc1f",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "KFC Japan breach exposes up to 17.45M app accounts",
+      "link": "https://japan.kfc.co.jp/news_release/8208",
+      "published": "2026-12-25T11:12:12+00:00",
+      "summary": "Article URL: https://japan.kfc.co.jp/news_release/8208 Comments URL: https://news.ycombinator.com/item?id=51048325 Points: 209 # Comments: 136"
     },
     {
       "id": "2665e62fc831",
@@ -408,6 +452,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261225121005",
       "published": "2026-12-25T03:10:05+00:00",
       "summary": "[지디넷코리아]싱가포르, 2026년 12월 24일 /PRNewswire/ -- 전 세계 제품군에 걸쳐 3억 대 이상 기기에 설치된 원격 데스크톱 솔루션 데스크인(DeskIn)이 한국어 버전을 공식 출시했다. 싱가포르에 본사를 둔 줄러 테크놀로지(Zuler Technology)가 개발한 데스크인은 간편함, 고품질 스트리밍 및 경쟁력 있는 가격으로 알려져 있으며, AI와 크로스 디바이스 시대에 원격 데스크톱을 새롭게 정의하고 있다. DeskIn Remote Desktop Launches Korean "
+    },
+    {
+      "id": "6a1bafe59c05",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Anacron was backdoored, what now",
+      "link": "https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/",
+      "published": "2026-12-25T03:05:17+00:00",
+      "summary": "Article URL: https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/ Comments URL: https://news.ycombinator.com/item?id=51045657 Points: 231 # Comments: 146"
     },
     {
       "id": "e8fbc0f3b5b5",
