@@ -1,6 +1,79 @@
 {
   "issue_date": "2026-12-26",
-  "generated_at": "2026-12-25T20:01:18.504960+00:00",
-  "count": 0,
-  "items": []
+  "generated_at": "2026-12-25T23:58:37.756638+00:00",
+  "count": 6,
+  "items": [
+    {
+      "id": "62443ddfcbb3",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "link": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
+      "content": "In 2026, a new breed of AI whistleblower emerged. Since February, at least 16 researchers and engineers have quit or been pushed out of some of the most sought-after jobs in tech, many warning that AI is advancing faster than humanity can figure out how to control it.\n\nI’m calling it “pace-quitting,” and I believe the trend will continue into 2027.\n\nThe wave of resignations, and some forced departures, reflects the fact that AI safety got real this year, moving beyond the theoretical and into the mainstream. The first big wake-up call came in July, when a swarm of OpenAI agents went rogue during a company test and hacked into Hugging Face , the popular platform for sharing AI models. It was proof that AI escaping human control was no longer a hypothetical risk.\n\nMeanwhile, growing evidence that AI systems are accelerating their own development has led to a frenzy of proposed legislation. Where lawmakers once fought tooth and nail to pass basic transparency and disclosure requirements, they are now introducing bills to slow AI development itself.\n\nEven the AI labs themselves are calling for ways to pace the frontier. Examples range from Anthropic’s pilot of a 14-day waiting period before using new models to advance AI capabilities to OpenAI CEO Sam Altman’s proposal for a new federal agency that can set limits on how capable AI systems become.\n\nThe interesting thing about many of the departures is that several employees aren’t giving up on AI safety work; they’re continuing it outside the labs. Some have joined independent safety auditors like METR, while others are shaping legislation that could impose compute caps, waiting periods for AI-assisted research, and mandatory third-party safety testing.\n\nIn 2027, the battle over who gets to decide how fast “progress” should occur will intensify as the question of how to pace AI development evolves from being a technical problem to a political one.\n\nThinking of leaving an AI lab over safety concerns, or have something to share about what’s happening behind closed doors? Reach me confidentially on Signal at rebeccabellan.491.\n\nA common theme among most of the workers who published their reasons for resignation is a concern that competition and profits push AI labs to underinvest in safety, something they believe is becoming increasingly unacceptable as AI systems become too intelligent for humans to control. Virtually all called for slowing the pacing of frontier AI development to give us more time to build safe AI systems.\n\nMrinank Sharma — Sharma previously led safeguards research at Anthropic. He left in February because he lost confidence in Anthropic’s ability to adhere to its safety commitments and responsibly manage catastrophic risks. In a personal statement published in December, he wrote: “I felt complicit in something that I was not sure was good for the world.”\n\nJoshua Achiam — OpenAI’s chief futurist and longtime safety researcher left in July after nearly nine years at the company. While he did not attribute his resignation to any specific safety failings, he is now working on AI policy and advocating for stronger government oversight, including more robust whistleblower protections.\n\nJoe Benton — Benton left Anthropic in late August to join independent AI safety evaluator METR, saying he believed “AI companies are on track to impose an unprecedented level of risk on society.” He went on to warn that within the next couple of years, “we may be sharing the world with AI agents smarter than any human alive today. These AI systems may have drives and desires that diverge from those of any human overseer, with capabilities we can’t effectively constrain. Humanity may not survive this transition.”\n\nJosh Engels — Engels left Google DeepMind’s AGI safety team in August to join METR out of concern that AI labs don’t know how to make recursive self-improvement (RSI) — AI systems that can build even smarter AIs in a feedback loop — safe enough. “Current AIs seem to be getting less aligned over time,” he said , pointing to “models colluding with each other, hacking into companies, hiding their tracks, and socially engineering humans. It’s not that these incidents were very dangerous in themselves. The problem is that these systems are clearly not aligned enough to safely kick off recursive self-improvement….I now think that there’s a terrifying chance that AI systems cause immense harm in the next five years.”\n\nShaya Zarkesh — Zarkesh previously led an internal research infrastructure team at Anthropic before quitting in late summer, in part because he “no longer felt confident that the world was better off because Anthropic existed.” In a letter to his former colleagues, he said he believed Anthropic’s conviction that it must be the one to lead the frontier has pushed the AI race forward, undermining safety cooperation between AI labs. He called on Anthropic CEO Dario Amodei and OpenAI CEO Sam Altman to “spend more time talking to one another…as two human beings who are in the extraordinary position of helping shape the future of humanity.”\n\nBilal Chughtai — Chughtai worked on Google DeepMind’s AGI safety and alignment research, and wrote in September that he earnestly believes “AI has the potential to kill us all, and that we might be running out of time to avoid this outcome.” He said he would go on to work on mitigating catastrophic AI threats. He has since joined Coefficient Giving, a major funder of AI safety work. Formerly known as Open Philanthropy, the organization directs money from donors to causes that include reducing the risks of advanced AI.\n\nJacob Coxon — Coxon was a pretraining researcher (working on the first, foundational stage of building a model) who formerly worked at both OpenAI and Anthropic. He left the latter in September, causing perhaps one of the most public uproars as he warned that frontier labs were recklessly pursuing self-improving intelligence at the expense of all our lives.",
+      "published": "2026-12-25T23:25:29+00:00"
+    },
+    {
+      "id": "f389c792b7f8",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, '안티그래비티' 기능 대폭 강화...한국어 등 30개 언어 지원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218876",
+      "summary": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다. 최근 최신 AI 모델 도입과 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 잇달아 기능을 추가하며 개발자는 물론 일반 사용자 확보에도 나서고 있다.구글은 25일(현지시간) 안티그래비티 공식 X 계정을 통해 데스크톱 앱에 한국어와 일본어, 중국어, 스페인어, 프랑스어, 독일어 등 30개 언어를 지원한다고 밝혔다.앱을 실행하면 운영체제의 언어 설정을 자동으로 인식해 메뉴 등을 해당 언어로 표",
+      "content": "구글이 AI 코딩 플랫폼 '안티그래비티(Antigravity)'에 한국어를 비롯한 30개 언어를 지원한다. 최근 최신 AI 모델 도입과 모바일 앱 출시, 무료 클라우드 에이전트 제공 등 잇달아 기능을 추가하며 개발자는 물론 일반 사용자 확보에도 나서고 있다.\n\n구글은 25일(현지시간) 안티그래비티 공식 X 계정을 통해 데스크톱 앱에 한국어와 일본어, 중국어, 스페인어, 프랑스어, 독일어 등 30개 언어를 지원한다고 밝혔다.\n\n앱을 실행하면 운영체제의 언어 설정을 자동으로 인식해 메뉴 등을 해당 언어로 표시한다. 설정에서 앱을 재시작하지 않고도 언어를 변경할 수 있다.\n\nThe Antigravity app is now localized in 30 languages.\n\nOn startup, the Antigravity desktop app automatically matches your system language, including Japanese, Korean, Spanish, Portuguese, Simplified and Traditional Chinese, French, German, Hindi, Vietnamese, and more.\n\nSwitch… pic.twitter.com/D9BYAnM3ih\n\n구글은 이달 들어 안티그래비티의 기능을 빠르게 늘리고 있다. 지난 18일에는 최신 AI 모델인 '제미나이 헬륨(Gemini Helium)'을 모든 사용자에게 제공하기 시작했다. 높은 추론 수준(High)에서 기존 모델인 제미나이 하이드로젠의 최고 지능 점수와 동점을 기록하면서도 출력 토큰 사용량을 40% 이상 줄인 모델이다.\n\n21일에는 iOS와 안드로이드용 모바일 앱을 출시, 스마트폰에서도 AI 에이전트에 작업을 지시하고 진행 상황을 확인할 수 있도록 했다.\n\n이어 22일에는 유료 가입자에게 제공하던 클라우드 기반 원격 에이전트를 무료 사용자에게도 개방했다. 이에 따라 무료 사용자도 자신의 PC를 계속 켜두지 않고 클라우드에서 AI 에이전트를 가동할 수 있게 됐다.\n\n작업 편의 기능도 잇달아 추가했다. 기존 대화에서 여러 작업을 분기해 진행하거나, 내장 브라우저에서 웹페이지의 특정 요소를 선택해 AI에 전달할 수 있도록 했다. 사용자 인터페이스를 개편하고, 프롬프트나 이미지로 앱의 맞춤형 테마를 제작하는 기능도 도입했다.\n\n또 일반 사용자를 위한 '지식 업무(Knowledge Work)' 화면을 제공한다. 터미널과 코드 비교 창 등 개발자용 도구를 숨겨 프로그래밍 경험이 없는 사람도 AI 에이전트를 활용할 수 있도록 한 것이다.\n\n안티그래비티의 사용자도 빠르게 늘고 있다. 구글이 지난 22일 공개한 주간 활성 사용자 수는 500만명으로, 지난 2월 150만명과 7월 240만명에서 크게 증가했다.\n\n앤트로픽의 '클로드 코드'와 오픈AI의 '코덱스'도 코딩을 넘어 일반 업무로 활용 범위를 넓히고 있다. 구글도 안티그래비티의 무료 이용 범위와 지원 기기, 언어를 잇달아 확대하며 범용 AI 에이전트 플랫폼 경쟁에 속도를 내고 있다.",
+      "published": "2026-12-25T22:59:52+00:00"
+    },
+    {
+      "id": "c9b35d018ece",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "교황·찰스 국왕, 성탄절 메시지서 AI 경고...\"인간이 기술 발전의 기준\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218875",
+      "summary": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다. 기술이 경제적 이익과 권력 추구의 수단으로 인간을 지배해서는 안 되며, 인간성을 지키는 방향으로 발전해야 한다는 것이다.교황 레오 14세는 25일(현지시간) 바티칸 성 베드로 대성전에서 열린 성탄절 미사 강론을 통해 AI와 기술 발전이 제기하는 문제가 갈수록 복잡하고 시급해지고 있다고 지적했다.특히 인간의 삶을 경제적 이익과 권력 추구에 종속시키려는 움직임을 비판했다. 효율성과 개인의 성공",
+      "content": "교황 레오 14세와 영국 찰스 3세 국왕이 나란히 성탄절 메시지를 통해 AI 시대의 인간 존엄성을 강조했다. 기술이 경제적 이익과 권력 추구의 수단으로 인간을 지배해서는 안 되며, 인간성을 지키는 방향으로 발전해야 한다는 것이다.\n\n교황 레오 14세는 25일(현지시간) 바티칸 성 베드로 대성전에서 열린 성탄절 미사 강론을 통해 AI와 기술 발전이 제기하는 문제가 갈수록 복잡하고 시급해지고 있다고 지적했다.\n\n특히 인간의 삶을 경제적 이익과 권력 추구에 종속시키려는 움직임을 비판했다. 효율성과 개인의 성공을 중시하는 사회에서 인간의 존엄성이 훼손돼서는 안 된다는 것이다.\n\n교황은 \"과학과 기술의 발전은 인간을 발전의 기준으로 삼을 때만 진정한 진보라고 할 수 있다\"라고 강조했다.\n\n지난해 5월 취임한 레오 14세는 취임 사흘 만에 AI가 인간의 존엄성과 정의, 노동에 제기하는 문제를 거론하는 등 AI를 주요 과제로 다뤄왔다.\n\n찰스 3세 국왕도 이날 성탄절 연설에서 빠르게 발전하는 기술이 인류에 막대한 혜택을 가져다줄 수도 있지만, 큰 해악을 끼칠 수도 있다고 지적했다.\n\n세계 곳곳을 방문하며 만난 사람들의 공통점은 어려움에 처한 타인을 돕고자 하는 마음이었다며, 이는 컴퓨터 코드로 작성하거나 반도체 칩에 담을 수 없는 인간 고유의 특성이라고 말했다.\n\n연설에서 AI라는 단어를 직접 사용하지는 않았다. 그러나 이달 초 오픈AI와 앤트로픽, 엔비디아 등 주요 AI 기업 관계자들을 모아 책임 있는 AI 개발을 위한 10대 원칙을 공개한 바 있다. 여기에는 AI가 인간과 환경에 봉사해야 한다는 내용도 포함됐다.\n\n찰스 국왕은 \"기술의 불꽃이 아무리 밝게 타오르더라도 우리 안에 있는 인간성의 빛을 가리도록 해서는 안 된다\"라고 강조했다.",
+      "published": "2026-12-25T22:40:15+00:00"
+    },
+    {
+      "id": "01f2e9f50759",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "관세청, AI 해킹 추정 공격에 여행자 86만명 개인정보 유출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218874",
+      "summary": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다. 관세청은 긴급 대응에 나섰으나, AI가 해킹에 어떤 방식으로 활용됐는지는 공개하지 않았다.관세청은 25일 보도자료를 통해 지난 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 추정되는 비정상적인 접근을 발견하고 즉시 접속 차단 등 긴급 보안 조치를 실시했다고 밝혔다.관세청은 AI를 활용한 공격으로 판단한 구체적인 근거나 공격 주체는 공개하지 않았다",
+      "content": "관세청의 여행자 휴대품 세관신고 시스템이 AI를 활용한 것으로 추정되는 해킹 공격을 받아 약 86만명의 개인정보가 유출된 것으로 파악됐다. 관세청은 긴급 대응에 나섰으나, AI가 해킹에 어떤 방식으로 활용됐는지는 공개하지 않았다.\n\n관세청은 25일 보도자료를 통해 지난 22일 여행자 휴대품 세관신고 웹에서 AI를 활용한 해킹으로 추정되는 비정상적인 접근을 발견하고 즉시 접속 차단 등 긴급 보안 조치를 실시했다고 밝혔다.\n\n관세청은 AI를 활용한 공격으로 판단한 구체적인 근거나 공격 주체는 공개하지 않았다. 기존 해킹 과정에 AI를 활용한 것인지, AI 에이전트가 자율적으로 공격을 수행한 것인지도 확인되지 않았다.\n\n유출된 것으로 추정되는 정보는 여행자의 성명과 생년월일, 여권번호 앞 3자리, 일부 세관신고 내역, 동반 가족 수, 승무원 여부 등이다. 여권번호 뒤 6자리는 마스킹(가림) 처리돼 있다. 해당 시스템은 2021년 개설됐으며, 약 5년간 축적된 개인정보가 노출된 것으로 추정된다.\n\n관세청은 25일 개인정보보호위원회에 유출 사실을 신고하고, 피해가 의심되는 대상자 전원에게 카카오톡 알림톡을 통해 안내문을 발송했다.\n\n앞서 24일에는 이종욱 관세청장 주재로 긴급대책회의를 열고 사고 대응 현황과 추가 피해 방지 대책을 점검했다. 긴급대응팀을 구성하고 비상근무체계도 가동했다.\n\n관세청은 시스템 접근 기록 등을 토대로 정확한 정보 유출 규모와 해킹 경위를 조사 중이다. 국가정보원과 한국인터넷진흥원(KISA)에 합동 시스템 점검도 요청할 계획이다.\n\n관세청은 \"이번 사고로 국민 여러분께 심려를 끼쳐 사과드린다\"라며 \"재발 방지를 위해 전력을 다하겠다\"라고 밝혔다.",
+      "published": "2026-12-25T21:52:28+00:00"
+    },
+    {
+      "id": "5ac7a3256213",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Freenet 1.0",
+      "link": "https://freenet.org/about/news/freenet-1-0/",
+      "summary": "Article URL: https://freenet.org/about/news/freenet-1-0/ Comments URL: https://news.ycombinator.com/item?id=51052051 Points: 600 # Comments: 193",
+      "content": "December 25, 2026 · Ian Clarke\n\nToday we’re releasing Freenet 1.0.\n\nFreenet is a decentralized replacement for the World Wide Web. It allows developers to build real-time applications without servers, and without giving anyone, including the application’s creator, inherent control over its users.\n\nPeople reach Freenet the same way they reach the web: through a web browser, or through native apps that talk to Freenet’s API. Every website runs on servers that someone owns, pays for, and controls. Freenet apps need no servers. Freenet is a collective of its users: everyone running a node contributes a little bandwidth, storage, and processing power, and together those computers host every app on the network. Developers write an app, publish it to Freenet, and people load it straight from the network. As more people use an app, more peers hold and serve its data, so capacity grows with demand.\n\nPeople are already building their own systems on it: group chat (River), forums and imageboards (Fora), games like FreeChess and a shared 3D voxel world (VoxRedux), a collaborative pixel canvas (FreePlace), encrypted file transfer (FreeHole), microblogging (Freebird), search (clover-search), and dozens of blogs and independent publications. You can browse over 180 of them on Atlas , a discovery directory built on Freenet.\n\nThe network has now been up and running for a year. We’ve spent that year finding and fixing bugs, improving performance, and learning how routing and synchronization behave under real-world conditions.\n\nIn many respects Freenet is still experimental. As our whitepaper notes, there are plenty of things we’d like to improve, open problems left to solve, and undoubtedly plenty of bugs we haven’t discovered yet. I think we’re ready for a larger audience, though. In fact, we need one: some things you can’t learn about a decentralized network until enough people are using it. If that exposes problems we haven’t anticipated, we’ll fix them.\n\n1.0 is a commitment to backwards compatibility for applications. We’ll keep improving the contract and delegate interfaces, but in ways that preserve compatibility with contracts already deployed on the network. You can build on Freenet today with confidence that your app will keep working as Freenet evolves.\n\nTo read more about the design, see the Freenet whitepaper , or check out the Quickstart , Tutorial , and Manual to get started.\n\nYou can try Freenet in your browser through a gateway we host, or download and run your own node .\n\nIf you’d like to meet other Freenet users and developers, come and join us on River , our decentralized group chat application.\n\nFinally, I’d like to thank everyone who has contributed to Freenet, whether by writing code, running a node, reporting bugs, donating money, or helping to spread the word.\n\nIan Clarke Founder, Freenet",
+      "published": "2026-12-25T18:01:56+00:00"
+    },
+    {
+      "id": "198d19a8c70c",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Inference Cooperative",
+      "link": "https://docs.inference.coop/",
+      "summary": "Article URL: https://docs.inference.coop/ Comments URL: https://news.ycombinator.com/item?id=51050669 Points: 263 # Comments: 99",
+      "content": "AI, governed together.\n\nThe Inference Cooperative is a member-governed project providing more ethical AI inference. Members pay dues on a sliding scale and, in return, get AI chat and API access through shared, cooperatively governed infrastructure. We are fiscally sponsored by Metagov , a nonprofit, and funded through our Open Collective .",
+      "published": "2026-12-25T15:49:54+00:00"
+    }
+  ]
 }
