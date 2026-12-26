@@ -1,7 +1,40 @@
 {
-  "updated_at": "2026-12-26T16:56:45.213600+00:00",
-  "count": 23187,
+  "updated_at": "2026-12-26T20:38:41.928871+00:00",
+  "count": 23191,
   "items": [
+    {
+      "id": "afebcea25eae",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "published": "2026-12-26T18:25:12+00:00",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study."
+    },
+    {
+      "id": "222a11cc0a46",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "published": "2026-12-26T16:19:19+00:00",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 490 # Comments: 193"
+    },
+    {
+      "id": "712a5dcd7656",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Simpler, Faster, Alternative to Nix",
+      "link": "https://namios.dev/#",
+      "published": "2026-12-26T13:08:10+00:00",
+      "summary": "Article URL: https://namios.dev/# Comments URL: https://news.ycombinator.com/item?id=51060641 Points: 267 # Comments: 136"
+    },
     {
       "id": "0615f8626722",
       "source": "Hacker News",
@@ -196,6 +229,17 @@
       "category": "AI",
       "lang": "en",
       "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
+      "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
+      "published": "2026-12-26T09:19:22+00:00",
+      "summary": ""
+    },
+    {
+      "id": "df50ebeb21b8",
+      "source": "Two Minute Papers",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "This is what AI should be doing",
       "link": "https://www.youtube.com/shorts/i7cGwjQCk64",
       "published": "2026-12-26T09:19:22+00:00",
       "summary": ""
