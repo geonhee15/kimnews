@@ -1,7 +1,18 @@
 {
-  "updated_at": "2026-12-27T18:01:55.721946+00:00",
-  "count": 23245,
+  "updated_at": "2026-12-27T22:13:15.893342+00:00",
+  "count": 23252,
   "items": [
+    {
+      "id": "c8bfdc736ac5",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "link": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "published": "2026-12-27T19:32:22+00:00",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety."
+    },
     {
       "id": "77d0b6b8f478",
       "source": "TechCrunch",
@@ -23,6 +34,50 @@
       "link": "https://www.youtube.com/watch?v=lLYHbagSFko",
       "published": "2026-12-27T16:58:34+00:00",
       "summary": ""
+    },
+    {
+      "id": "d2559d101645",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "link": "http://chunkofcoal.com/posts/gpu-json/",
+      "published": "2026-12-27T16:51:00+00:00",
+      "summary": "Article URL: http://chunkofcoal.com/posts/gpu-json/ Comments URL: https://news.ycombinator.com/item?id=51075712 Points: 356 # Comments: 66"
+    },
+    {
+      "id": "3c5627e16afe",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Pulling Up the Ladder, Locking Down the Future",
+      "link": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "published": "2026-12-27T15:02:38+00:00",
+      "summary": "Article URL: https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/ Comments URL: https://news.ycombinator.com/item?id=51074546 Points: 593 # Comments: 255"
+    },
+    {
+      "id": "ba519a43a29f",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
+      "link": "https://tinyapps.org/",
+      "published": "2026-12-27T13:45:12+00:00",
+      "summary": "Article URL: https://tinyapps.org/ Comments URL: https://news.ycombinator.com/item?id=51073734 Points: 272 # Comments: 52"
+    },
+    {
+      "id": "02f87413c645",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "link": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "published": "2026-12-27T13:29:24+00:00",
+      "summary": "Article URL: https://epoch.ai/data-insights/nvidia-euv-capacity-share Comments URL: https://news.ycombinator.com/item?id=51073598 Points: 305 # Comments: 219"
     },
     {
       "id": "b35fb44d1450",
@@ -78,6 +133,17 @@
       "link": "https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/",
       "published": "2026-12-27T11:00:00+00:00",
       "summary": "Made in China? Not anymore. Using AI chatbots and 3D printers, a new movement spent this year making toys, props, and housewares right at home."
+    },
+    {
+      "id": "58e75a577eda",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "He was one of the world’s most wanted men, so he bought a west African country",
+      "link": "https://pulitzercenter.org/stories/he-was-one-worlds-most-wanted-men-so-he-bought-west-african-country",
+      "published": "2026-12-27T10:48:46+00:00",
+      "summary": "https://www.economist.com/interactive/1843/2026/09/18/cocain... Comments URL: https://news.ycombinator.com/item?id=51072509 Points: 257 # Comments: 127"
     },
     {
       "id": "8f630bd13d24",
@@ -309,6 +375,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261227111518",
       "published": "2026-12-27T03:55:53+00:00",
       "summary": "[지디넷코리아]일본 정부가 해킹 피해 신고를 기다리지 않고 피해가 우려되는 조직에 먼저 연락하는 사이버보안 긴급대책을 가동한다. 인공지능(AI)을 활용한 모의 해킹으로 약점을 앞서 찾고 지원이 시급한 피해 조직에는 민관 구조대를 보내는 체계도 만든다. 필요 없는 개인정보를 지우게 해 시스템이 뚫리더라도 피해를 줄인다는 구상도 내놨다. 당장 투입하는 예비비는 약 100억엔(약 827억원)이다.다카이치 사나에 일본 총리는 지난달 6일 사이버보안 관계 각료회의를 열고 '사이버보안 긴급대책 패키지'를 마"
+    },
+    {
+      "id": "027cae769e59",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Meta-review identifies what works and what doesn't, to reduce crime and violence",
+      "link": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "published": "2026-12-27T03:47:52+00:00",
+      "summary": "Article URL: https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and Comments URL: https://news.ycombinator.com/item?id=51070087 Points: 209 # Comments: 397"
     },
     {
       "id": "1400ee3ec31c",
