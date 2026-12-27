@@ -1,7 +1,29 @@
 {
-  "updated_at": "2026-12-27T12:06:18.490977+00:00",
-  "count": 23236,
+  "updated_at": "2026-12-27T18:01:55.721946+00:00",
+  "count": 23245,
   "items": [
+    {
+      "id": "77d0b6b8f478",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "published": "2026-12-27T17:00:00+00:00",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region."
+    },
+    {
+      "id": "1f3768e77c2a",
+      "source": "Yannic Kilcher",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "Traditional X-Mas Stream",
+      "link": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "published": "2026-12-27T16:58:34+00:00",
+      "summary": ""
+    },
     {
       "id": "b35fb44d1450",
       "source": "Wired",
@@ -23,6 +45,28 @@
       "link": "https://www.youtube.com/watch?v=jkTDRrznhd8",
       "published": "2026-12-27T11:34:09+00:00",
       "summary": ""
+    },
+    {
+      "id": "1abd64e49afd",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[신간] '평범한 사원에서 CEO까지'...IT 40년 경륜 담아",
+      "link": "https://zdnet.co.kr/view/?no=20261227202820",
+      "published": "2026-12-27T11:28:20+00:00",
+      "summary": "[지디넷코리아]2100만명. 기업이나 기관에 고용돼 급여를 받는 우리나라 근로자 숫자다. 이중 사원에서 시작해 CEO가 되는 사람은 몇 명이나 될까. 신간 '평범한 사원에서 CEO까지'를 저술한 한정섭 전 KCC정보통신 대표는 40년 직장생활 중 신입으로 출발, 13년간 대표이사를 지냈다. 그는 본래 극심한 내성형이다. 형이 신부고, 누나가 수녀인 독실한 천주교 집안의 영향을 받았다.직장생활 첫 출발도 불운했다. 4주간의 신입사원 집체교육중 교통사고를 당했다. 이에, 2주간 입원치료를 받느라 교육"
+    },
+    {
+      "id": "4372630b22c2",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "link": "https://eprint.iacr.org/2026/3595",
+      "published": "2026-12-27T11:10:56+00:00",
+      "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 383 # Comments: 124"
     },
     {
       "id": "5a3e0a4a966a",
@@ -80,6 +124,17 @@
       "summary": "일본의 대표적인 산업용 로봇 제조업체 가와사키중공업의 CEO가 미국과 중국의 휴머노이드 로봇 개발 경쟁에 회의적인 시각을 드러냈다. 10년 넘게 자체 휴머노이드를 개발해 온 기업이지만, 공장의 반복 작업에는 인간형 로봇이 아닌 작업별 특화 로봇이 적합하다는 입장이다.하시모토 야스히코 가와사키중공업 CEO는 27일 파이낸셜 타임스(FT)와의 인터뷰에서 공장 대량 생산라인에 휴머노이드를 투입하려는 미국과 중국 기업들의 경쟁이 \"거의 무의미하다\"라고 말했다.범용 로봇이 대량 생산라인에서 기존의 특화 로"
     },
     {
+      "id": "7bd7f0466208",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Asahi Linux Progress Linux 7.4",
+      "link": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "published": "2026-12-27T10:13:54+00:00",
+      "summary": "Article URL: https://asahilinux.org/2026/12/progress-report-7-4/ Comments URL: https://news.ycombinator.com/item?id=51072336 Points: 312 # Comments: 131"
+    },
+    {
       "id": "814559fcf36a",
       "source": "AI타임스",
       "kind": "article",
@@ -100,6 +155,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261227184147",
       "published": "2026-12-27T09:41:47+00:00",
       "summary": "[지디넷코리아]휴대전화에 저장된 지인의 전화번호를 되묻던 AI가 이제는 이름만 듣고 대신 전화를 건다. 대중교통 이용 경로를 제대로 안내하지 못하던 AI에는 지도 서비스를 연동했다. 정부의 ‘모두의 AI(모두아이)’가 국민들이 직접 써보고 제기한 불편을 하나씩 해소하고 있다.과학기술정보통신부는 27일 모두아이 출시 이후 이용자 의견을 반영한 서비스 개선 내용과 신규 기능, 국민체험단의 활용 사례를 공개했다.지난 15일 서비스를 선보인 SK텔레콤과 카카오, KT 등 3개 컨소시엄은 출시 일주일 안에"
+    },
+    {
+      "id": "b39e9dd99d1a",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "published": "2026-12-27T09:16:39+00:00",
+      "summary": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 369 # Comments: 213"
     },
     {
       "id": "81ca87c12e2e",
@@ -188,6 +254,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218902",
       "published": "2026-12-27T07:05:00+00:00",
       "summary": "SK하이닉스가 7세대 고대역폭메모리(HBM)인 'HBM4E' 8단 제품의 개발을 완료하고 조기 양산에 돌입했다. 내년 삼성전자가 HBM 출하량에서 SK하이닉스를 추월할 것이라는 전망까지 나오는 가운데, 글로벌 빅테크의 수요 변화에 대응해 시장 주도권을 지키겠다는 전략이다.SK하이닉스는 27일 공식 발표를 통해 32기가비트(Gb) D램 칩 8개를 쌓아 올린 32기가바이트(GB) 용량의 HBM4E 제품 양산을 시작했다고 밝혔다. HBM4E 8단 제품 양산은 업계 최초다.당초 SK하이닉스는 지난 7월 "
+    },
+    {
+      "id": "076a6c5b4716",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Dav1d 1.6.0 Concorde",
+      "link": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "published": "2026-12-27T06:48:48+00:00",
+      "summary": "Article URL: https://jbkempf.com/blog/2026/dav1d-1.6.0/ Comments URL: https://news.ycombinator.com/item?id=51071146 Points: 228 # Comments: 44"
     },
     {
       "id": "d30b77f6e0f0",
@@ -452,6 +529,17 @@
       "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
       "published": "2026-12-26T21:30:32+00:00",
       "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange."
+    },
+    {
+      "id": "687aea41ce5c",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "UK Pirate Radio – Archive of British pirate radio stations",
+      "link": "https://ukpirateradio.co.uk/",
+      "published": "2026-12-26T20:44:20+00:00",
+      "summary": "Article URL: https://ukpirateradio.co.uk/ Comments URL: https://news.ycombinator.com/item?id=51066416 Points: 227 # Comments: 80"
     },
     {
       "id": "3b4cb9500ec3",
@@ -2069,6 +2157,17 @@
       "link": "https://www.wired.com/review/klh-audio-model-four/",
       "published": "2026-12-24T10:45:00+00:00",
       "summary": "These floorstanding, organic-sounding speakers offer the design of pricier models without compromising sound quality."
+    },
+    {
+      "id": "6d61aefad475",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "I spent 4 days trying to fake a human mouse",
+      "link": "https://sylvestre.dev/blog/human-mouse-movement",
+      "published": "2026-12-24T10:27:21+00:00",
+      "summary": "Article URL: https://sylvestre.dev/blog/human-mouse-movement Comments URL: https://news.ycombinator.com/item?id=51035710 Points: 221 # Comments: 67"
     },
     {
       "id": "e83f7bf8272e",
