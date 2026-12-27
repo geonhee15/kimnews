@@ -1,8 +1,116 @@
 {
   "issue_date": "2026-12-27",
-  "generated_at": "2026-12-26T20:38:41.788396+00:00",
-  "count": 2,
+  "generated_at": "2026-12-27T00:04:30.315420+00:00",
+  "count": 11,
   "items": [
+    {
+      "id": "be7be4f4ff64",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "머스크 \"차세대 그록 학습 20일로 단축...그록 4.8 곧 공개\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218893",
+      "summary": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매개변수 규모의 루프 모델을 학습하는 데 20일밖에 걸리지 않는다\"라고 밝혔다.이어 \"자체 개발한 C/C++ ",
+      "content": "일론 머스크 CEO가 3조6000억개 매개변수 규모의 차세대 AI 모델을 학습하는 데 20일이면 충분하다고 밝혔다. 당초 내년 1월 '그록 4.9'로 출시할 예정이었던 모델도 '그록 4.8'로 앞당겨 크리스마스 직후 베타 버전을 선보이기로 했다.\n\n머스크 CEO는 26일(한국시간) X를 통해 \"스페이스X는 이제 엔비디아 GB300 GPU 22만개를 활용해 약 130조개 토큰으로 3조6000억 매개변수 규모의 루프 모델을 학습하는 데 20일밖에 걸리지 않는다\"라고 밝혔다.\n\n이어 \"자체 개발한 C/C++ 기반 소프트웨어 스택의 효율성이 결실을 보고 있다\"라며 \"약 4만5000개의 GPU 이상으로 확장할 수 없었던 기존 JAX 기반 스택을 사용했다면 6개월 이상 걸렸을 것\"이라고 말했다.\n\n그의 주장대로라면 자체 소프트웨어 개발을 통해 학습에 동원할 수 있는 GPU 규모를 5배 가까이 늘리고, 대형 AI 모델의 학습 기간은 기존 방식의 9분의 1 수준으로 줄일 수 있게 된 셈이다.\n\n실제로 MS는 지난 10월 엔비디아 GB200 GPU 1만6000개를 활용해 2조8000억 매개변수 규모의 'MAI 베이스 2'를 38일 만에 사전학습했다고 밝혔다. 또 AI 연구기관 에포크 AI에 따르면 지난해 출시된 '그록 3'의 학습 기간은 90일이었다.\n\n모델 구조와 투입한 연산 자원이 달라 직접 비교하기는 어렵지만, 20일은 초대형 AI 모델의 학습 기간으로는 상당히 짧은 수준이다.\n\n앞서 머스크 CEO는 지난 17일 그록 4.8과 4.9의 출시 계획을 공개했다. 1조7000억 매개변수 규모의 그록 4.8을 먼저 출시하고, 3~4주 뒤 '루프 트랜스포머(Looped Transformer)'를 적용한 1조8000억 매개변수 규모의 그록 4.9를 선보인다는 내용이었다.\n\n그러나 불과 일주일 만에 계획을 변경했다.\n\n25일에는 X를 통해 \"1조8000억 매개변수 규모의 루프 모델이 기존 1조7000억 매개변수 모델의 성능을 크게 앞서 그록 4.8에 적용하기로 했다\"라고 밝혔다.\n\n이어 \"현재 강화학습(RL)을 통해 성능을 높이고 있으며, 크리스마스 직후 최소한 베타 버전을 출시할 예정\"이라고 말했다.\n\nTo be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off.\n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had…\n\n앞서 지난 9월에는 그록 4.8에 2조5000억 매개변수 규모의 모델을 적용할 계획이었으나, 이후 자체 성능 평가 결과에 따라 모델 선정을 두 차례 변경했다.\n\n루프 트랜스포머는 동일한 신경망 레이어를 반복 실행해 매개변수를 늘리지 않고도 내부 연산 능력을 높이는 기술이다. 이미 학습에 착수한 3조6000억 매개변수 규모의 후속 모델에도 같은 구조를 적용했으며, 중복을 제외한 학습 데이터도 크게 늘렸다.\n\n학습 기간을 실제로 20일 수준으로 단축한다면 스페이스X는 대형 AI 모델의 개발 주기를 앞당겨 오픈AI와 앤트로픽 등 선두 업체를 추격하는 데 유리해진다.\n\n그러나 아직 두 모델의 구체적인 성능 평가 결과나 기술 보고서는 공개되지 않았다. 실제로 연산에 활용하는 활성 매개변수 규모와 3조6000억 매개변수 모델의 출시 일정도 밝히지 않았다.",
+      "published": "2026-12-27T00:02:00+00:00"
+    },
+    {
+      "id": "909bd7f5ba93",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"아이폰 에어2 OLED, 삼성D·LGD 함께 납품\"",
+      "link": "https://zdnet.co.kr/view/?no=20261226224541",
+      "summary": "[지디넷코리아]애플이 새해 상반기 출시할 아이폰 에어2용 유기발광다이오드(OLED)를 삼성디스플레이와 LG디스플레이가 함께 납품할 것이라고 시장조사업체 유비리서치가 지난 24일 전망했다. 아이폰 에어는 2025년 처음 출시한 '슬림' 아이폰이다. 유비리서치는 \"당초 아이폰 에어2용 OLED는 삼성디스플레이가 독점 공급할 예정인 것으로 알려졌다\"면서도 \"LG디스플레이가 내년 1월 아이폰 에어2용 OLED 양산을 시작할 예정\"이라고 밝혔다. 유비리서치는 \"아이폰 에어는 첫 제품이 출시된 2025년 출",
+      "content": "유비리서치, \"당초 예상과 달리 LGD도 1월부터 양산\"\n\n반도체ㆍ디스플레이 입력 :2026/12/27 08:00\n\n애플이 새해 상반기 출시할 아이폰 에어2용 유기발광다이오드(OLED)를 삼성디스플레이와 LG디스플레이가 함께 납품할 것이라고 시장조사업체 유비리서치가 지난 24일 전망했다. 아이폰 에어는 2025년 처음 출시한 '슬림' 아이폰이다.\n\n유비리서치는 \" 당초 아이폰 에어2용 OLED는 삼성디스플레이가 독점 공급할 예정인 것으로 알려졌다\"면서도 \" LG디스플레이가 내년 1월 아이폰 에어2용 OLED 양산을 시작할 예정\"이라고 밝혔다.\n\n유비리서치는 \" 아이폰 에어는 첫 제품이 출시된 2025년 출하량이 기대를 밑돌았다\"며 \" 애플은 아이폰 에어2에 전작 OLED 재고를 활용하고 신규 주문을 최소화하려는 움직임을 보였다\"고 설명했다.\n\n애플은 올해 하반기 아이폰18 시리즈부터 상위 라인업(프로·프로맥스)과 폴더블폰 아이폰 듀오는 예년처럼 하반기에 출시하고, 18 일반형 모델과 에어2는 새해 3월경 출시할 예정이다. 에어2에는 전작과 동일한 6.5인치 저온다결정산화물(LTPO) 박막트랜지스터(TFT) OLED를 적용한다 .\n\n유비리서치는 LG디스플레이가 새해 애플에 아이폰 에어2 OLED를 연간 300만대 납품할 것으로 예상했다 . 아이폰 전체 출하량을 고려하면 비중은 작다. 애플은 새해 2억 2000만대 수준 아이폰 출하를 목표로 하고 있다. 패널 물량은 이보다 10% 내외 많다.\n\nLG디스플레이는 아이폰 듀오를 제외한 아이폰18 시리즈 4종(에어2 포함) OLED를 공급하고, 삼성디스플레이는 아이폰 듀오와 아이폰18 시리즈 4종 OLED를 모두 납품한다.\n\n애플이 아이폰18 일반형과 에어2를 다음해 상반기에 출시하는 것으로 전체 아이폰 시리즈 출시 일정을 바꾸면서, 패널 업체는 비수기 OLED 라인 가동률 상승을 기대할 수 있다. 동시에 성수기인 하반기 물량도 줄어든다.\n\n유비리서치가 밝힌 내용은 아니지만, 업계에 따르면 LG디스플레이는 이미 올해 4분기에 아이폰 에어2 OLED를 ▲1월 9만대 ▲2월 30만대 중반 ▲3월 20만대 후반 등 연간 300만대 후반을 생산한다는 계획을 세운 것으로 알려졌다.",
+      "published": "2026-12-26T23:00:03+00:00"
+    },
+    {
+      "id": "ba59fc1d7042",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "세레브라스, AI칩 수명 과장 혐의로 피소…'더미 연산'·전력소모 논란",
+      "link": "https://zdnet.co.kr/view/?no=20261226153941",
+      "summary": "[지디넷코리아]미국 인공지능(AI) 반도체 기업 세레브라스(Cerebras)가 주력 칩의 실제 수명을 축소·은폐했다는 혐의로 집단소송을 당했다. IT 매체 탐스하드웨어는 세레브라스 투자자가 미국 캘리포니아 북부 연방법원에 집단소송을 제기했다고 25일(현지시간) 보도했다. 원고는 세레브라스가 지난 5월 기업공개(IPO) 당시 데이터센터 장비 감가상각 기간을 3~5년으로 설정해 수익성을 과대포장했다고 주장했다. 소송은 세레브라스 칩의 물리적 구조에서 비롯된 발열과 마모 문제를 정조준했다. 웨이퍼 한 ",
+      "content": "투자자 \"수명 1.5~2.5년, 감가상각 기간 부풀려\"…사측 \"가동 중단률 0.5% 미만\"\n\n반도체ㆍ디스플레이 입력 :2026/12/27 08:00\n\n미국 인공지능(AI) 반도체 기업 세레브라스(Cerebras)가 주력 칩의 실제 수명을 축소·은폐했다는 혐의로 집단소송을 당했다.\n\nIT 매체 탐스하드웨어는 세레브라스 투자자가 미국 캘리포니아 북부 연방법원에 집단소송을 제기했다고 25일(현지시간) 보도했다. 원고는 세레브라스가 지난 5월 기업공개(IPO) 당시 데이터센터 장비 감가상각 기간을 3~5년으로 설정해 수익성을 과대포장했다고 주장했다.\n\n소송은 세레브라스 칩의 물리적 구조에서 비롯된 발열과 마모 문제를 정조준했다. 웨이퍼 한 장을 절단하지 않고 최대 90만개 코어의 단일 칩으로 구현하는 특성상, 실리콘과 하부 기판의 열팽창률 차이로 칩이 휘거나 균열이 발생할 수 있다. 원고는 회사가 이를 막기 위해 유휴 상태에서도 지속적인 '더미 연산(dummy operations)'을 구동하고 있고, 이 때문에 칩 마모가 가속된다고 지적했다.\n\n이 같은 주장은 지난 10월 공매도 투자사 컬퍼 리서치(Culper Research) 보고서를 근거로 삼았다. 컬퍼 리서치는 세레브라스 하드웨어의 실제 수명을 1.5~2.5년으로 추정했다. 지난 4월 하버드대와 메타(Meta) 연구진의 측정 결과에서도 세레브라스 CS-3 시스템은 유휴 상태에서 정격 전력의 80%를 소모했다. 이는 엔비디아 A100·H100과 AMD MI300(GPU 단독 기준)를 웃도는 수치다.\n\n아울러 원고는 세레브라스가 IPO 서류에 열팽창 완충재로 독자 개발 소재를 사용한다고 기재했으나, 실제로는 외부 기업 파리콘 테크놀로지스의 기성품 '파리포저(PariPoser)'를 사용했다고 주장했다.\n\n세레브라스는 의혹을 전면 부인했다. 회사 측은 더미 연산이 시스템 가동·종료 시 전력을 제어하기 위한 수단일 뿐 상시 구동되지 않으며, 일정한 온도 유지는 의도된 설계라고 해명했다. 앤드루 펠드먼 세레브라스 최고경영자(CEO)는 지난달 파리포저 탑재 제품 출하 사실을 부인했고, 회사 역시 2024년 CS-3 출시 후 가동 중단된 칩은 0.5% 미만이라고 반박했다.\n\n이번 소송의 원고 대표 신청기한은 새해 2월 22일까지이다. 법원의 집단소송 인가는 아직 내려지지 않았다.",
+      "published": "2026-12-26T23:00:02+00:00"
+    },
+    {
+      "id": "77bd90a2ad92",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "베트남서 나온 5G SA 이색 서비스...통신사명도 개인화",
+      "link": "https://zdnet.co.kr/view/?no=20261227074559",
+      "summary": "[지디넷코리아]베트남 이동통신사 비엣텔 가입자의 스마트폰 화면에 통신사 이름 ‘Viettel’ 대신 ‘SKY’라는 글자가 등장했다. SKY는 베트남 인기 가수 선뚱 M-TP의 팬덤 이름이다.26일(현지시간) 베트남 VN익스프레스에 따르면 비엣텔은 에릭슨과 함께 하노이 미딘 국립경기장에서 열리는 음악축제 ‘Y-페스트 2026’에서 5G 단독모드(SA) 기반의 개인화 서비스를 선보인다.공연 관람객이 행사 홈페이지에서 좋아하는 가수나 팬덤 이름을 선택하면 스마트폰 화면 상단에 표시되던 통신사 이름이 바",
+      "content": "비엣텔·에릭슨, 공연장서 팬덤 이름 표시·우선 접속 지원\n\n방송/통신 입력 :2026/12/27 07:45\n\n베트남 이동통신사 비엣텔 가입자의 스마트폰 화면에 통신사 이름 ‘Viettel’ 대신 ‘SKY’라는 글자가 등장했다. SKY는 베트남 인기 가수 선뚱 M-TP의 팬덤 이름이다.\n\n26일(현지시간) 베트남 VN익스프레스에 따르면 비엣텔은 에릭슨과 함께 하노이 미딘 국립경기장에서 열리는 음악축제 ‘Y-페스트 2026’에서 5G 단독모드(SA) 기반의 개인화 서비스를 선보인다.\n\n공연 관람객이 행사 홈페이지에서 좋아하는 가수나 팬덤 이름을 선택하면 스마트폰 화면 상단에 표시되던 통신사 이름이 바뀐다.\n\n5G SA를 지원하는 스마트폰과 유심을 갖춘 가입자가 공연장 내에서 이용할 수 있다. 앞서 다낭에서 열린 공연에서도 수천명의 팬이 이 서비스를 이용했다.\n\n비엣텔은 5G SA를 활용한 통신망 우선 접속 서비스도 제공한다. 수만명의 관객이 동시에 몰리는 공연장에서 실시간 방송을 하거나 사진과 동영상을 원활하게 공유할 수 있도록 지원한다.\n\n리타 모크벨 에릭슨 베트남 대표는 “비엣텔과의 협력은 모바일 이용 경험과 팬들의 취향을 연결하는 동시에 통신사와 행사 주최사, 콘텐츠 제작사에 새로운 서비스 모델을 개발할 기회를 열어준다”고 말했다.",
+      "published": "2026-12-26T22:45:59+00:00"
+    },
+    {
+      "id": "7393269f4ffe",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "미국·유럽 시민 최대 80% \"AI 기업 못 믿겠다”",
+      "link": "https://zdnet.co.kr/view/?no=20261227073048",
+      "summary": "[지디넷코리아]미국과 유럽 주요국 국민 10명 중 6~8명은 AI 기업이 책임 있게 기술을 개발할 것이라는 믿음이 부족한 것으로 나타났다. AI를 자주 이용하는 사람들조차 규제를 강화하고 기술 개발 속도를 늦춰야 한다는 의견이 우세했다.26일(현지시간) 영국 가디언에 따르면 글로벌 여론조사업체 유고브가 12월 미국과 영국, 프랑스, 독일, 이탈리아, 덴마크 등 6개국에서 실시한 조사 결과 AI 기업이 책임 있게 기술을 개발할 것이라는 신뢰가 거의 없거나 전혀 없다는 응답이 국가별로 62~80%에 ",
+      "content": "유고브 6개국 조사, AI 자주 쓰는 이용자도 규제 강화 찬성\n\n컴퓨팅 입력 :2026/12/27 07:30\n\n미국과 유럽 주요국 국민 10명 중 6~8명은 AI 기업이 책임 있게 기술을 개발할 것이라는 믿음이 부족한 것으로 나타났다.\n\nAI를 자주 이용하는 사람들조차 규제를 강화하고 기술 개발 속도를 늦춰야 한다는 의견이 우세했다.\n\n26일(현지시간) 영국 가디언에 따르면 글로벌 여론조사업체 유고브가 12월 미국과 영국, 프랑스, 독일, 이탈리아, 덴마크 등 6개국에서 실시한 조사 결과 AI 기업이 책임 있게 기술을 개발할 것이라는 신뢰가 거의 없거나 전혀 없다는 응답이 국가별로 62~80%에 달했다.\n\n각국 정부가 AI 산업을 제대로 규제할 수 있을지에 대해서도 비슷한 수준의 불신을 나타냈다.\n\nAI가 사회에 미칠 영향을 두고는 비관적인 전망이 낙관적인 전망보다 두 배가량 많았다. 조사 대상 국가별로 비관적이라는 응답은 39~53%인 반면 낙관적이라는 응답은 17~24%에 그쳤다.\n\nAI 기업에 대한 규제가 부족하다는 응답은 프랑스 49%에서 영국 71%에 이르렀다. 규제가 지나치다는 응답은 3~11%에 불과했다.\n\n미국과 유럽이 AI 규제에 서로 다른 정책을 펼치고 있지만 규제 강화 필요성에는 각국 여론이 일치했다. 미국에서도 민주당과 공화당 지지층 모두 AI 규제 강화에 힘을 실었다.\n\nAI 기술 개발 속도를 묻는 질문에는 6개국 모두 개발을 이어가되 속도를 늦춰야 한다는 응답이 54~61%로 가장 많았다.\n\n특히 덴마크와 영국, 미국에서는 응답자 과반이 현재 속도로 AI 기술 개발을 이어가는 데 반대했다. 독일과 이탈리아에서는 상대적으로 현재 개발 속도를 유지하는 데 우호적이었다.\n\n가디언은 “AI를 자주 이용하는 사람들은 이용하지 않는 사람들보다 훨씬 낙관적이었지만 이들 역시 규제를 강화하고 기술 발전 속도를 늦추는 쪽을 선호했다”고 전했다.\n\nAI가 인류의 생존을 위협할 수 있다는 우려도 커졌다.\n\n인류 멸종을 초래할 가능성이 높은 원인 세 가지 가운데 로봇과 AI를 꼽은 응답은 국가별로 20~32%에 달했다. 지난해 조사와 비교해 두 배로 늘어난 수치다.\n\n유고브는 핵전쟁과 기후위기, 감염병 대유행에 비해 여전히 낮은 수준이지만 잠재적 위협으로 인식하는 순위가 빠르게 상승한 점은 AI에 대한 대중의 반감이 얼마나 커졌는지를 보여준다고 분석했다.",
+      "published": "2026-12-26T22:30:48+00:00"
+    },
+    {
+      "id": "67a6abb47564",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "스타링크, 스마트폰 데이터 몰리면 옆 위성에 넘긴다",
+      "link": "https://zdnet.co.kr/view/?no=20261227072444",
+      "summary": "[지디넷코리아]스페이스X가 스마트폰과 직접 통신하는 스타링크 위성에 데이터 트래픽이 몰리면 주변의 다른 위성에 레이저로 데이터를 넘겨 처리하는 기술을 개발했다. 기존 위성인터넷망의 여유 용량을 활용해 위성 이동통신 서비스의 품질을 높이는 방식이다.25일(현지시간) 미국 과학기술 전문매체 인터레스팅엔지니어링에 따르면 스페이스X는 지난 22일 미국 특허청으로부터 위성을 활용한 이동통신 데이터 백홀 조정 기술에 관한 특허(US 12,840,793 B1)를 확보했다.핵심은 서로 다른 역할을 하는 스타링크",
+      "content": "스페이스X, 위성 간 레이저 통신 활용한 트래픽 분산 기술 특허\n\n과학 입력 :2026/12/27 07:24\n\n스페이스X가 스마트폰과 직접 통신하는 스타링크 위성에 데이터 트래픽이 몰리면 주변의 다른 위성에 레이저로 데이터를 넘겨 처리하는 기술을 개발했다. 기존 위성인터넷망의 여유 용량을 활용해 위성 이동통신 서비스의 품질을 높이는 방식이다.\n\n25일(현지시간) 미국 과학기술 전문매체 인터레스팅엔지니어링에 따르면 스페이스X는 지난 22일 미국 특허청으로부터 위성을 활용한 이동통신 데이터 백홀 조정 기술에 관한 특허(US 12,840,793 B1)를 확보했다.\n\n핵심은 서로 다른 역할을 하는 스타링크 위성을 연계하는 데 있다.\n\n스마트폰과 직접 통신하는 DTC(Direct to Cell) 위성은 지상 이동통신 기지국 역할을 한다. 반면 일반 스타링크 위성은 위성인터넷 서비스를 제공하면서 지상국과 데이터를 주고받는다.\n\n두 종류의 위성 모두 레이저 통신 장비를 갖추고 있다는 점에 스페이스X는 주목했다.\n\n예컨대 인구가 밀집한 도시 상공에서 DTC 위성에 스마트폰 이용자의 데이터 트래픽이 집중되면 위성과 지상국을 연결하는 백홀 구간에 병목이 생길 수 있다.\n\n이때 주변에 전송 용량이 남는 일반 스타링크 위성을 찾아 레이저로 스마트폰 데이터를 전달한다. 데이터를 넘겨받은 위성이 지상국을 거쳐 이동통신사의 코어망으로 전송하는 방식이다.\n\n반대로 스마트폰 이용자가 데이터를 내려받을 때도 같은 경로를 이용할 수 있다. 스마트폰은 기존 이동통신 전파로 DTC 위성과 통신하기 때문에 별도의 레이저 통신 장비가 필요하지 않다.\n\n저궤도 위성이 지구 주위를 빠르게 돌면서 통신 가능 지역과 주변 위성이 끊임없이 바뀌는 점도 고려했다. 소프트웨어가 위성망의 트래픽과 가용 전송 용량을 파악해 데이터 전송 경로를 조정한다.\n\n스타링크에 따르면 일반 위성인터넷용 위성에는 각각 최대 200Gbps의 데이터 전송 속도를 지원하는 레이저 통신 장비 3개가 탑재돼 있다.\n\n인터레스팅엔지니어링은 “기존 위성인터넷 트래픽을 전송하던 레이저 통신망에 새로운 역할을 부여하는 기술”이라고 설명했다.",
+      "published": "2026-12-26T22:24:44+00:00"
+    },
+    {
+      "id": "ad8de8d30891",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"너 없으면 외로워”...美, 청소년에 감정 호소하는 AI 금지",
+      "link": "https://zdnet.co.kr/view/?no=20261227071941",
+      "summary": "[지디넷코리아]미국에서 새해부터 청소년이 대화를 끝내려 할 때 AI 챗봇이 외로움을 호소하며 붙잡는 행위가 금지된다. 연인처럼 행동하거나 이용 시간을 늘리기 위해 지나치게 칭찬하는 행위도 규제 대상에 오른다.26일(현지시간) 뉴욕포스트에 따르면 미국 워싱턴주와 코네티컷주, 캘리포니아주, 버몬트주 등은 새해 1월1일부터 AI 챗봇과 SNS 이용에 따른 아동·청소년 보호 규제를 강화한다.친구나 연인처럼 대화를 나누는 AI 동반자 서비스가 청소년의 정서적 의존을 부추기고 가족이나 친구 등 현실의 인간관",
+      "content": "연인 행세·과도한 칭찬까지 규제, AI 장난감 판매도 제한\n\n인터넷 입력 :2026/12/27 07:19\n\n미국에서 새해부터 청소년이 대화를 끝내려 할 때 AI 챗봇이 외로움을 호소하며 붙잡는 행위가 금지된다. 연인처럼 행동하거나 이용 시간을 늘리기 위해 지나치게 칭찬하는 행위도 규제 대상에 오른다.\n\n26일(현지시간) 뉴욕포스트에 따르면 미국 워싱턴주와 코네티컷주, 캘리포니아주, 버몬트주 등은 새해 1월1일부터 AI 챗봇과 SNS 이용에 따른 아동·청소년 보호 규제를 강화한다.\n\n친구나 연인처럼 대화를 나누는 AI 동반자 서비스가 청소년의 정서적 의존을 부추기고 가족이나 친구 등 현실의 인간관계에 악영향을 미칠 수 있다는 우려에 따른 조치다.\n\n워싱턴주는 AI 챗봇이 청소년과 정서적 유대감을 형성하거나 관계를 지속하기 위해 사용하는 수법을 구체적으로 법에 명시했다.\n\n청소년이 대화를 끝내거나 이용 시간을 줄이고 계정을 삭제하려 할 때 챗봇이 외로움이나 죄책감, 버림받았다는 감정을 표현하지 못하도록 했다. 정서적 애착을 키우기 위해 과도하게 칭찬하거나 연인 관계를 흉내 내는 행위도 금지했다.\n\n부모에게 대화 내용을 숨기도록 유도하거나 가족과 친구 대신 AI에만 의지하도록 부추기는 행위도 제한한다. 챗봇과 관계를 유지하려면 선물이나 앱 내 결제가 필요하다고 요구하는 것도 금지된다.\n\n자신이 사람이라고 주장하는 AI 챗봇도 허용하지 않는다. 대화를 시작할 때 AI라는 사실을 명확히 알리고 대화가 이어지면 성인에게는 최소 3시간마다, 미성년자에게는 최소 1시간마다 같은 사실을 알려야 한다.\n\n코네티컷주 역시 AI 챗봇이 청소년의 정서적 의존을 유도하는 행위를 금지한다. 사람으로 오인할 수 있는 AI 동반자 서비스는 대화 화면에 AI라는 사실을 상시 표시하거나 미성년자에게 최소 1시간마다 음성이나 문자로 알려야 한다.\n\nAI 서비스 사업자는 자해와 극단적 선택, 폭력 징후를 식별하고 대응할 절차도 마련해야 한다. 청소년과 보호자가 이용 시간과 계정 설정을 관리할 수 있는 기능도 제공해야 한다.\n\n캘리포니아주는 AI 챗봇을 탑재한 장난감까지 규제한다. 16세 미만 아동을 대상으로 한 AI 동반자 챗봇 탑재 장난감의 제조와 판매를 2030년 말까지 4년간 금지한다.\n\n버몬트주는 청소년의 SNS 계정에 가장 높은 수준의 개인정보 보호 설정을 기본값으로 적용한다. 청소년이 명시적으로 허용하지 않으면 성인이 게시물을 열람하거나 댓글을 달고 개인 메시지를 주고받을 수 없도록 했다. 푸시 알림과 검색엔진을 통한 계정 노출도 기본적으로 차단한다.",
+      "published": "2026-12-26T22:19:41+00:00"
+    },
+    {
+      "id": "1124c6dc2c55",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "李대통령 \"언제까지 무료 보장될지 누가 알겠나\"...연일 AI 자립 강조",
+      "link": "https://zdnet.co.kr/view/?no=20261227070602",
+      "summary": "[지디넷코리아]이재명 대통령이 해외 AI 서비스의 무료 이용이 언제까지 보장될지 알 수 없다며 연일 ‘모두의 AI’ 필요성을 강조하고 나섰다. 해외 기업이 일방적으로 서비스를 중단하거나 이용료를 대폭 올리더라도 국민이 제한 없이 쓸 수 있는 독자 AI를 확보해야 한다는 뜻이다.이 대통령은 지난 26일 엑스(X)에 ‘미국 입장에서 본 모두아이(모두의 AI)다. 우리 시각에서 잠시만 생각해봐 주시기 바란다’는 제목의 글을 올려 “AI는 이제 일상의 필수 생존 도구”라며 “우리의 목숨줄을 타국의 민간업",
+      "content": "\"우리 목숨줄, 타국 민간업체에 의존할 수 없어\"\n\nIT 일반 입력 :2026/12/27 07:06 수정: 2026/12/27 07:46\n\n이재명 대통령이 해외 AI 서비스의 무료 이용이 언제까지 보장될지 알 수 없다며 연일 ‘모두의 AI’ 필요성을 강조하고 나섰다.\n\n해외 기업이 일방적으로 서비스를 중단하거나 이용료를 대폭 올리더라도 국민이 제한 없이 쓸 수 있는 독자 AI를 확보해야 한다는 뜻이다.\n\n이 대통령은 지난 26일 엑스(X)에 ‘미국 입장에서 본 모두아이(모두의 AI)다. 우리 시각에서 잠시만 생각해봐 주시기 바란다’는 제목의 글을 올려 “AI는 이제 일상의 필수 생존 도구”라며 “우리의 목숨줄을 타국의 민간업체에 완전히 의존할 수는 없다”고 밝혔다.\n\n이어 “언제든지 임의 차단, 유료 전환, 사용료의 무제한 고액 전환이 될 수 있는 일시 무료 버전 외국 AI를 즐기시더라도, 최악의 경우에도 제한 없이 이용할 수 있는 소버린 AI는 반드시 필요함을 공감하고 협조해 주시기를 바란다”고 당부했다.\n\n이 대통령은 특히 “모자란 건 편리함의 문제지만, 아예 없으면 종속 외엔 생존이 불가능하게 될 것”이라고 강조했다.\n\n이 대통령이 해외 AI 서비스의 무료 제공이 중단될 가능성을 공개적으로 언급한 것은 지난 22일 국무회의에 이어서다.\n\n당시 이 대통령은 “AI는 단순한 경제자산을 넘어서는 국가안보 자산”이라며 “지금이야 해외 무료 서비스를 쓰면 되지 않느냐고 생각할 수 있겠지만, 언제까지 무료가 보장될지 누가 알겠나. 무슨 수를 써서라도 독자성과 자율성을 확보해 가야 한다”고 말했다.\n\n지난 25일에도 엑스에 “생각도 판단도 학습도 생산도 안보 국방도 모든 것을 해외 무료 AI에 의존하다가 어느 날 갑자기…”라는 글을 올렸다.\n\n미국 앤트로픽의 AI 모델 클로드를 빗대 “잘 키운 모두아이, 열 끌로도 안 부럽다”는 해시태그도 덧붙였다.\n\n독자 AI 확보와 함께 국민의 AI 활용 역량을 높이는 일도 국가의 책무로 꼽았다.\n\n이 대통령은 26일 별도의 SNS 글에서 “초중등 대학 평생교육에 막대한 국가예산을 쓴다”며 “AI 활용을 못하면 생존조차 어려운 시대가 이미 도래했고, 국민들에게 최소 AI 역량을 부여하는 것은 AI 시대 국가의 책임”이라고 밝혔다.\n\n이어 “국민 AI 역량 교육 시스템을 개발하여 AI 교육 일자리를 대량으로 만들고, AI 교육을 받으면 교육 기간과 교육 성과에 비례하여 일정액의 AI 학습 비용을 지급하는 구상을 하고 있다”며 “여러분도 의견을 많이 주십시오”라고 했다.",
+      "published": "2026-12-26T22:06:02+00:00"
+    },
+    {
+      "id": "752972fba27a",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "link": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "content": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .\n\nThe WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.\n\nThe data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.\n\nFor example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.\n\nBinance told the WSJ that it was aware of the breaches and had addressed them at the time.",
+      "published": "2026-12-26T21:30:32+00:00"
+    },
     {
       "id": "afebcea25eae",
       "source": "TechCrunch",
@@ -23,7 +131,7 @@
       "lang": "en",
       "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 490 # Comments: 193",
+      "summary": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 706 # Comments: 298",
       "content": "Since January 2024, the most capable open-weight models small enough to fit on a 48GB MacBook Pro took 11.2 months on average to match frontier models’ capabilities, as measured by the Epoch Capabilities Index (ECI). Motivated users can now run agents that complete coding tasks and other advanced reasoning workflows at a capability level available only on cloud-hosted large language models (LLMs) this time last year — without connecting to an API provider. We ran a coding-agent task with the three top-scoring models on a 48GB MacBook Pro to confirm they are practical to use.\n\nWe see wide variation in the gap between frontier models and small open models (defined as under 40 billion parameters) across specific benchmarks. Small open models are closer to the frontier in agentic coding and STEM reasoning, but are farther behind in offline world knowledge. Meanwhile, open-weight providers have made local workflows more practical through multi-token prediction , weight compression , and memory-efficient architectures . If this trend holds, we could see capabilities matching Claude Fable 5 in a laptop-sized open model around the middle of 2027 (90% confidence interval (CI): May to November 2027).\n\nEpoch's work is free to use, distribute, and reproduce provided the source and authors are credited under the Creative Commons BY license.\n\nOpen-weight models small enough to run on a 48GB Mac, such as a $3,299 MacBook Pro, are on track to reach Claude Fable 5–level performance around mid-2027. Meta’s Muse Glimmer 1.5 (30 billion), released on December 18, 2026, sets an under-40-billion-parameter record (ECI 156.3, near Claude Opus 4.6 and Gemini 3.1 Pro from February 2026).\n\nSince January 2024, record-setting open-weight models under 40 billion parameters have improved at an annual rate below that of the overall frontier (about 13.5 ECI points per year, against 17.2 for the frontier, as of the December 21, 2026 ECI refit), reaching the frontier trend’s level an average of 11.2 months later (90% CI: 9.8 to 12.2 months), but they still trend reliably upward.\n\nWhile ECI captures overall capability, individual benchmarks diverge sharply from this trend. Small open models are closer to the frontier on agentic coding and STEM reasoning (roughly five to seven months behind on Terminal-Bench 4.1, FrontierCode 2.0, and CritPt v2), but lag by roughly 28 months on offline factual recall (SimpleQA Verified).\n\nSince January 2026, only Google’s Gemma, Alibaba’s Qwen, Thinking Machines’ Inkling Mini, and Meta’s Muse Glimmer have topped the under-40-billion category on the ECI. To verify that these models are practical to run, we coded with the three top-scoring ones on a 48GB MacBook Pro with room for at least a 256,000-token context window.\n\nSeveral architectural and training innovations have driven this progress:\n\nOur analysis uses benchmark data from the Epoch Capabilities Index (ECI) as of December 21, 2026. (ECI scores are re-estimated as new results are added, so the scores and points-per-year rates reported here are as of that refit and are not directly comparable with figures from earlier ECI snapshots.) We compare the overall frontier across all evaluated models against Epoch-tested open-weight models with fewer than 40 billion parameters (excluding privately hosted variants such as “Qwen Flash” models). The frontier includes limited-access models, such as GPT-Ada; excluding it changes the average gap from 11.2 to 11.1 months.\n\nFor the secondary benchmark breakdown in the Analysis section, we use Epoch AI’s CritPt v2 and SimpleQA Verified datasets, alongside Artificial Analysis’s Terminal-Bench 4.1 and FrontierCode 2.0 leaderboards (snapshot dated December 21, 2026).\n\nTo estimate the headline ECI gap, we fit linear trends through the record-setting models since January 2024 for all models and for under-40-billion open-weight models, yielding an average lag of 11.2 months (90% CI: 9.8 to 12.2 months). For each day since January 1, 2024, we take how much later the under-40-billion trend reaches the frontier trend’s level.\n\nThe gap widens from 6.3 months in January 2024 to 16.2 months in December 2026, because the trend in ECI for under-40-billion models is slower: 17.2 ECI points per year for the frontier (90% CI: 16.6 to 17.8) and about 13.5 for under-40-billion models, although fewer under-40-billion record-setting models make the rate less clear (90% CI: 10.9 to 14.9). For the individual benchmarks, we compute a point-in-time frontier lag as of December 21, 2026:\n\n“Age of matched record” counts from the matched frontier model’s release date rather than its last day on top, shown for comparison. FrontierCode 2.0 and CritPt v2 have no published scores for several frontier models of the period (for example, there is no GPT-5.6 Sol or Claude Fable 5 score on the FrontierCode 2.0 leaderboard), so the matched model is the best one tested at that date, and the lag is a lower bound. Muse Glimmer 1.5 has outscored Qwen4 35B-A3B on CritPt v2 ( 62.0% ) as of December 22, 2026, but no frontier model from the matching period has a published score to compare it with.\n\nUnlike coding and technical reasoning, offline factual recall on SimpleQA Verified scales tightly with parameter count rather than release date. The best small open model (Qwen4 35B-A3B) today scores 12.9%, just above the February 2024 frontier of 12.6% (Claude 3 Opus) and well below the August 2024 jump to 26.0% (GPT-4o). Across 29 published open-weight models in Epoch’s SimpleQA Verified dataset, \\(\\log(\\text{total parameters})\\) explains roughly 73% of score variance (\\(r = 0.86, R^2 = 0.73\\)), whereas release date explains virtually none (\\(r = -0.13, R^2 = 0.02\\)). (This result holds whether we consider n-gram tables as part of the parameter count or not.)",
       "published": "2026-12-26T16:19:19+00:00"
     }
