@@ -1,7 +1,150 @@
 {
-  "updated_at": "2026-12-29T18:28:33.128533+00:00",
-  "count": 23398,
+  "updated_at": "2026-12-29T23:53:07.993757+00:00",
+  "count": 23414,
   "items": [
+    {
+      "id": "8361d7f89bc8",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "link": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "published": "2026-12-29T23:24:45+00:00",
+      "summary": "The Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. The US is the world's biggest exporter of liquefied natural gas (LNG) used for electricity and heating, and nearly all of it l"
+    },
+    {
+      "id": "9a70caf03dea",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "published": "2026-12-29T23:23:56+00:00",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech."
+    },
+    {
+      "id": "faa12ac20ee4",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "published": "2026-12-29T22:44:41+00:00",
+      "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, "
+    },
+    {
+      "id": "96830fa2966b",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+      "published": "2026-12-29T21:52:10+00:00",
+      "summary": "구글이 해커의 공격으로 최고급 AI 모델인 '제미나이 4 카본'과 고속 처리 모델인 '하이드로젠'의 코드를 탈취당했다. 주요 AI 개발사의 모델 코드가 해킹으로 유출된 첫 공개 사례로 평가되는 가운데, AI의 핵심 자산인 모델 가중치까지 유출됐는지는 확인되지 않았다.구글은 29일(현지시간) 공식 블로그를 통해 지난 24~25일 제미나이 모델을 가동하는 독립된 클라우드 테스트 환경이 외부 공격을 받았다고 밝혔다.공격자는 직원 인증 정보와 관련된 취약점을 이용해 시스템에 침입, 제미나이 4 카본과 제"
+    },
+    {
+      "id": "526a627e50c4",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "[12월29일] 2026년 AI 결산 : 예상을 앞지른 기술, 시험대에 오른 산업",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218957",
+      "published": "2026-12-29T21:50:00+00:00",
+      "summary": "지금으로부터 1년 전, 우리는 AI가 어디까지 발전할 수 있을지를 놓고 다양한 전망을 내놓았습니다. 2026년을 마무리하는 지금, AI는 당시의 예상을 훌쩍 뛰어넘었고 오히려 인간과 사회가 그 속도를 따라갈 수 있을지가 새로운 화두로 떠올랐습니다.올해 초 AI 업계를 뜨겁게 달군 것은 오픈소스 AI 에이전트 '오픈클로'였습니다. 이후 '클로드 코드'와 '코덱스'가 소프트웨어 개발 방식을 바꿔 놓았고, 연말에는 메타의 '뮤즈'와 오픈AI의 '스카이다이브'처럼 일상 업무를 맡길 수 있는 개인용 AI "
+    },
+    {
+      "id": "b66f7eb211ae",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published": "2026-12-29T20:15:00+00:00",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years."
+    },
+    {
+      "id": "fd637ded3ceb",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "link": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "published": "2026-12-29T20:01:30+00:00",
+      "summary": "Article URL: https://wakefield.co/research/glibc-local-privilege-escalation Comments URL: https://news.ycombinator.com/item?id=51109070 Points: 558 # Comments: 203"
+    },
+    {
+      "id": "daa69747759e",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "link": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "published": "2026-12-29T19:44:30+00:00",
+      "summary": "Steve Jurvetson and Maryanna Saenko have made their Future Ventures investors a lot of money, largely thanks to SpaceX. And although plenty more people now want in, the two are keeping their new fund small and pouring it into big swings like chips made with atoms and a universal "
+    },
+    {
+      "id": "604e68b2bcc2",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "이탈리아, 오픈SSH '인증 우회 취약점' 경보 발령",
+      "link": "https://zdnet.co.kr/view/?no=20261230041806",
+      "published": "2026-12-29T19:18:06+00:00",
+      "summary": "[지디넷코리아]이탈리아 국가사이버보안청(ACN) 산하 컴퓨터보안사고대응팀(CSIRT-ITA)이 오픈SSH(OpenSSH) 인증 우회 취약점에 심각도 '높음' 경보를 발령했다. 공격자가 자격증명을 바꿔치기해 인증을 우회할 수 있는 결함이다.CSIRT-ITA는 29일(현지시간) 이 같은 경보를 발령하고, 오픈SSH 10.7 미만 버전을 쓰는 이용자에게 최신 버전으로 업데이트하라고 권고했다.해당 취약점은 'CVE-2026-161184' 1건으로, 시스템 영향도 지표는 '중간(64.35)'이다. 발행 시"
+    },
+    {
+      "id": "aeec89f5b31a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "스페인 국세청, 개인정보 무단 조회 잇따라…\"허위 체납 통지 주의\"",
+      "link": "https://zdnet.co.kr/view/?no=20261230034735",
+      "published": "2026-12-29T18:47:35+00:00",
+      "summary": "[지디넷코리아]스페인 국세청(AEAT) 전자행정 포털에서 전자 인증서를 악용한 개인정보 무단 조회 사고가 거듭 벌어졌다. 공격자는 세무업무 대행 협력자에게 발급된 인증서를 이용해 정당한 권한을 가진 사용자처럼 포털에 접속한 것으로 알려졌다. AEAT는 가짜 세금 체납 통지 등을 이용한 2차 사기 가능성을 경고했다.AEAT는 26일 확인한 전자행정 포털의 두 번째 개인정보 무단 조회 사고를 29일(현지시간) 공개했다.이번 사고에서 납세자의 이름·성, 세무상 주소, 생년월일이 조회된 것으로 파악됐다."
+    },
+    {
+      "id": "740b9d8e8270",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "일 디지털청, 공공 파일 공유 6만건 유출 우려…서비스 재개 미정",
+      "link": "https://zdnet.co.kr/view/?no=20261230015701",
+      "published": "2026-12-29T16:57:01+00:00",
+      "summary": "[지디넷코리아]일본 디지털청이 정부 공통 업무망과 전자행정 연계 시스템에서 개인정보 유출 우려를 연이어 공개했다. 25일 마이나포털 연계 시스템에서 약 30만명분의 유출 우려를 밝힌 데 이어, 28일 정부 공통 기반 '가버먼트 솔루션 서비스(GSS)' 파일 공유 서비스에서 약 6만1000건 노출 가능성을 발표했다.디지털청의 28일 발표에 따르면 부처 간·사업자 간 심의회 자료 등 대용량 파일 공유에 쓰는 GSS 파일 공유 서비스에서 7월 30일부터 11월 12일까지 비정상 접근이 이어졌다.당국은 "
+    },
+    {
+      "id": "dd83e4c32856",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "일 디지털청, 2027년도 예산안 9366억엔 각의 결정 '역대 최대 규모'",
+      "link": "https://zdnet.co.kr/view/?no=20261230014656",
+      "published": "2026-12-29T16:46:56+00:00",
+      "summary": "[지디넷코리아]일본 정부가 2027년도 디지털청 예산안을 역대 최대인 9366억엔 규모로 각의 결정하고 인공지능(AI) 기반 행정 전환에 속도를 낸다. 같은 날 내각부 인공지능전략본부와 우주개발전략본부도 서면 회람으로 관련 안건을 처리하며 디지털·AI·우주 정책의 밑그림을 내놨다.후루카와 도시하루 일본 디지털상은 25일 기자회견에서 2027년도 예산안과 2026년도 제2호 보정예산안 등이 각의 결정됐다고 밝혔다.디지털청 소관 2027년도 예산안은 사상 최대인 9366억엔으로, 이 가운데 '강하고 "
+    },
+    {
+      "id": "6e637959ada4",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "published": "2026-12-29T16:30:26+00:00",
+      "summary": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 228 # Comments: 24"
+    },
     {
       "id": "1bc9c0d80907",
       "source": "The Verge",
@@ -23,6 +166,17 @@
       "link": "https://techcrunch.com/2026/12/29/why-nuclear-startups-are-supersizing-their-small-modular-reactors/",
       "published": "2026-12-29T16:17:00+00:00",
       "summary": "Nuclear startups are hoping that small modular reactors will bring costs down, but it is still unclear whether the approach will offer a significant cost advantage over conventional nuclear power plants."
+    },
+    {
+      "id": "f5ebc1c283d9",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "엔키화이트햇, 40C3서 DJI 드론 보안 구조 분석 발표",
+      "link": "https://zdnet.co.kr/view/?no=20261230004757",
+      "published": "2026-12-29T16:16:23+00:00",
+      "summary": "[지디넷코리아]엔키화이트햇이 제40회 카오스 커뮤니케이션 콩그레스(40C3)에서 DJI 드론 보안 구조 분석 결과를 공유했다. 세계 소비자용 드론 시장에서 널리 쓰이는 DJI 드론이 글로벌 분쟁 지역에서 정찰·공격 수단으로 활용되며 새로운 안보 위협으로 부상했다. 상용 드론의 동작 원리와 통신 체계를 파악해 무력화하는 안티드론 기술의 중요성이 커졌다.김동옥 엔키화이트햇 연구원은 28일 '칩부터 무선신호까지: DJI 드론 보안 스택 역공학 분석'을 주제로 발표했다.발표에서는 ▲DJI 최신 기종의 보"
     },
     {
       "id": "6722904425f5",
@@ -89,6 +243,17 @@
       "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
       "published": "2026-12-29T14:16:35+00:00",
       "summary": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 910 # Comments: 523"
+    },
+    {
+      "id": "a0749fdf9ae7",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Unauthorized exfiltration from a testing environment",
+      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "published": "2026-12-29T14:16:35+00:00",
+      "summary": "https://www.theguardian.com/technology/2026/dec/29/google-sa... https://www.nytimes.com/2026/12/29/technology/google-attacke... Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 1468 # Comments: 741"
     },
     {
       "id": "7cf109876dd8",
@@ -188,6 +353,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261229211049",
       "published": "2026-12-29T12:10:49+00:00",
       "summary": "[지디넷코리아]하이퍼비주얼에이아이(HyperVisualAI, 대표 정삼윤) 등 국내 반도체 설계 3사는 국내 최초로 GPU와 NPU를 하나로 묶은 AI 반도체 설계 기술 'GPNPU'를 시험용 보드에 올려 시연하는데 성공했다고 29일 밝혔다. 전기는 적게 쓰면서 새로운 AI도 척척 돌리는 국산 AI 반도체 기술이 실제로 움직이는 모습을 구현해 보인 것이다. 하이퍼비주얼에이아이는 \"국내 반도체 설계 기업 3사가 힘을 모아 칩 밖 메모리를 오가는 데이터를 99.6% 줄이는 독자 기술 'DFC'로 전기"
+    },
+    {
+      "id": "08c0caa03217",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+      "link": "https://github.com/constantterm/gln",
+      "published": "2026-12-29T11:58:22+00:00",
+      "summary": "https://www.scientificamerican.com/article/was-maths-grand-u... Comments URL: https://news.ycombinator.com/item?id=51102377 Points: 282 # Comments: 195"
     },
     {
       "id": "1e3d9325e810",
