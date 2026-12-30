@@ -1,7 +1,128 @@
 {
-  "updated_at": "2026-12-30T12:18:11.048136+00:00",
-  "count": 23471,
+  "updated_at": "2026-12-30T19:49:12.646553+00:00",
+  "count": 23487,
   "items": [
+    {
+      "id": "36a79a7183d7",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "published": "2026-12-30T16:50:14+00:00",
+      "summary": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 502 # Comments: 210"
+    },
+    {
+      "id": "006877a2cd32",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "published": "2026-12-30T16:38:29+00:00",
+      "summary": "Article URL: https://www.jonathanlhuang.com/llms/ Comments URL: https://news.ycombinator.com/item?id=51120884 Points: 330 # Comments: 53"
+    },
+    {
+      "id": "a399548b773e",
+      "source": "GitHub Blog",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "link": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
+      "published": "2026-12-30T16:00:00+00:00",
+      "summary": "Revisit the stories GitHub Blog readers turned to for building with agents and automating the busywork. The post Coding agents, automation, and Git under the hood: Top blog posts of 2026 appeared first on The GitHub Blog ."
+    },
+    {
+      "id": "d63787d20158",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "published": "2026-12-30T15:27:00+00:00",
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away."
+    },
+    {
+      "id": "1252d0098267",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+      "link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "published": "2026-12-30T14:28:47+00:00",
+      "summary": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the inciden"
+    },
+    {
+      "id": "b42c06f67487",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[카드뉴스] 사람이 만들면 웃돈을 낼까요",
+      "link": "https://zdnet.co.kr/view/?no=20261230103544",
+      "published": "2026-12-30T14:11:41+00:00",
+      "summary": "[지디넷코리아]안녕하세요, AMEET 기자입니다. 사람이 직접 만든 것이라면 여러분은 웃돈을 내실 건가요? 요즘 한국음악저작권협회는 AI 노래와 사람 노래를 어떻게 나눠 등록할지 기준을 만들기 시작했는데요. 미국 조사에서는 AI가 만든 걸 알고 나니 관심이 줄었다는 응답이 나왔고, 그림 연구에서도 사람들은 AI 작품의 값어치를 더 낮게 봤어요. 그렇다고 '사람이 만듦' 스티커만 붙이면 값이 저절로 오르는 건 아니에요. 누가 어떤 생각으로 만들었는지, 틀리면 누가 고치는지처럼 책임질 사람이 보이는 "
+    },
+    {
+      "id": "d09b81d89523",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "코스포 \"중기부 기업성장정책실 신설 환영...스타트업 성장 전 과정 지원해야\"",
+      "link": "https://zdnet.co.kr/view/?no=20261230111040",
+      "published": "2026-12-30T14:06:01+00:00",
+      "summary": "[지디넷코리아]코리아스타트업포럼이 중소벤처기업부 기업성장정책실 신설을 환영하며 스타트업 발굴부터 기술개발, 실증, 사업화, 스케일업 등 성장 전 과정을 뒷받침하는 정책 수립을 촉구했다.코스포는 30일 논평을 통해 \"중소벤처기업부 기업성장정책실 신설을 환영한다\"며 \"조직 개편이 스타트업 시장 진입과 지속 성장을 지원하는 제도적 기반으로 자리 잡기를 기대한다\"고 밝혔다.개편은 전날 국무회의에서 의결됐다. 중소벤처기업부 출범 이후 9년 만에 정규 실을 신설하고 기업 성장을 전담하도록 했다는 점에서 의미"
+    },
+    {
+      "id": "838e519bd292",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
+      "link": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
+      "published": "2026-12-30T14:00:00+00:00",
+      "summary": "Ihave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But after spending some time with SwitchBot's second-generation Art Frame, I'm slowly coming around. Not only was I st"
+    },
+    {
+      "id": "43929bcb4c1a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "포스코DX-더존비즈온, 피지컬 AI·ERP 결합해 제조 AX 박차",
+      "link": "https://zdnet.co.kr/view/?no=20261230224019",
+      "published": "2026-12-30T13:40:30+00:00",
+      "summary": "[지디넷코리아]포스코DX와 더존비즈온이 피지컬 인공지능(AI)과 에이전틱 AI 기술을 전사적자원관리(ERP) 시스템에 결합해 제조기업 AI 전환(AX) 지원에 나선다. 생산 현장과 경영관리 시스템을 연결하고 반복적인 사무업무까지 자동화한다는 구상이다.포스코DX와 더존비즈온은 서울 중구 더존을지타워에서 '피지컬 AI·ERP 결합 공동사업 추진'을 위한 업무협약(MOU)을 체결했다고 30일 밝혔다.이날 협약식에는 심민석 포스코DX 사장과 이강수 더존비즈온 부회장을 비롯한 양사 주요 관계자들이 참석했다"
+    },
+    {
+      "id": "90098bcb830a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "엘앤에프, 인니 전구체 조달…현지 기업 지분 40% 인수",
+      "link": "https://zdnet.co.kr/view/?no=20261230215858",
+      "published": "2026-12-30T13:09:48+00:00",
+      "summary": "[지디넷코리아]엘앤에프가 인도네시아 소재 니켈코발트망간(NCM) 전구체 기업 화능신소재 지분 40%를 5980만 달러(약 800억원) 규모로 취득하기로 결정했다고 30일 밝혔다.엘앤에프는 LS와 국내 전구체 합작법인 LS-엘앤에프배터리솔루션(LLBS)을 설립한 데 이어, 전구체 조달 기업에 화능신소재를 추가하게 됐다.엘앤에프는 국내 전구체 국산화와 글로벌 원재료 공급망 다변화를 병행해 고객사의 다양한 제품 사양과 공급 조건에 유연하게 대응한다는 방침이다. 화능신소재는 중국 배터리 소재 기업인 화유"
+    },
+    {
+      "id": "336911b129eb",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "published": "2026-12-30T13:00:00+00:00",
+      "summary": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027. The industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe,"
+    },
     {
       "id": "5f1bf577e102",
       "source": "The Verge",
@@ -58,6 +179,17 @@
       "summary": ""
     },
     {
+      "id": "5b4af4a09eb0",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "link": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "published": "2026-12-30T10:37:45+00:00",
+      "summary": "Article URL: https://www.adriankrebs.ch/blog/holiday-shutdowns/ Comments URL: https://news.ycombinator.com/item?id=51117176 Points: 325 # Comments: 195"
+    },
+    {
       "id": "564be89bd980",
       "source": "Wired",
       "kind": "article",
@@ -75,6 +207,17 @@
       "category": "TECH",
       "lang": "ko",
       "title": "YTN 최대주주 변경승인 취소…유진이엔티 \"즉각 집행정지 신청”",
+      "link": "https://zdnet.co.kr/view/?no=20261230192717",
+      "published": "2026-12-30T10:27:17+00:00",
+      "summary": "[지디넷코리아]방송미디어통신위원회가 YTN 최대주주 변경승인을 직권취소하자 유진이엔티가 즉각 법적 대응에 나서겠다고 밝혔다.유진이엔티는 30일 방미통위 의결 직후 입장문을 내고 “YTN 최다액출자자 변경승인 직권취소 결정을 결코 받아들일 수 없다”며 “즉각 법원에 취소소송을 제기하고 집행정지를 신청하겠다”고 밝혔다.유진이엔티는 우선 지난 2024년 2월 방송통신위원회의 YTN 최대주주 변경승인이 적법했는지를 다투는 항소심 선고가 새해 2월12일로 예정된 점을 지적했다.회사는 “위원회는 한 달 보름"
+    },
+    {
+      "id": "846af1f5eabe",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "YTN 최대주주 변경승인 취소…유진이엔티 \"즉각 집행정지 신청\"",
       "link": "https://zdnet.co.kr/view/?no=20261230192717",
       "published": "2026-12-30T10:27:17+00:00",
       "summary": "[지디넷코리아]방송미디어통신위원회가 YTN 최대주주 변경승인을 직권취소하자 유진이엔티가 즉각 법적 대응에 나서겠다고 밝혔다.유진이엔티는 30일 방미통위 의결 직후 입장문을 내고 “YTN 최다액출자자 변경승인 직권취소 결정을 결코 받아들일 수 없다”며 “즉각 법원에 취소소송을 제기하고 집행정지를 신청하겠다”고 밝혔다.유진이엔티는 우선 지난 2024년 2월 방송통신위원회의 YTN 최대주주 변경승인이 적법했는지를 다투는 항소심 선고가 새해 2월12일로 예정된 점을 지적했다.회사는 “위원회는 한 달 보름"
@@ -152,6 +295,17 @@
       "category": "DEV",
       "lang": "ko",
       "title": "“구독료 이제 그만 내세요” 윈도우 AI PC로 인터넷 없이 앱까지 만들어봤습니다 | Asus ProArt GR1X mini PC",
+      "link": "https://www.youtube.com/watch?v=dBtB1zdUtys",
+      "published": "2026-12-30T09:00:15+00:00",
+      "summary": ""
+    },
+    {
+      "id": "ae5341ac1746",
+      "source": "조코딩",
+      "kind": "youtube",
+      "category": "DEV",
+      "lang": "ko",
+      "title": "“복잡한 설정은 이제 끝” 윈도우 PC에 AI 직원 들이는 가장 쉬운 방법 | ASUS ProArt GR1X Mini PC",
       "link": "https://www.youtube.com/watch?v=dBtB1zdUtys",
       "published": "2026-12-30T09:00:15+00:00",
       "summary": ""
@@ -364,6 +518,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261230160341",
       "published": "2026-12-30T07:21:20+00:00",
       "summary": "[지디넷코리아]한국인터넷기업협회(이하 인기협)가 공정거래위원회의 네이버파이낸셜과 두나무 기업결합 불허 결정에 우려와 유감을 나타냈다. 간편결제와 디지털자산에서의 새로운 도전 가능성에 제동이 걸렸다는 이유에서다.인기협은 30일 입장문을 내고 “이번 결정은 단순히 개별 민간 기업 간의 인수합병(M&A)이 무산된 차원을 넘어 간편결제와 디지털자산을 잇는 새로운 금융 혁신이 우리 시장에서 시작될 수 있다는 기대를 크게 약화시켰다”고 지적했다.이어 “특히 아직 본격적으로 형성되지 않은 미래 시장에 대한 경"
+    },
+    {
+      "id": "ccc45ad8d1a1",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "published": "2026-12-30T06:35:19+00:00",
+      "summary": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 283 # Comments: 90"
     },
     {
       "id": "375890b2ba79",
@@ -39411,6 +39576,17 @@
       "category": "AI",
       "lang": "en",
       "title": "GTA 6 and the Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
+      "link": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
+      "published": "2026-11-19T03:15:09+00:00",
+      "summary": ""
+    },
+    {
+      "id": "ef91b1ba27bc",
+      "source": "Lex Fridman",
+      "kind": "youtube",
+      "category": "AI",
+      "lang": "en",
+      "title": "GTA 6, Crime, Money, Prison Gangs & Biggest Jewelry Thief in US History | Lex Fridman Podcast #505",
       "link": "https://www.youtube.com/watch?v=v1X9Fqs5a14",
       "published": "2026-11-19T03:15:09+00:00",
       "summary": ""
