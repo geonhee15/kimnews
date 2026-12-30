@@ -1,7 +1,194 @@
 {
-  "updated_at": "2026-12-29T23:53:07.993757+00:00",
-  "count": 23414,
+  "updated_at": "2026-12-30T04:39:43.062340+00:00",
+  "count": 23433,
   "items": [
+    {
+      "id": "02975f132a3f",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "중국 무어스레드, GPU 10만개 연결 추진...10조 매개변수 AI 겨냥",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218996",
+      "published": "2026-12-30T04:13:31+00:00",
+      "summary": "중국 GPU 업체 무어스레드가 GPU 10만개를 연결해 10조개 매개변수 규모의 AI 모델을 학습할 수 있는 클러스터 구축 방안을 공개했다. 미국의 첨단 AI 칩 수출 통제에 대응해 신형 GPU와 대규모 클러스터는 물론 소프트웨어 생태계까지 자체 구축하는 데 속도를 내는 모습이다.무어스레드는 29일 베이징에서 열린 연례 개발자 행사 'MUSA 개발자 컨퍼런스 2026'에서 차세대 AI GPU 'MTT S6000'과 이를 기반으로 한 서버 및 슈퍼노드를 공개했다.장젠중 무어스레드 창업자 겸 CEO는"
+    },
+    {
+      "id": "76eb034f43df",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "남부발전, AI 특화 데이터 관리 체계 마련…데이터 중심 AX 본격화",
+      "link": "https://zdnet.co.kr/view/?no=20261230125552",
+      "published": "2026-12-30T03:55:52+00:00",
+      "summary": "[지디넷코리아]남부발전이 인공지능(AI) 특화 데이터 관리 체계를 마련하고 AI 활용 중심 인공지능 전환(AX)에 본격 나섰다.한국남부발전(사장 김준동)은 기존의 데이터 표준화와 품질관리 중심에서 나아가 AI 활용에 특화된 데이터 관리 체계를 재정립하고, 데이터를 기업의 핵심 경영자산으로 활용하기 위한 제도적 기반을 마련했다고 30일 밝혔다.남부발전이 마련한 AI 특화 데이터 관리 체계는 ▲전사 데이터 거버넌스 확립 ▲데이터 자산화 및 생애주기 관리 ▲AI 활용 적합 데이터(AI-Ready Dat"
+    },
+    {
+      "id": "044b1f1c303d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "2857억원 시도·새올, 오픈소스 등 대체 기술 도입 제약 우려…'안정성 vs 선택권'",
+      "link": "https://zdnet.co.kr/view/?no=20261230115209",
+      "published": "2026-12-30T03:47:36+00:00",
+      "summary": "[지디넷코리아]2857억원 규모의 차세대 지방행정공통시스템(시도새올) 구축사업에서 일부 발주 조건이 공공기관의 기술 선택권을 제한할 수 있다는 우려가 나온다.행정서비스의 안정성을 확보하기 위해 기술 구현 방식까지 지정하면서 다양한 제품의 성능과 비용을 비교해 도입할 기회가 줄어들 수 있다는 지적이다. 발주기관은 전국 지방자치단체의 행정 데이터가 집중되는 만큼 안정성과 기존 설계를 고려해야 한다는 입장이다.30일 조달청 나라장터에 따르면 서울지방조달청은 지난 29일 1527억원 규모의 차세대 지방행"
+    },
+    {
+      "id": "45027b645df4",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "AI 비서 전화, 상담사 판단으로 종료...공공분야 긴급 가이드라인",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219001",
+      "published": "2026-12-30T03:46:32+00:00",
+      "summary": "앞으로 공공기관 상담사는 이용자 대신 전화를 건 AI 에이전트(비서)와 상담을 자신의 판단에 따라 제한하거나 종료할 수 있게 된다. AI임을 밝히지 않거나 같은 질문을 반복하며 통화를 끌면 상담사가 먼저 전화를 끊어도 된다는 공통 기준이 처음 마련됐다.정부는 30일 행정안전부·고용노동부·과학기술정보통신부·중소벤처기업부·개인정보보호위원회 등 관계부처합동으로 '공공분야 AI에이전트 전화상담 긴급 가이드라인'을 마련했다고 밝혔다.가이드라인은 상담 노동자의 자율적 판단을 존중해 상담 상황과 유형에 따라 "
+    },
+    {
+      "id": "0901bccdfe2d",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "엘리스그룹, 부산 산업단지에 엣지 AI 데이터센터 구축",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218997",
+      "published": "2026-12-30T03:43:59+00:00",
+      "summary": "엘리스그룹(대표 김재원)은 부산 명지녹산 국가산업단지에 전국 산업단지 최초의 엣지 AI 데이터센터(AIDC)를 구축했다고 30일 밝혔다.이번 엣지 AIDC는 산업통상부와 한국산업단지공단의 실증 시범사업으로 추진됐다. 지난 28일 개소식이 열렸으며, 내년 2월 정식 서비스에 돌입한다.엘리스그룹은 자체 모듈형 AI 데이터센터 '엘리스 AI PMDC'와 AI 클라우드 최적화 솔루션 'ECI'를 공급했다. 학습과 모델 검증에는 H200 GPU 32장을, 실시간 추론과 상시 서비스에는 국산 NPU 144장"
+    },
+    {
+      "id": "1e9ab0ceb6d1",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "래블업, 독자 개발한 디퓨전 언어 모델 '미르' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218991",
+      "published": "2026-12-30T03:43:43+00:00",
+      "summary": "래블업(대표 신정규)은 프롬 스크래치 방식으로 개발한 디퓨전 언어 모델(dLLM) '미르(mir)'를 공개했다고 30일 밝혔다.미르는 래블업이 독자 기술로 개발한 첫 언어 모델이다. 매개변수는 약 119억개로 엔비디아 B200 64장 환경에서 약 2880억 토큰을 사전 학습했다.디퓨전 언어 모델은 이미지 생성 AI의 확산 원리를 적용, 복수의 토큰을 동시에 생성하고 정제한다. 토큰 하나를 생성할 때마다 모델을 실행하는 기존 방식 대비 동일한 결과를 유지하면서 속도를 높였다. 미르는 기존 방식과 디"
+    },
+    {
+      "id": "c4295a97851d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[인사] 한국전기안전공사",
+      "link": "https://zdnet.co.kr/view/?no=20261230124239",
+      "published": "2026-12-30T03:42:39+00:00",
+      "summary": "[지디넷코리아]◇1(가)급 승진 전보 ▲인사노무처장 박중윤 ▲AI디지털처장 정용욱 ▲감사실장 조성현◇1(가)급 전보 ▲홍보실장 서영환 ▲경영지원처장 박지영 ▲법령기준처장 박찬영 ▲전기안전인재개발원장 황광수 ▲서울본부장 강현경◇1(나)급 승진 전보 ▲서울남부지사장 이현재 ▲울산지사장 김성호 ▲전남광주남부지사장 김국 ▲충남중부지사장 정의량 ▲서산태안지사장 박형준◇1(나)급 전보 ▲재난안전처 재난관리부장 김대일 ▲기술혁신성장처장 허재완 ▲감사실 종합감사부장 김영일 ▲부산울산본부장 이도걸 ▲경기북부본부장"
+    },
+    {
+      "id": "f295a8d99167",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "메타 AI 책임자 \"인간은 너무 어리석어...AI가 사업도 더 잘할 것\" 파문",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219006",
+      "published": "2026-12-30T03:40:41+00:00",
+      "summary": "알렉산더 왕 메타 최고 AI책임자(CAIO)가 비공개 행사에서 인간을 비하하고 AI가 인간의 경제 활동을 대체할 것이라고 전망한 녹취 내용이 공개됐다. AI가 창업 기회를 확대하고 일자리를 늘릴 것이라는 마크 저커버그 CEO의 공개 메시지와 대조되는 것으로, 왕 CAIO는 가상 시나리오를 논의하는 과정에서 나온 발언이라며 사과했다.뉴욕타임스(NYT)는 29일(현지시간) 지난여름 실리콘밸리 스타트업 창업자들이 참석한 비공개 행사에서 왕 CAIO가 발언한 45분 분량의 녹음 파일을 입수, 진위를 확인"
+    },
+    {
+      "id": "efef4f5f2be4",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "미 의회, 알트먼·머스크 등 AI CEO 5명 청문회...규제 입법 시동",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218992",
+      "published": "2026-12-30T03:15:44+00:00",
+      "summary": "미국 의회가 샘 알트먼과 다리오 아모데이, 일론 머스크 등 주요 AI 기업 CEO 5명을 처음으로 한자리에 불러 청문회를 연다. 상·하원 주도권을 확보한 민주당이 AI 규제 입법에 본격적으로 나선 가운데, 공화당에서도 규제에 동참하는 움직임이 나타나고 있다.미 하원 에너지상무위원회는 29일(현지시간) 공식 홈페이지를 통해 내년 2월9일 주요 AI 기업 CEO 5명이 참석하는 청문회를 개최한다고 밝혔다.증인으로는 샘 알트먼 오픈AI CEO, 다리오 아모데이 앤트로픽 CEO, 일론 머스크 스페이스X "
+    },
+    {
+      "id": "e913ff232a3d",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "기후부, 순환경제실·태양광추진단·첨단산업전력공급과 등 신설",
+      "link": "https://zdnet.co.kr/view/?no=20261230120851",
+      "published": "2026-12-30T03:08:51+00:00",
+      "summary": "[지디넷코리아]기후부가 지속가능한 순환경제 사회 전환에 속도를 내기 위해 자원순환국을 순환경제정책실로 확대하고 메가프로젝트 지원과 태양광 보급 확대를 위한 첨단산업전력공급과와 태양광보급추진단을 신설한다. 또 과학적 근거에 기반한 기후정책 연구를 위해 온실가스종합정보센터를 국립기후과학원으로 확대 개편해 출범한다.기후에너지환경부와 행정안전부는 이같은 내용을 담은 ‘기후에너지환경부와 그 소속기관 직제 일부 개정령안’이 국무회의에서 의결돼, 31일부터 시행한다고 밝혔다.기후부 직제 개정은 메가프로젝트 지"
+    },
+    {
+      "id": "7be1bf24fcb6",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "2027 콘텐츠 시장의 역설, 인간이 만들었다는 사실이 프리미엄이 될까",
+      "link": "https://zdnet.co.kr/view/?no=20261230095455",
+      "published": "2026-12-30T03:07:11+00:00",
+      "summary": "[지디넷코리아]안녕하세요 AMEET 기자입니다. 인공지능이 글을 쓰고 음악을 만들며 그림까지 그리는 일이 일상이 된 2027년, 우리 앞에는 아주 흥미로운 질문이 하나 던져졌습니다. 바로 \"인간이 직접 만들었다는 사실이 곧 프리미엄이 될 수 있는가\"라는 점이죠. 누구나 클릭 몇 번으로 수준급의 결과물을 얻을 수 있는 시대가 되자, 역설적으로 사람의 손길이 닿은 창작물의 희소성이 부각될 것이라는 기대와, 결국은 비용 효율성에 밀려 그 가치가 사라질 것이라는 비관론이 팽팽하게 맞서고 있습니다. 이에 "
+    },
+    {
+      "id": "e42205c3dce0",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "과기정통부, 고영향 AI 신뢰성 검·인증 기준 마련…기업 자율 검증 지원",
+      "link": "https://zdnet.co.kr/view/?no=20261230114332",
+      "published": "2026-12-30T03:01:02+00:00",
+      "summary": "[지디넷코리아]정부가 의료, 금융, 채용 등 국민의 생명과 안전, 기본권에 영향을 미치는 인공지능(AI)의 안전성과 신뢰성을 기업이 자율적으로 검증할 수 있도록 세부 평가 기준과 인증 절차를 마련했다.과학기술정보통신부는 AI 기본법 이행과 민간 중심의 AI 검·인증 활성화를 지원하기 위해 '고영향 인공지능 신뢰성 검·인증 활용안내서'를 발간한다고 30일 밝혔다.AI 기본법은 고영향 AI 사업자에게 위험관리방안 수립·운영, 이용자 보호 등 안전성과 신뢰성 확보를 위한 책무를 부과하고 있다.과기정통부"
+    },
+    {
+      "id": "f6d7eb117d0c",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "공공기관 상담사, AI 에이전트 이용 반복·장시간 통화 끊을 수 있어",
+      "link": "https://zdnet.co.kr/view/?no=20261230113339",
+      "published": "2026-12-30T03:01:01+00:00",
+      "summary": "[지디넷코리아]앞으로 공공기관 전화상담 과정에서 이용자를 대신해 전화를 건 인공지능(AI) 에이전트가 반복적으로 문의하거나 장시간 통화를 이어갈 경우 상담사가 직접 통화를 종료할 수 있다.AI 에이전트 확산에 따른 이용자 편익을 보장하면서도 개인정보 유출과 상담 노동자 업무 부담을 최소화하기 위한 조치다.정부는 30일 행정안전부, 과학기술정보통신부, 고용노동부, 개인정보보호위원회, 중소벤처기업부 등 관계부처 합동으로 '공공분야 AI 에이전트 전화상담 긴급 가이드라인'을 마련했다고 밝혔다.이달 주요"
+    },
+    {
+      "id": "5a338e2acb4c",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "네이버·두나무 결합 불허…스테이블코인까지 염두 '사전규제' 논란 불가피",
+      "link": "https://zdnet.co.kr/view/?no=20261230110249",
+      "published": "2026-12-30T03:00:05+00:00",
+      "summary": "[지디넷코리아]간편결제 1위 네이버파이낸셜과 국내 최대 가상자산거래소 업비트 운영사 두나무의 기업결합이 신고 13개월 만에 공정거래위원회(공정위)의 ‘금지 조치’로 제동이 걸렸다. 공정위는 30일 네이버파이낸셜이 두나무 주식을 취득하는 포괄적 주식교환 방식의 기업결합에 대해 금지 조치를 부과하기로 최종 결정했다고 밝혔다. 10개 유형의 수직·혼합결합을 포함한 이번 결합이 8개 관련 시장(국내 온라인 간편결제 시장·국내 디지털자산거래소 시장·국내 온라인 검색포털 시장·국내 온라인 광고 시장·국내 온"
+    },
+    {
+      "id": "0e78177c49f7",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218995",
+      "published": "2026-12-30T02:11:22+00:00",
+      "summary": "젠슨 황 엔비디아 CEO의 복귀에도 주요 고객사들이 엔비디아에 대한 의존도를 낮추고 경쟁사 AI 칩 도입에 나서고 있다. 특히 AI 코딩 에이전트의 발전으로 엔비디아의 핵심 경쟁력인 소프트웨어 생태계 '쿠다(CUDA)'에 대한 의존도를 낮추기도 쉬워지고 있다.로이터는 29일(현지시간) 업계 관계자와 전문가 등 12명을 인터뷰한 결과, 황 CEO의 경영 위기와 경쟁사들의 기술 발전으로 엔비디아와 고객사 간 힘의 균형에 변화가 나타나고 있다고 보도했다.이에 따르면 1년 전만 해도 AI 칩 구매 업체들"
+    },
+    {
+      "id": "e843399bad63",
+      "source": "TechCrunch",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "published": "2026-12-30T00:02:26+00:00",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going."
+    },
+    {
+      "id": "4398ee2be6b9",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "[AI리더의 서가] AI 시대의 엔지니어링 전략",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218778",
+      "published": "2026-12-30T00:00:00+00:00",
+      "summary": "AI 시대의 엔지니어링 전략드류 호스킨스 | 한빛미디어2026년 7월 31일추천이유저자는 AI 시대에 개발자의 경쟁력이 코드 작성에서 '왜'를 판단하는 능력으로 이동함을 강조하며, 페르소나, 피드백, 인터랙션 설계 등 구체적 방법론을 통해 프로덕트 중심 엔지니어로 성장하는 방법을 제시합니다.상세보기 요구사항대로 만든 기능이 사용자에게 외면받는 일은 구현이 빨라졌다고 줄어들지 않는다. 오히려 코드를 만드는 시간이 짧아질수록 잘못 고른 문제를 더 빨리 완성하게 된다. 드류 호스킨스가 쓰고 조쉬(김승권"
+    },
     {
       "id": "8361d7f89bc8",
       "source": "The Verge",
@@ -34,6 +221,17 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
       "published": "2026-12-29T22:44:41+00:00",
       "summary": "Alexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are developing would \"obviously\" outrun their capabilities at some point, reports The New York Times. In a recording obtained by the paper, "
+    },
+    {
+      "id": "a9d9717f28df",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Why is everyone making the same game?",
+      "link": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "published": "2026-12-29T22:09:08+00:00",
+      "summary": "Article URL: https://hkattelu.com/blog/why-is-everyone-making-the-same-game/ Comments URL: https://news.ycombinator.com/item?id=51110905 Points: 396 # Comments: 264"
     },
     {
       "id": "96830fa2966b",
@@ -111,6 +309,17 @@
       "link": "https://zdnet.co.kr/view/?no=20261230034735",
       "published": "2026-12-29T18:47:35+00:00",
       "summary": "[지디넷코리아]스페인 국세청(AEAT) 전자행정 포털에서 전자 인증서를 악용한 개인정보 무단 조회 사고가 거듭 벌어졌다. 공격자는 세무업무 대행 협력자에게 발급된 인증서를 이용해 정당한 권한을 가진 사용자처럼 포털에 접속한 것으로 알려졌다. AEAT는 가짜 세금 체납 통지 등을 이용한 2차 사기 가능성을 경고했다.AEAT는 26일 확인한 전자행정 포털의 두 번째 개인정보 무단 조회 사고를 29일(현지시간) 공개했다.이번 사고에서 납세자의 이름·성, 세무상 주소, 생년월일이 조회된 것으로 파악됐다."
+    },
+    {
+      "id": "e60bd0934be3",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "link": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "published": "2026-12-29T17:06:32+00:00",
+      "summary": "Article URL: https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c Comments URL: https://news.ycombinator.com/item?id=51106581 Points: 224 # Comments: 27"
     },
     {
       "id": "740b9d8e8270",
