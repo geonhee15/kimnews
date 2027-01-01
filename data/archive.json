@@ -1,7 +1,51 @@
 {
-  "updated_at": "2027-01-01T17:45:19.215285+00:00",
-  "count": 23641,
+  "updated_at": "2027-01-01T22:55:51.534391+00:00",
+  "count": 23647,
   "items": [
+    {
+      "id": "bdce7efaaaad",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "published": "2027-01-01T21:08:31+00:00",
+      "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo"
+    },
+    {
+      "id": "20780a142c16",
+      "source": "Ars Technica",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+      "link": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+      "published": "2027-01-01T19:01:50+00:00",
+      "summary": "Math describing a soap solution flowing past an obstacle matches quantum behavior."
+    },
+    {
+      "id": "894b2896800d",
+      "source": "The Verge",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "link": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "published": "2027-01-01T18:03:32+00:00",
+      "summary": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has ju"
+    },
+    {
+      "id": "977ff665785b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "TRELLIS.3",
+      "link": "https://microsoft.github.io/TRELLIS.3/",
+      "published": "2027-01-01T17:06:58+00:00",
+      "summary": "Article URL: https://microsoft.github.io/TRELLIS.3/ Comments URL: https://news.ycombinator.com/item?id=51148915 Points: 552 # Comments: 178"
+    },
     {
       "id": "18ba8820709f",
       "source": "TechCrunch",
@@ -23,6 +67,28 @@
       "link": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
       "published": "2027-01-01T16:56:47+00:00",
       "summary": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported ea"
+    },
+    {
+      "id": "39b6e1268fe2",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Newer Claude seems more willing to implement user tracking",
+      "link": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+      "published": "2027-01-01T16:38:30+00:00",
+      "summary": "Article URL: https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking Comments URL: https://news.ycombinator.com/item?id=51148557 Points: 217 # Comments: 73"
+    },
+    {
+      "id": "fbf611369095",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "What if the bottleneck is software demand, not supply?",
+      "link": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "published": "2027-01-01T15:43:02+00:00",
+      "summary": "Article URL: https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/ Comments URL: https://news.ycombinator.com/item?id=51147917 Points: 374 # Comments: 392"
     },
     {
       "id": "101b3eb95b74",
