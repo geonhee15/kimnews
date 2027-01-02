@@ -1,7 +1,139 @@
 {
-  "updated_at": "2027-01-02T03:03:32.554201+00:00",
-  "count": 23662,
+  "updated_at": "2027-01-02T10:17:07.561429+00:00",
+  "count": 23679,
   "items": [
+    {
+      "id": "e7689e17182d",
+      "source": "Wired",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "en",
+      "title": "How to Use Gemini to Save the Location of Anything in Google Find Hub",
+      "link": "https://www.wired.com/story/how-to-use-gemini-to-save-the-location-of-anything-in-google-find-hub/",
+      "published": "2027-01-02T10:00:00+00:00",
+      "summary": "Google’s location-tracking service can be used to keep tabs on anything, even if it doesn’t have a tracker attached. Gemini can help quickly add things to your list, too."
+    },
+    {
+      "id": "e51218676078",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "'확률적 앵무새'라던 AI, 창의력도 인간 능가할 가능성 보여",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219119",
+      "published": "2027-01-02T09:44:25+00:00",
+      "summary": "기존 지식을 모방하는 데 불과하다는 비판을 받아온 AI가 인간이 미처 발견하지 못한 새로운 이론과 연구 방법을 제시하기 시작했다. 인간보다 훨씬 많은 정보를 처리하고 서로 다른 분야의 지식을 연결할 수 있다는 점에서 추론 능력뿐 아니라 창의력에서도 인간을 능가할 가능성이 제기됐다.뉴욕타임스(NYT)는 31일(현지시간) AI가 독창적인 아이디어를 만들어낼 수 있는지를 둘러싼 오랜 논쟁에서 회의론자들마저 인식을 바꾸기 시작했다고 전했다.그동안 AI에 대한 대표적인 비판 중 하나는 학습한 데이터를 확률"
+    },
+    {
+      "id": "ff3c8bb934c1",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "세계 최대 AI 데이터센터는 머스크의 '콜로서스 2'...오픈AI·메타 추격",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219117",
+      "published": "2027-01-02T08:47:27+00:00",
+      "summary": "일론 머스크 CEO가 구축한 '콜로서스 2'가 세계에서 가장 많은 연산 자원을 갖춘 AI 데이터센터로 조사됐다. 2위인 오픈AI의 '스타게이트'를 약 45% 앞섰으며, 머스크는 자신이 가동 중인 블랙웰 GPU가 이미 120만개를 넘어섰다고 밝혔다.AI 연구기관 에포크 AI는 1일(현지시간) 갱신한 데이터를 통해 전 세계 대형 AI 데이터센터 103곳의 연산 능력과 전력 용량, 구축 비용 등을 공개했다.이에 따르면 미국 테네시주 멤피스에 있는 콜로서스 2는 엔비디아 'H100' GPU 147만500"
+    },
+    {
+      "id": "6c6b0357dcfb",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "소비자용 SSD 가격 1분기 하락 전망...D램·PC 가격은 상승세",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219115",
+      "published": "2027-01-02T08:21:57+00:00",
+      "summary": "AI 데이터센터 수요 급증으로 치솟았던 소비자용 SSD 가격이 올해 1분기부터 하락할 것으로 전망됐다. 낸드플래시 시장이 공급 과잉으로 돌아설 것으로 예상되는 가운데 D램 가격은 상승세를 이어갈 것으로 보여, PC 완제품 가격이 내려가기는 어려울 전망이다.시장조사기관 트렌드포스는 29일(현지시간) 올해 1분기 낸드플래시 계약 가격이 전 분기 대비 3~8% 하락할 것으로 내다봤다. 지난해 4분기 8~13% 상승한 것으로 추산된 것과 대조적이다.가장 큰 원인은 PC와 스마트폰의 수요 부진이다. PC "
+    },
+    {
+      "id": "3b5d8f73a3f9",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[김윤명의 시선] AI로 AI를 통제...책임지는 인간 사라질 수도",
+      "link": "https://zdnet.co.kr/view/?no=20270102170158",
+      "published": "2027-01-02T08:01:58+00:00",
+      "summary": "[지디넷코리아]지디넷코리아는 새해를 맞아 김윤명 디지털정책연구소장의 연재 칼럼 '김윤명의 시선'을 게재합니다. 아래는 김 소장이 지디넷코리아에 보내 온 프롤로그. 디지털 기술과 정책에 관한 뉴스를 읽다 보면 함께 생각하고 고민해 보았으면 하는 문제들이 적지 않다. 기술이 가져오는 변화 속에서 법과 제도는 어떠해야 하는지, 인간과 사회는 무엇을 지켜야 하는지 살펴보고자 한다. 현안을 둘러싼 다양한 시각을 검토하고, 법학자의 관점에서 문제를 짚으며 나름의 대안도 제시할 생각이다. 일주일에 네 차례 정"
+    },
+    {
+      "id": "2d1a2f1e81d6",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "10년 전 GPU 4개로 딥시크 최신 모델 구동...CUDA 없이 추론",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219108",
+      "published": "2027-01-02T07:38:08+00:00",
+      "summary": "2017년 등장한 엔비디아 '볼타' 아키텍처 기반 GPU 4개로 딥시크의 최신 AI 모델을 초당 최대 284토큰의 속도로 구동하는 추론 엔진이 공개됐다. 엔비디아의 GPU 개발 플랫폼인 쿠다(CUDA)를 사용하지 않고 자체 실행 환경을 구현한 것이 특징이다.개발자 코퍼실(Copersil)은 1일(현지시간) 깃허브와 레딧을 통해 러스트(Rust) 기반의 AI 추론 엔진 '다이알리스(Dyalith)'를 공개했다. 볼타 GPU 4개에서 딥시크의 'V4.1 플래시' 모델을 실행하는 영상도 공개했다.핵심은"
+    },
+    {
+      "id": "31f6977d7c0a",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "[안광섭 AI 진테제] 수료증 따는 에이전트...새 유행 되나",
+      "link": "https://zdnet.co.kr/view/?no=20270102162142",
+      "published": "2027-01-02T07:21:42+00:00",
+      "summary": "[지디넷코리아]요즘 X(구. 트위터)에서는 수료증 수집 게시물이 자주 보인다. 유엔 기관이 발급한 수료증, 옥스퍼드 이름이 붙은 온라인 과정, 하버드와 구글과 마이크로소프트의 이름이 들어간 자격 과정이 링크와 함께 돌아다닌다. 게시물의 마지막 문장은 대체로 비슷하다.“너희 Muse 불러서 하나 받아와.”처음에는 농담인 줄 알았다. 그런데 게시물을 몇 개 보다 보니 농담만은 아니었다. 무료 온라인 과정에 등록하고, 영상을 넘기고, 퀴즈를 풀고, 수료증을 내려받는 일은 브라우저를 조작할 수 있는 에이"
+    },
+    {
+      "id": "97b89b145760",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "'AI 녹음기' 플라우드 해킹...사용자 녹음·녹취록·AI 요약 노출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219110",
+      "published": "2027-01-02T07:18:40+00:00",
+      "summary": "AI 녹음기 업체 플라우드(Plaud)의 클라우드 저장소가 해킹돼 일부 사용자의 음성 녹음과 녹취록, AI 요약 정보가 외부에 노출됐다. 사용자뿐 아니라 기기에 녹음된 대화 상대방의 개인정보까지 노출됐을 가능성이 있다.플라우드는 31일자(현지시간) 공식 공지를 통해 지난 15일 아마존웹서비스(AWS) 클라우드 저장소 일부에서 비인가 접근 정황을 발견했다고 밝혔다.즉시 조사에 착수해 외부 접근을 차단하고 수사 당국에 신고했으며, 독립적인 사이버 보안 전문가를 선임해 사고 대응에 나섰다.사고 발견 1"
+    },
+    {
+      "id": "ac28d9cefbeb",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "리플렉션, AI 성능 99% 유지하며 추론 GPU 절반으로 줄여",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219113",
+      "published": "2027-01-02T07:03:32+00:00",
+      "summary": "미국 AI 스타트업 리플렉션 AI가 오픈 웨이트 모델 '빔 1.0(Beam 1.0)'의 성능을 약 99% 유지하면서 추론에 필요한 GPU를 절반으로 줄인 결과를 공개했다. GPU당 토큰 처리량을 최대 6배 높였으며, 별도의 토큰 예측 기술을 적용해 생성 속도도 최대 3배 높였다.리플렉션은 28일(현지시간) 공식 블로그를 통해 엔비디아 및 추론 엔진 개발팀과 공동으로 진행한 빔 1.0의 추론 최적화 과정과 성능 측정 결과를 공개했다.핵심은 모델 가중치를 낮은 정밀도로 변환해 메모리 사용량을 줄이는 "
+    },
+    {
+      "id": "11791b965685",
+      "source": "AI타임스",
+      "kind": "article",
+      "category": "AI",
+      "lang": "ko",
+      "title": "아르시, 19일 만에 학습한 4260억 매개변수 오픈 모델 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219111",
+      "published": "2027-01-02T06:22:53+00:00",
+      "summary": "미국 AI 스타트업 아르시 AI(Arcee AI)가 엔비디아 GPU 2016개를 활용해 19일 만에 학습한 4260억 매개변수 오픈 웨이트 모델을 공개했다. 모델의 중간 레이어를 반복 사용하는 구조를 도입해 매개변수를 늘리지 않고도 추론과 코딩 성능을 높인 것이 특징이다.아르시는 1일(현지시간) 공식 블로그를 통해 2세대 언어 모델인 '네오 플래시 베이스(Neo-Flash-Base)'와 '네오 라이트 베이스(Neo-Lite-Base)'를 공개했다. 두 모델의 가중치는 'OpenMDW 1.1' 라이"
+    },
+    {
+      "id": "ca7285faf0be",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "link": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "published": "2027-01-02T05:49:21+00:00",
+      "summary": "Article URL: https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1 Comments URL: https://news.ycombinator.com/item?id=51156787 Points: 201 # Comments: 83"
+    },
+    {
+      "id": "31750171cad6",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "컴투스, 서울대 학생벤처네트워크 39기 데모데이 후원",
+      "link": "https://zdnet.co.kr/view/?no=20270102113753",
+      "published": "2027-01-02T02:38:21+00:00",
+      "summary": "[지디넷코리아]송병준 컴투스 의장이 30년 전 직접 설립한 서울대학교 창업동아리의 데모데이에서 참가자들을 격려하고 대상을 차지한 ‘엘에스랩스’에 직접 시상했다.2일 업계에 따르면 컴투스(대표 남재관)는 서울대학교 학생벤처네트워크 ‘SNUSV(Seoul National University Student Venture Network)’의 39기 데모데이를 후원했다.올해 창립 30주년을 맞은 SNUSV는 송병준 의장이 서울대 재학 시절 벤처기업협회의 지원을 받아 설립한 대학생 창업동아리다. 송 의장은 "
+    },
     {
       "id": "0cded371156e",
       "source": "AI타임스",
@@ -14,6 +146,28 @@
       "summary": "중국이 AI 개발과 활용을 포괄적으로 규율하는 첫 종합 법률 초안을 공개했다. AI가 인간의 통제를 벗어나는 등 중대한 안전사고가 발생하면 정부가 가동을 중단할 수 있도록 하고, 특히 심각한 법 위반에 대해서는 AI 시스템 파기 명령까지 내릴 수 있도록 했다.중국 전국인민대표대회(전인대) 상무위원회는 지난달 31일 총 6장 81개 조항으로 구성된 AI법 초안을 공개하고 오는 29일까지 의견 수렴에 들어갔다.초안은 AI 개발과 안전의 균형을 유지하고, AI가 항상 인간의 통제 아래 있도록 해야 한다"
     },
     {
+      "id": "c183c34903ae",
+      "source": "ZDNet Korea",
+      "kind": "article",
+      "category": "TECH",
+      "lang": "ko",
+      "title": "\"아이폰20 프로, 베젤 없앤다\"…화면 가장자리 빛 굴절 기술 주목",
+      "link": "https://zdnet.co.kr/view/?no=20270102073955",
+      "published": "2027-01-02T02:00:12+00:00",
+      "summary": "[지디넷코리아]내년 아이폰 출시 20주년을 기념해 선보일 것으로 예상되는 아이폰20 프로(가칭)가 기존 아이폰18 프로를 뛰어넘는 파격적인 디자인을 채택할 것이라는 전망이 나온 상태다. 화면 베젤이 사실상 보이지 않는 이른바 '베젤리스' 디자인이 적용될 가능성이 제기된 가운데, 구체적인 구현 방식에 대한 단서가 공개됐다.유명 IT 팁스터 아이스유니버스는 최근 아이폰20 프로에 적용될 것으로 추정되는 디스플레이 커버 영상을 공개했다. 이를 통해 애플이 베젤리스 디자인을 어떤 방식으로 구현하려는지 엿"
+    },
+    {
+      "id": "0cc3dd7dd55b",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+      "link": "https://www.petervijeh.com/projects/iran-strike",
+      "published": "2027-01-02T01:59:26+00:00",
+      "summary": "Article URL: https://www.petervijeh.com/projects/iran-strike Comments URL: https://news.ycombinator.com/item?id=51155182 Points: 302 # Comments: 164"
+    },
+    {
       "id": "292da6557b1e",
       "source": "AI타임스",
       "kind": "article",
@@ -23,6 +177,17 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=219114",
       "published": "2027-01-02T01:46:14+00:00",
       "summary": "앤트로픽이 최근 잇따라 발생한 '클로드'의 개인정보 수집 및 외부 업체 전송 사고에 대해 공식 사과하고 전면 감사에 착수했다. 외부 업체에 사용자 정보를 전달한 기간이 2년6개월에 달하며, 일부 스마트폰 이용자의 위치 정보까지 전송한 사실도 인정했다.라훌 파틸 앤트로픽 최고기술책임자(CTO)는 31일(현지시간) X를 통해 \"사용자 개인정보 보호와 부정 이용 방지 시스템을 검토하는 과정에서 몇가지 잘못을 발견했다\"라며 \"엔지니어링 책임자로서 이를 무겁게 받아들이며 직접 사과하고 싶다\"라고 밝혔다.또"
+    },
+    {
+      "id": "733f5e6a42df",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "link": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "published": "2027-01-02T01:14:47+00:00",
+      "summary": "Article URL: https://simonwillison.net/2027/Jan/1/2026-in-llms/ Comments URL: https://news.ycombinator.com/item?id=51154827 Points: 261 # Comments: 123"
     },
     {
       "id": "db08b4fe92b1",
@@ -166,6 +331,28 @@
       "link": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
       "published": "2027-01-01T21:08:31+00:00",
       "summary": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the mo"
+    },
+    {
+      "id": "73aaf7950272",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "Detecting speech without AI in just 18 KiB of C",
+      "link": "https://arxiv.org/abs/2612.49265",
+      "published": "2027-01-01T20:54:03+00:00",
+      "summary": "Article URL: https://arxiv.org/abs/2612.49265 Comments URL: https://news.ycombinator.com/item?id=51152038 Points: 237 # Comments: 36"
+    },
+    {
+      "id": "5d90a256f484",
+      "source": "Hacker News",
+      "kind": "article",
+      "category": "DEV",
+      "lang": "en",
+      "title": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+      "link": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "published": "2027-01-01T20:14:16+00:00",
+      "summary": "Article URL: https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/ Comments URL: https://news.ycombinator.com/item?id=51151577 Points: 229 # Comments: 73"
     },
     {
       "id": "20780a142c16",
